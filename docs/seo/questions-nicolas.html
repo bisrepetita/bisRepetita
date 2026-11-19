@@ -44,6 +44,8 @@ section{margin-top:56px;scroll-margin-top:16px}
 .qt{font-weight:600;min-width:0}
 .qb{display:grid;gap:10px;margin-left:2.25rem;min-width:0}
 .ctx{font-size:.875rem;color:var(--muted);margin:0}
+.art{justify-self:start;font-size:.875rem;font-weight:600;color:inherit;text-underline-offset:3px}
+.art:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 blockquote{margin:0;padding:12px 14px;background:var(--soft);border-radius:4px;font-size:.9375rem}
 .ch{display:flex;flex-wrap:wrap;gap:8px}
 .ch label{display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border:1px solid var(--line);border-radius:999px;font-size:.875rem;cursor:pointer;user-select:none}
@@ -107,7 +109,7 @@ const S = [
   {id:"p_annees", q:"Depuis quelle année Bis Repetita existe-t-il ? (on a retiré « depuis cinq ans »)"},
   {id:"p_effets", q:"Ce que tu observes chez quelqu'un qui boxe deux fois par semaine : qu'est-ce qui change en premier, et au bout de combien de temps environ ? (on a retiré les délais en attendant)"},
   {id:"p_massive", q:"On propose cette phrase à la place de l'ancienne. Tu la signes ?", quote:"Aucune pratiquante suivie n'a pris de masse. Celles qui ont changé de taille de vêtements avaient un objectif de perte de poids.", ch:["Oui","À corriger"]},
-  {id:"p_cycle_tableau", q:"Le tableau des 4 phases du cycle : tu as écrit « à revoir ». On le retire, ou tu nous dis ce que tu fais vraiment selon la phase ?", ch:["On le retire","Je précise dans le champ"]},
+  {id:"p_cycle_tableau", q:"Le tableau des 4 phases du cycle : tu as écrit « à revoir ». On le retire, ou tu nous dis ce que tu fais vraiment selon la phase ?", link:{href:"https://claude.ai/artifact/Scc7QkZ9EYytM4wMxegcki#tableau", txt:"Lire l'article « Boxe et règles » et son tableau"}, ch:["On le retire","Je précise dans le champ"]},
   {id:"p_thai", q:"Tu as répondu « Non » à « le studio n'enseigne que la boxe anglaise ». Qu'enseigne le studio en plus (boxe thaï, kickboxing, pieds-poings…) et dans quels cours ?"},
   {id:"p_bon_age", q:"Bon cadeau pour un mineur : à partir de quel âge ?"},
   {id:"p_postpartum", q:"Jeunes mamans : en plus du feu vert médical, demandes-tu que la rééducation du périnée soit faite ? Un délai minimum après l'accouchement ?"},
@@ -279,6 +281,7 @@ $("#sections").innerHTML = S.map(s=>`
       <div class="qb">
         ${q.quote?`<blockquote>${esc(q.quote)}</blockquote>`:""}
         ${q.ctx?`<p class="ctx">${esc(q.ctx)}</p>`:""}
+        ${q.link?`<a class="art" href="${esc(q.link.href)}" target="_blank" rel="noopener">${esc(q.link.txt)} →</a>`:""}
         ${q.ch?`<div class="ch" role="radiogroup" aria-label="${esc(q.q)}">${q.ch.map((c,i)=>`<label><input type="radio" name="r_${q.id}" id="r_${q.id}_${i}" value="${esc(c)}">${esc(c)}</label>`).join("")}</div>`:""}
         <textarea id="t_${q.id}" aria-label="Réponse ou précision" placeholder="${q.ch?"Précision ou correction (facultatif)":"Ta réponse"}"></textarea>
         <span class="done-mark">Enregistré</span>
