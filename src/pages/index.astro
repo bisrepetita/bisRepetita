@@ -339,6 +339,8 @@ const steps = [
     .follow-box.is-on { opacity: 1; scale: 1; }
     .follow-box :global(img) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 0.35s; }
     .follow-box :global(img.is-on) { opacity: 1; }
+    /* Aperçu au survol seulement : sur mobile il élargissait la page. */
+    @media (max-width: 767px), (hover: none) { .follow-box { display: none; } }
 
     /* Méthode */
     .method { background: var(--surface); }
