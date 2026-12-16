@@ -1,7 +1,7 @@
 ---
 slug: boxe-ou-crossfit-hyrox
-status: brief
-planned_pubDate: 2026-11-12
+status: needs_owner_review
+planned_pubDate: 2027-03-24
 module: E (comparatif adapté)
 page_type: article
 created_on: 2026-10-17
@@ -9,6 +9,17 @@ plan_ref: docs/seo/plan-editorial-2026-10-11.md §4 n° 8
 ---
 
 # Brief SEO : Boxe ou CrossFit / HYROX
+
+## Mise à jour du 2026-12-16 (lot 2027 T1) : fait foi sur les sections plus bas
+
+- **Requête principale** : boxe ou crossfit (secondaires : boxe et hyrox, compléter le crossfit ; volumes n.m.). Intention unique : comparaison. Page servie : `/cours-de-boxe-geneve`. Date : 2027-03-24.
+- **Angle** : capacité contre habileté ; ce que la boxe ajoute à un pratiquant de CrossFit ou de HYROX (geste, distance, précision sous fatigue), semaine type. Distinct de `boxe-ou-musculation` (force), `boxe-ou-course-a-pied` et `cardio-boxe-ou-boxe-technique` : un renvoi vers chacun.
+- **Gatekeeper** : PASS. Pas de recoupement direct ; un LLM ne connaît ni les formats ni les prix du studio ni la règle sans échange de coups.
+- **Plan H2** : en quoi diffèrent-ils ? / que font très bien CrossFit et HYROX ? / qu'ajoute la boxe ? / comment combiner dans une semaine ? / quel format choisir ? / FAQ / Conclusion.
+- **linksNow posés** : /cours-de-boxe-geneve, /blog/boxe-ou-musculation, /blog/cardio-boxe-ou-boxe-technique, /blog/boxe-ou-course-a-pied, /blog/la-boxe-est-elle-dangereuse-blessures-loisir, /blog/effet-boxe-corps-femme-geneve (plus pages service). linksDeferred : aucun. Retirés : /blog/combien-seances-boxe-par-semaine-debutant, /blog/boxe-preparation-course-escalade, /blog/equipement-boxe-debutant-geneve (fusion en cours).
+- **Affirmations et sources (rouvertes le 2026-12-16)** : HYROX officiel (ateliers précédés d'un km), CrossFit officiel, Rodríguez 2022 (25 études, 12 079, épaule 26 %, colonne 24 %, genou 18 %), Chittenden 2026 (89 athlètes, 14,4 pour 1 000 h, genou, 73 % surcharge), Stewart 2025 (10 hommes, -4,26 %), Sigrist 2013.
+- **Faits retirés** : « première séance offerte » ; « première séance » en CTA ; ligne blessures de boxeurs d'élite (Loosemore 2015, non rouverte) ; « poussée de la jambe arrière décisive » (non vérifié) ; prix Small Group chiffré (non tranché) ; mention d'un nombre de coachs en Duo/Trio ; « Révisé en novembre 2026 » ; images et champ `image`.
+
 
 ## Metadata
 - Slug: boxe-ou-crossfit-hyrox

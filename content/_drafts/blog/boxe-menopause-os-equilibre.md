@@ -1,7 +1,7 @@
 ---
 slug: boxe-menopause-os-equilibre
-status: brief
-planned_pubDate: 2026-11-26
+status: needs_owner_review
+planned_pubDate: 2027-03-22
 module: C
 page_type: article
 created_on: 2026-10-17
@@ -10,6 +10,18 @@ health_review_note: "relecture par un professionnel de santé (médecin, gynéco
 ---
 
 # Brief SEO : Boxe et ménopause — os, impacts, charge, équilibre, énergie
+
+## Mise à jour du 2026-12-16 (lot 2027 T1) : fait foi sur les sections plus bas
+
+- **Requête principale** : sport ménopause (secondaires : boxe ménopause, sport après 50 ans femme ; volumes n.m.). Intention unique : information. Page servie : `/services/boxe-femme`. Date : 2027-03-22.
+- **Angle** : ce que recommandent les spécialistes de l'os (impacts, charge, équilibre) avec statut de preuve par affirmation, puis la place d'une séance de boxe, sans promesse. Distinct de `a-quel-age-commencer-la-boxe` (âge de départ, un renvoi), `boxe-regles-cycle-menstruel` (cycle) et `boxe-ou-pilates-se-tonifier` (comparatif).
+- **Gatekeeper** : PASS. La requête ne recoupe aucun article existant ni du lot ; un LLM peut résumer le consensus mais pas les faits du studio (charges au studio, variante sans saut sur demande, sans contact en cours collectif).
+- **Santé** : aucun relecteur requis (décision du 16 déc.), mention « relecture après publication » possible plus tard ; décision D1 du brief d'origine caduque. D3 et D4 tranchées (charges disponibles ; variante sans saut sur demande). Signature « Équipe Bis Repetita ».
+- **Plan H2** : Que change la ménopause pour les os ? / Quel exercice recommandent les spécialistes de l'os ? / Peut-on boxer avec une ostéoporose ? / Qu'apporte une séance de boxe, et que n'apporte-t-elle pas ? / La boxe aide-t-elle l'équilibre ? / L'exercice soulage-t-il les bouffées de chaleur ? / Comment doser les impacts et la première séance ? / Questions fréquentes / Conclusion.
+- **linksNow posés** : /services/boxe-femme, /blog/a-quel-age-commencer-la-boxe, /blog/effet-boxe-corps-femme-geneve, /blog/boxe-regles-cycle-menstruel, /blog/boxe-ou-pilates-se-tonifier, /blog/seance-boxe-femme-specificites, /blog/boxe-certificat-medical-contre-indications, /blog/boxe-ou-musculation. **linksDeferred** (non liés, post-partum cité nulle part) : reprendre-boxe-apres-grossesse. Retirés par rapport à l'ancien brouillon : /cours-de-boxe-geneve, /blog/la-boxe-est-elle-dangereuse-blessures-loisir, /services/coaching-solo (hors linksNow).
+- **Affirmations et sources (rouvertes le 2026-12-16)** : consensus britannique 2022 (PMC9304091), LIFTMOR 2018, SWAN via Shieh 2021, CHUV 2021, OMS 2020, Cochrane 2014 (résumé), Pires 2020, méta-analyse Xiaoya 2025 (49 études, 3 360 participantes, résumé).
+- **Faits retirés** : « Réserver une première séance » (CTA remplacé par « Réserver une séance ») ; images et champ `image` (à générer plus tard) ; adresse « près de la place des Nations » (non documentée) ; chiffre « 50 % des femmes » conservé tel que sourcé CHUV ; aucune mention post-partum.
+
 
 > **YMYL.** Chaque affirmation santé porte un statut de preuve (voir « Claims et statut de preuve »). **Relecture par un professionnel de santé avant publication** (plan §6.6). Aucune promesse médicale, aucune peur instrumentalisée : le consensus britannique lui-même recommande « A positive and reassuring approach » pour réduire la peur de bouger.
 

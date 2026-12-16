@@ -1,7 +1,7 @@
 ---
 slug: boxe-ou-pilates-se-tonifier
-status: brief
-planned_pubDate: 2026-10-27
+status: needs_owner_review
+planned_pubDate: 2027-03-15
 module: E
 module_note: E adapté (comparatif de disciplines, sans étoiles ni classement, verdict « Notre avis » obligatoire) + passages santé traités selon le module C
 page_type: article
@@ -233,3 +233,14 @@ Aucune ne bloque la rédaction.
 1. **Notre avis** (Nicolas) : valide-t-il la recommandation par défaut « boxe deux fois par semaine + Pilates une fois » et la liste des cas où le Pilates passe d'abord ?
 2. **Signature** : Nicolas ou « Équipe Bis Repetita ».
 3. **Lien vers `seance-boxe-femme-specificites`** : à garder seulement si l'article du 22 oct. est publié avant le 27 oct.
+
+
+## Mise à jour décembre 2026 (lot 2027 T1)
+
+- Requête principale : « boxe ou pilates » (volume n.m.). Secondaires : quel sport pour se tonifier, boxe tonifier, pilates tonifier (n.m.). Intention unique : comparer deux pratiques avant de choisir.
+- Angle face aux voisins : `effet-boxe-corps-femme-geneve` décrit ce que la boxe change ; `boxe-perte-de-poids-femme-geneve` traite la silhouette ; ici, le comparatif avec une autre discipline et le cas où le Pilates passe d'abord. Un renvoi suffit vers les deux.
+- Gatekeeper : PASS. La requête ne recoupe ni un article publié ni un article du lot (`boxe-ou-musculation`, `boxe-ou-course-a-pied` sont d'autres disciplines). Un LLM ne fournit pas le tableau MET sourcé ni l'avis du studio.
+- Plan H2 : lequel choisir ? ; critère par critère ? ; quelle pratique selon l'objectif (silhouette, dos, reprise) ? ; combiner dans la semaine ? ; FAQ.
+- Liens posés (`linksNow`) : /services/boxe-femme, /blog/effet-boxe-corps-femme-geneve, /blog/boxe-perte-de-poids-femme-geneve, /blog/seance-boxe-femme-specificites, /blog/boxe-femme-geneve-guide-complet. Plus /services/round-by-round et /tarifs. Différés, non liés : boxe-menopause-os-equilibre, reprendre-boxe-apres-grossesse.
+- Affirmations et sources : inchangées (Compendium 2024, Roberts 2020, Refalo 2025, Cochrane 2015, Lemos 2019, Jacomo 2020, Goom 2019), non rouvertes en décembre.
+- Faits retirés : première séance offerte (texte, CTA, ancre) ; « variantes sans saut » proposées par le studio ; « abonnements » ; « La boxe vient ensuite, sans sautillés » (post-partum au studio) ; « Venez boxer ensuite » ; date « révisé le 27 octobre 2026 ; image de couverture ; blockquote remplacé par <Tldr>.

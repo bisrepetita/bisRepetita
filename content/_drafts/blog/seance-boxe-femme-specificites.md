@@ -1,7 +1,7 @@
 ---
 slug: seance-boxe-femme-specificites
-status: brief
-planned_pubDate: 2026-10-22
+status: needs_owner_review
+planned_pubDate: 2027-03-08
 module: C
 module_secondary: B
 page_type: article
@@ -246,3 +246,15 @@ Aucune ne bloque la rédaction ; les points 1 à 3 bloquent la **publication** t
 4. **Eliza** (Jon) : son autorisation de publication (prénom + rôle) est-elle acquise ? Par défaut, ne pas la nommer.
 5. **Signature** : Nicolas valide-t-il ce texte (signature « Nicolas de Boccard ») ou « Équipe Bis Repetita » ?
 6. Hors périmètre, signalé : la meta de `/services/boxe-femme` et `docs/tarifs-reference.md` mentionnent encore une « séance d'essai gratuite », contraire à la décision d'octobre 2026.
+
+---
+
+## Mise à jour du lot 2027 T1 (16 déc. 2026)
+
+- Requête principale : séance de boxe femme (inchangée). Secondaires : boxe femme Genève, boxe femme tonifier, boxe sans contact (volumes : n.m. au lot). Intention unique : savoir ce qui change dans une séance pour une femme.
+- Date : 2027-03-08. Page servie : /services/boxe-femme. Ancien format blockquote remplacé par `<Tldr>` ; images et champ `image` retirés (génération plus tard).
+- Angle face aux voisins : déroulé de séance et cinq points corporels avec niveau de preuve. Débutante et peurs : guide complet (renvoi). Cycle : boxe-regles-cycle-menstruel (renvoi). Silhouette : effet-boxe-corps-femme-geneve (renvoi). Tenue et gants : articles dédiés (renvois).
+- Gatekeeper : PASS. Aucun article existant ne porte la requête « séance de boxe femme » ; un LLM ne donne ni le déroulé du studio ni le prêt de gants, ni la règle de contact.
+- Plan H2 (questions) : version allégée ? ; séance type de 60 min ? ; que change le corps ? (H3 plancher pelvien) ; le cycle ? ; après une grossesse ? ; « tonifier » ?
+- Liens posés (`linksNow`) : /services/boxe-femme, boxe-femme-geneve-guide-complet, boxe-regles-cycle-menstruel, gants-de-boxe-femme-debutante, boxe-sans-contact-pour-qui, tenue-boxe-femme-protections, effet-boxe-corps-femme-geneve, cours-de-boxe-entre-amies-geneve. Différés, non posés : boxe-ou-pilates-se-tonifier, reprendre-boxe-apres-grossesse. Lien boxe-femme-massive-epaules-geneve retiré (page en fusion).
+- Faits retirés : première séance offerte (CTA, description, Round by Round) ; position du studio sur le post-partum (remplacée par renvoi au professionnel de santé) ; mention « coaching privé ou duo pour les premières séances » (contradiction avec l'absence de prérequis).

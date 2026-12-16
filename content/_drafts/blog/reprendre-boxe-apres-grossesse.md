@@ -1,43 +1,53 @@
 ---
 slug: reprendre-boxe-apres-grossesse
-status: brief
-planned_pubDate: 2027-01-14
+status: needs_owner_review
+planned_pubDate: 2027-03-29
+page_served: /services/boxe-femme
 module: C
 module_secondary: B
 page_type: article
-primary_keyword: boxe après grossesse
+primary_keyword: sport post partum
 created_on: 2026-10-17
-source_plan: docs/seo/plan-editorial-2026-10-11.md §5 (réserve)
-health_review_required: true
-health_review_note: "relecture par une sage-femme ou une physiothérapeute (rééducation périnéale) avant publication"
+updated_on: 2026-12-16
+source_plan: docs/seo/plan-editorial-2027.md (calendrier T1 2027)
+health_review_required: false
+health_review_note: "relecteur non requis (décision du 16 déc. 2026) ; passages santé à valider par le propriétaire (voir production.log)"
 ---
 
-# Brief SEO : Boxe après une grossesse : quand reprendre, comment
+# Brief SEO : Sport post-partum : reprendre la boxe pas à pas (mis à jour le 16 déc. 2026)
 
-> **YMYL fort.** Chaque affirmation santé porte un statut de preuve (voir « Claims et statut de preuve »). **Relecture par une sage-femme ou une physiothérapeute (rééducation périnéale) avant publication** (plan §5 et §6.6) : sans relecteur nommé, l'article ne part pas. Aucune promesse médicale, aucune injonction à « retrouver son corps d'avant », aucune peur instrumentalisée. L'article parle de la **reprise après l'accouchement** ; la boxe pendant la grossesse est hors périmètre (renvoi vers l'avis médical).
+> **YMYL fort.** Chaque affirmation santé porte un niveau de preuve. Pas de relecteur requis (décision du 16 déc.), publication à la date prévue, relecture après coup. Aucune promesse médicale, aucune injonction à « retrouver son corps d'avant ». Périmètre : reprise après l'accouchement, avec la boxe pendant la grossesse fusionnée en un H2 court (règle du plan : un seul article grossesse).
 
-## Décisions requises
+## Mise à jour du 16 déc. 2026
 
-D1 bloque la publication, pas la rédaction ; D2 et D3 bloquent le H2 « Reprendre au studio » ; la date du 14 janvier tient seulement si D1 est levée avant le 7 janvier (sinon l'article glisse à la place suivante).
+- Requête principale changée : « boxe après grossesse » devient **sport post partum** (requête du calendrier ; volume n.m., le volume « sport enceinte » est de 10 par mois en Suisse romande). Secondaires : boxe après grossesse, reprendre le sport après accouchement, boxe femme enceinte (10, fusionnée), plancher pelvien reprise sport, diastasis reprise du sport, sport après césarienne (volumes n.m.).
+- Intention unique : savoir quand et comment reprendre une activité après un accouchement, la boxe sans impact comme cas d'application.
+- D1 (relecteur) levée par la décision du 16 déc. D2 et D3 : rien n'est affirmé sur ce que le studio fait pour le post-partum (consigne du lot) ; seul le protocole générique documenté est décrit. Signature « Équipe Bis Repetita ».
+- Date : 2027-03-29 (calendrier du lot).
+- Gatekeeper : PASS. La requête ne recoupe ni `seance-boxe-femme-specificites` (un point sur cinq, renvoi) ni `boxe-ou-pilates-se-tonifier` (cas où le Pilates précède, renvoi). Un LLM suffirait pour des conseils génériques de reprise, mais pas pour la séparation impact et sans impact appliquée à la boxe ni pour les limites assumées (aucune étude sur la boxe) ; risque moyen, trafic faible, valeur de crédibilité.
+- Angle : dire ce qui est établi (consensus pour la course), ce qui est inféré (boxe), et ce que le studio n'affirme pas.
+- Structure retenue (H2 en questions) : quand reprendre ? ; la visite post-natale suffit-elle ? ; pourquoi le périnée et le ventre d'abord ? ; que reprendre en boxe ? ; et pendant la grossesse ? ; première séance. Puis FAQ (césarienne, fuites, poids, douleurs), conclusion, CTA unique `/#planning`, sources.
+- Liens posés (`linksNow`) : /services/boxe-femme, seance-boxe-femme-specificites, boxe-femme-geneve-guide-complet, boxe-menopause-os-equilibre, boxe-ou-pilates-se-tonifier, boxe-certificat-medical-contre-indications, la-boxe-est-elle-dangereuse-blessures-loisir. Aucun lien différé. Aucun lien physio (domaine inconnu).
+- Sources rouvertes le 16 déc. : Santé.fr (Santé publique France) sur l'après-accouchement et la grossesse ; blog BJSM sur Goom 2019 (12 semaines, évaluation, tests) ; Sperstad 2016 (60 / 45,4 / 32,6 %) ; Pires 2020 (25,9 %, 9 études) ; résumé Delphi BJSM 2024 (par recherche) ; ACOG 804 (résumé).
 
-| # | Décision | Qui | Bloque |
-|---|---|---|---|
-| D1 | **Relecteur santé** : nom et profession (sage-femme ou physiothérapeute spécialisée en rééducation périnéale) ; relecture du texte complet avant publication ; mention publiée ou non (« relu par … ») ; statut de preuve de chaque affirmation vérifié. Sans relecteur, **pas de publication** | Jon / Nicolas | la publication |
-| D2 | **Politique d'accueil du studio** : le studio accueille-t-il une personne en post-partum ? À partir de quel délai ? Exige-t-il un accord écrit du médecin ou de la sage-femme avant la première séance ? Quels formats (Solo seulement, ou aussi Round by Round) ? Sans réponse, le H2 « Reprendre au studio » se limite à : « parlez-en au coach avant de réserver ; il adapte la séance » | Nicolas | le H2 studio |
-| D3 | **Variantes sans impact** : le coach propose-t-il, sur demande, une séance sans saut ni corde (pas chassé, ombre, pattes d'ours à vitesse réduite) ? Quelle règle pour les sautillés (le protocole d'adaptation générique `br2-05` ne le dit pas) ? | Nicolas | le H2 studio |
-| D4 | **Périmètre et vocabulaire** : confirmer (a) hors périmètre : pendant la grossesse ; (b) aucun vocabulaire de perte de poids ni de « retrouver son corps » ; (c) aucune mention d'Eliza (coach fitness femme) sans son accord (`proofs.md`) | Jon / Nicolas | la rédaction |
-| D5 | **Date et signature** : date provisoire jeudi 14 janvier 2027, laissant trois semaines à la relecture (D1) ; signature « Équipe Bis Repetita » par défaut, « Nicolas de Boccard » seulement après relecture du texte | Jon / Nicolas | la publication |
+## Faits retirés
+
+- Politique d'accueil du studio en post-partum (délai, accord écrit, formats) : non tranchée dans le dépôt, retirée (consigne : rien sur le post-partum au studio).
+- Variante sans saut « sur demande » : réponse de Nicolas du 19 oct. non reprise (même consigne).
+- Brassière et douleur mammaire (Brown 2014), allaitement : source non rouverte, retirés.
+- Chiffre « 20,7 % à l'effort » (Pires 2020) : non retrouvé, retiré. HAS 2022 et Gluppe 2018 : PDF illisible, non cités.
+- Cas client, citation, anecdote de coach, mention de coach nommé : aucun fait documenté (I de CRISP sauté).
 
 ## Metadata
 - Slug: reprendre-boxe-apres-grossesse
 - Slug rationale: 4 mots, verbe d'action + sport + moment, sans date ; « grossesse » plutôt que « post-partum » (terme technique moins recherché) ; garde la place pour un futur `boxe-pendant-la-grossesse` sans conflit.
 - Page type: article
 - Module: C (YMYL / santé) + B (ancrage local Genève dans le seul H2 studio)
-- Target word count: 1 500 – 1 900 mots
-- Primary keyword: boxe après grossesse
+- Target word count: 1 500 à 1 900 mots
+- Primary keyword: sport post partum (changé le 16 déc., ex « boxe après grossesse »)
 - Intention de recherche (unique) : informationnelle, comprendre quand et comment reprendre la boxe après un accouchement. Pas « boxe enceinte » (hors périmètre), pas « perdre le poids de la grossesse » (interdit), pas « boxe et plancher pelvien » en général (traité à la marge dans l'article du 22 oct.).
 - Date: 2026-10-17
-- Date de publication prévue : jeudi 14 janvier 2027 (provisoire, voir D5) ; contenu evergreen, pic de recherche attendu en janvier mais non vérifié
+- Date de publication prévue : lundi 29 mars 2027 (calendrier du lot)
 - Persona: sous-persona B, la femme débutante ou ancienne pratiquante en reprise (28–42 ans). Questions : 1. À partir de quand puis-je reprendre la boxe après mon accouchement ? 2. Qu'est-ce que je dois éviter au début ? 3. Mon ventre, mon plancher pelvien : comment savoir que je suis prête ?
 - Tonalite: sobre, factuelle, rassurante sans minimiser ; « respectueux, explicite » (`docs/brand/voice.md`, femme). Expliquer chaque terme technique entre parenthèses (diastasis, plancher pelvien). Jamais d'injonction ni de culpabilisation.
 - Registre: vouvoiement systématique, pas d'exclamation, pas de superlatif.
@@ -45,122 +55,10 @@ D1 bloque la publication, pas la rédaction ; D2 et D3 bloquent le H2 « Reprend
 - Contexte charge depuis: seo-context.md ✓ (`docs/seo/context.md`, `docs/brand/identity.md`, `message.md`, `voice.md`, `patte-ecrite.md`, `anti-patterns.md`, `proofs.md`, `themes.md`, `docs/business/profile.md`, `docs/tarifs-reference.md`, `PRODUCT.md`, `docs/_research/2026-10-17-concurrence-serp.md`, plan éditorial §1, §2, §5, §6, `docs/_research/2026-10-17-sources-sante-parent-enfant-femmes.md` §B4–B6). Pas de `docs/seo/content-map.md` ni de `docs/seo/competitors.md` : maillage établi par `ls src/content/blog`, `ls -R src/pages` et `docs/seo/maillage.md`.
 - Research bundle (`.seo-data/`) : aucun `keywords-*.json` ni `serp-*.json` pour ce sujet ; GSC (25 mars–23 juin 2026) : aucune requête post-partum. Pas de DataForSEO. Gatekeeper : `.seo-data/gatekeeper-reprendre-boxe-apres-grossesse.json` (PASS conditionnel, voir D1). Pas de `entities-*.json` (critère 17 non applicable).
 
-## Snippet recommande
+## Snippet recommandé
 
-> **Exception projet** : le `title` du frontmatter est rendu comme H1 (pas de champ `seoTitle`). Un seul texte sert de title et de H1 ; la règle « H1 ≠ title » ne s'applique pas ici (plan §6.3).
-
-- Title (= H1) : Boxe après une grossesse : quand reprendre, comment (51 car.)
-- Meta description : Visite des 6 semaines, plancher pelvien, impacts : ce que disent les recommandations sur la reprise du sport après un accouchement, et la place de la boxe. (155 car.)
-
-## Snippet variantes
-
-| Angle | Title (= H1) | Meta description |
-|---|---|---|
-| **Expertise (E-E-A-T)** — recommandée | Boxe après une grossesse : quand reprendre, comment (51 car.) | Visite des 6 semaines, plancher pelvien, impacts : ce que disent les recommandations sur la reprise du sport après un accouchement, et la place de la boxe. (155 car.) |
-| **Solution (douleur)** | Reprendre la boxe après un bébé : par où commencer (50 car.) | Reprise de la boxe après un accouchement : ce qui peut commencer tôt, ce qui attend, et comment le coach adapte votre première séance. (134 car.) |
-| **Local (GEO)** | Boxe après une grossesse à Genève : reprendre en douceur (56 car.) | Reprendre la boxe à Genève après un accouchement : repères médicaux, séances sans saut ni contact, et ce que le studio demande avant de commencer. (146 car.) |
-
-**Recommandation** : variante Expertise. La requête est informationnelle et sensible : la meta promet des recommandations sourcées, ce que les pages « sport post-partum » génériques n'offrent pas pour la boxe. Les mentions « Genève » et « studio » restent dans le corps (H2 studio), pas dans le title (la requête n'est pas locale).
-
-## Keyword Cluster
-
-Volumes : **non vérifiés** (pas de DataForSEO). Aucune de ces requêtes n'apparaît dans l'export GSC mars–juin 2026 consulté.
-
-| Role | Keyword (query brut) | Volume | Placement | Formulation naturelle (prose) |
-|---|---|---|---|---|
-| **Principal** | boxe après grossesse | Non vérifié | Title/H1, meta, 100 premiers mots, Notre avis | reprendre la boxe après une grossesse |
-| Secondaire | reprendre le sport après accouchement | Non vérifié | Intro, H2 1 | reprendre le sport après un accouchement |
-| Secondaire | boxe post-partum | Non vérifié | H2 2, body | la boxe après l'accouchement |
-| Secondaire | sport post-partum quand reprendre | Non vérifié | H2 1, FAQ | quand reprendre une activité physique après la naissance |
-| Secondaire | diastasis reprise du sport | Non vérifié | H3 plancher et ventre | le diastasis des grands droits et la reprise du sport |
-| Secondaire | plancher pelvien reprise sport | Non vérifié | H3 plancher et ventre | le plancher pelvien après un accouchement |
-| Secondaire | visite post-natale 6 semaines sport | Non vérifié | H3 visite | la visite des six semaines après l'accouchement |
-| Long-tail | peut-on faire de la boxe après un accouchement | Non vérifié | intro, H2 3 | boxer après un accouchement |
-| Long-tail | fuites urinaires sport après accouchement | Non vérifié | H3 plancher et ventre, FAQ | les fuites urinaires à l'effort après une naissance |
-| Long-tail | sport après césarienne quand reprendre | Non vérifié | FAQ | reprendre le sport après une césarienne |
-| Long-tail | reprendre la boxe après bébé sans impact | Non vérifié | H2 3 | reprendre sans sauts ni impacts |
-
-**Rappel au writer** : dans le corps de l'article, utiliser toujours la colonne « Formulation naturelle », jamais la forme brute du query (`writing-rules.md` règle 10). « Round by Round » et « Small Group » sont des noms de formats : majuscules conservées, sans guillemets.
-
-## Structure
-
-Contrat de fin d'article : FAQ → Conclusion → CTA unique → Sources. 5 H2, au plus 3 H3 par H2, aucun H4.
-
-**Disclaimer (italique, juste sous l'intro, avant la première H2)** : *Cet article ne remplace pas l'avis de votre médecin, de votre sage-femme ou d'un·e physiothérapeute. Chaque accouchement et chaque récupération sont différents ; en cas de douleur, de fuites urinaires, de sensation de pesanteur ou de saignement, parlez-en à un professionnel de santé avant de reprendre.* Mention « Relu par … » si D1 le permet.
-
-### Avant le premier H2 : encart « L'essentiel en bref » + réponse directe
-Keywords: boxe après grossesse, reprendre le sport après accouchement
-Bloc AEO: Self-contained
-Contenu:
-- Encart `Tldr` (composant existant) en 4 points, **chacun avec son statut de preuve** : la visite des six semaines n'est pas un feu vert pour les impacts [consensus, lignes directrices de course] ; un retour par étapes, à l'écoute des symptômes, est recommandé [consensus d'experts] ; la boxe sans saut ni contact peut reprendre avant les impacts, selon l'avis de votre professionnel de santé [inférence du studio] ; aucune étude n'a mesuré la reprise de la boxe elle-même [limite].
-- Réponse directe en 2–3 phrases (BLUF) : il n'existe pas de date unique. Les recommandations disponibles concernent la reprise de la course (au moins trois mois et une série de tests avant les impacts) ; la boxe mélange des gestes sans impact (garde, frappes au sac, ombre) et des gestes à impact (corde, sautillés), qu'on peut dissocier. L'article donne les repères, dit ce qui est établi et ce qui ne l'est pas, et décrit comment le studio adapte une première séance.
-- Vocabulaire : pas de « retrouver son corps d'avant », pas de perte de poids, pas de « remise en forme express » (D4).
-
-### H2: Quand reprendre : ce que disent les recommandations
-Keywords: quand reprendre une activité physique après la naissance, reprendre le sport après accouchement
-Bloc AEO: Evidence-sandwich
-Contenu:
-Ouverture sobre : il n'y a pas de date unique ; ce que l'on sait vient d'organismes de santé et de physiothérapeutes. Tableau de statuts en fin de section (consensus / débattu / limite).
-
-**H3 : La visite des six semaines n'est pas un feu vert pour l'impact**
-Lignes directrices britanniques sur la reprise de la course postnatale (Goom, Donnelly, Brockwell, 2019, SRC-001, statut **consensus**, reconnu par la Chartered Society of Physiotherapy) : attendre **au moins trois mois** et passer une série de tests (charge, impact, force) avant un programme de retour ; la visite des six semaines n'autorise pas l'impact à elle seule. **Limite à écrire** : ce sont des lignes directrices pour la **course** ; leur transposition à la boxe est une inférence du studio (CLM-008). Synthèse francophone officielle : HAS 2022 (SRC-003, source à rouvrir avant citation).
-
-**H3 : Le plancher pelvien et le ventre passent d'abord**
-Explications entre parenthèses : le **plancher pelvien** (les muscles qui soutiennent vessie et utérus) ; le **diastasis des grands droits** (écartement des muscles du ventre). Données : fuites urinaires chez 25,9 % des sportives dans une méta-analyse (Pires et al. 2020, SRC-006, **population de sportives, pas de femmes en post-partum**, statut consensus sur la fréquence) ; diastasis « non normal » chez environ 60 % des primipares à six semaines, 45 % à six mois, 33 % à douze mois (Sperstad et al. 2016, SRC-004, calcul d'après le tableau, cohorte de 300 primipares). Message : fréquent, pas une fatalité, à évaluer par un·e physiothérapeute (bilan périnéal). **Statut débattu** : l'effet d'exercices spécifiques sur le diastasis n'est pas établi (CLM-005) ; **ne jamais écrire que la boxe « referme »** quoi que ce soit (CLM-009).
-
-**H3 : Les signaux à écouter, et quand demander un avis**
-Le consensus Delphi 2024 (Deering et al., SRC-002, statut **consensus, lu via résumé**) recommande une période de repos relatif, une progression graduelle et un ajustement selon les symptômes pelviens ou musculosquelettiques, le sommeil, la santé mentale, l'allaitement et la disponibilité énergétique. Écrire en conséquence : fuites, sensation de pesanteur, douleur, fatigue qui s'aggrave → on s'arrête et on en parle à un·e professionnel·le. Ne pas dresser de liste de signes cliniques au-delà de ce qui est sourcé.
-
-### H2: Ce que la boxe demande au corps, et ce qui peut attendre
-Keywords: boxe post-partum, reprendre la boxe après bébé sans impact
-Bloc AEO: Comparison
-Contenu:
-Tableau (module C, statut en dernière colonne) : Élément de séance | Ce qu'il sollicite | Impact | Quand (repère) | Statut. Lignes : respiration et mobilité d'échauffement ; garde et ombre sans saut ; frappes au sac et aux pattes d'ours à vitesse réduite ; renforcement au poids du corps ; corde à sauter et sautillés ; enchaînements rapides et déplacements vifs ; contact. Colonne « Quand » : « selon l'avis de votre professionnel de santé » pour les lignes sans impact ; « après les critères de reprise de l'impact (au moins 3 mois et tests, voir CLM-001) » pour les lignes avec impact ; « pas dans cet article » pour le contact. **Tout le tableau est une inférence du studio** (CLM-008) : le dire dans une phrase avant le tableau. Phrase obligatoire : aucune étude n'a mesuré la reprise de la boxe après un accouchement.
-
-### H2: Reprendre au studio : comment se passe la première séance
-Keywords: peut-on faire de la boxe après un accouchement, reprendre la boxe après bébé sans impact
-Bloc AEO: Step-by-step
-Contenu:
-**Attend D2 et D3.** Contenu possible, protocole générique de `proofs.md` (échange initial, observation à l'échauffement, contenu et intensité adaptés) : avant de réserver, dire au coach que vous reprenez après une naissance ; échange sur votre accord médical et vos symptômes ; séance construite sans impact ni contact ; intensité réglée sur votre ressenti du jour. Formats : Solo (CHF 120 la séance) pour être observée de près ; Round by Round (CHF 40, 8 personnes au plus, 1 coach, 50 minutes, sans échange de coups) quand vous êtes prête, sous réserve de D2. **Ne présenter aucune adaptation comme « sûre » ou « garantie »**. Ne pas citer de cas client ni de témoignage (aucun). Ancrage local : La Voie-Creuse 16, près de la place des Nations.
-**« Notre avis » (fin de ce H2, blockquote)** : `> **Notre avis :** …` en 3–4 phrases. Contenu attendu (à valider par la relecture D1) : reprenez d'abord ce qui n'a pas d'impact, quand votre professionnel de santé vous y autorise, et gardez les sauts et les enchaînements rapides pour plus tard ; une séance Solo permet au coach d'ajuster à chaque round. Ce n'est pas le bon moment si vous avez des symptômes pelviens, une douleur, ou aucun avis médical : consultez d'abord. Le Pilates peut être un meilleur point de départ dans les premières semaines (renvoi vers `boxe-ou-pilates-se-tonifier`, qui le dit déjà).
-
-### H2: Questions fréquentes sur la boxe après une grossesse
-Keywords: sport après césarienne quand reprendre, fuites urinaires sport après accouchement
-Bloc AEO: Self-contained (chaque réponse lisible seule, 40–80 mots)
-Contenu:
-Trois H3 :
-**H3 : Et après une césarienne ?** Aucun repère spécifique à la boxe n'a été retrouvé dans nos sources : se référer à l'avis du médecin ou de la sage-femme, sans donner de délai.
-**H3 : L'allaitement change-t-il quelque chose ?** Le consensus Delphi 2024 cite l'allaitement parmi les facteurs d'ajustement (CLM-002) ; prévoir une brassière bien ajustée (douleur mammaire à l'effort : 32 % des coureuses du marathon de Londres, Brown et al. 2014, SRC-008, **source à rouvrir**). Pas d'autre affirmation.
-**H3 : Les fuites urinaires à l'effort sont-elles normales ?** Fréquentes chez les sportives (25,9 %, SRC-006) mais pas une fatalité ; un·e physiothérapeute en rééducation périnéale peut évaluer. Pas de remboursement ni de tarif cités.
-
-### H2: Conclusion : un retour par étapes
-Keywords: 
-Bloc AEO: —
-Contenu:
-80–120 mots. Reprendre n'est pas une course ; l'étape suivante dépend de votre récupération. Ancrage local : studio La Voie-Creuse 16, près de la place des Nations, un ring. CTA unique : « Réserver une première séance » → `/#planning`, avec la mention « après avis de votre professionnel de santé ». Puis section Sources.
-
-## Maillage interne (liens sortants)
-
-Toutes les cibles existent (`src/pages`, `src/content/blog`) ou sont planifiées avec leur date de publication (toutes antérieures au 14 janv. 2027) ; vérifié le 2026-10-17.
-
-| Ancre | Cible | Section | Obligatoire |
-|---|---|---|---|
-| la boxe pour les femmes, au studio | /services/boxe-femme | Intro (hub, en haut de contenu) | oui |
-| ce qui change vraiment dans une séance pour femme | /blog/seance-boxe-femme-specificites (publié le 22 oct. 2026) | Reprendre au studio : comment se passe la première séance | oui |
-| l'effet de la boxe sur le corps d'une femme | /blog/effet-boxe-corps-femme-geneve | Ce que la boxe demande au corps, et ce qui peut attendre | non |
-| boxe ou Pilates pour se tonifier | /blog/boxe-ou-pilates-se-tonifier (publié le 27 oct. 2026) | Reprendre au studio : comment se passe la première séance | oui |
-| le coaching solo | /services/coaching-solo | Reprendre au studio : comment se passe la première séance | oui |
-| les cours Round by Round | /services/round-by-round | Reprendre au studio : comment se passe la première séance | non |
-| combien de séances par semaine quand on débute | /blog/combien-seances-boxe-par-semaine-debutant | Questions fréquentes sur la boxe après une grossesse | non |
-| choisir ses premiers gants | /blog/gants-de-boxe-femme-debutante | Questions fréquentes sur la boxe après une grossesse | non |
-| Réserver une première séance | /#planning | Conclusion | oui |
-
-Liens à poser **hors de cet article, le 14 janv. 2027** :
-- `seance-boxe-femme-specificites` → point « post-partum » : « reprendre la boxe après une grossesse, en détail » → `/blog/reprendre-boxe-apres-grossesse`.
-- `boxe-ou-pilates-se-tonifier` → passage « post-partum récent » : même ancre.
-- `boxe-femme-geneve-guide-complet` → section reprise : « reprendre après une naissance ».
-- `/services/boxe-femme` → FAQ ou bloc d'articles liés.
-- `boxe-menopause-os-equilibre` (26 nov.) → mention du plancher pelvien : « le plancher pelvien après un accouchement ».
+- Title (= H1) : Sport post-partum : reprendre la boxe pas à pas (47 car.)
+- Meta description : Sport post-partum : quand reprendre, ce qui passe avant l'impact, et la place de la boxe sans saut ni contact. Repères sourcés, avis médical d'abord. (149 car.)
 
 ## Image Briefs
 
@@ -206,10 +104,7 @@ Date de l'analyse : 2026-10-17 (SERP du sujet non observée : à ouvrir avant la
 **Risque de cannibalisation interne** : `seance-boxe-femme-specificites` (22 oct.) traite le post-partum en **un point** parmi cinq (« reprise de l'impact pas avant environ 3 mois, sur tests ») ; `boxe-ou-pilates-se-tonifier` (27 oct.) le cite comme cas où le Pilates est préférable. Cet article est l'approfondissement : ne pas recopier ces passages, les lier. Pas de recoupement avec `effet-boxe-corps-femme-geneve` (effet, pas reprise).
 
 ## CTA cible
-- Lead chaud: /#planning — « Réserver une première séance » — conclusion (CTA unique), avec la mention « après avis de votre professionnel de santé ».
-- Lead tiède: /services/boxe-femme — « Découvrir la boxe pour les femmes » — fin du H2 studio.
-- Nurturing: `seance-boxe-femme-specificites`, puis `combien-seances-boxe-par-semaine-debutant`.
-- Interdit : séance d'essai gratuite ; urgence ; promesse de perte de poids ; injonction culpabilisante.
+- Unique : `/#planning`, titre « Réserver une séance », conclusion, avec la mention « après l'avis de votre professionnel de santé ». Interdit : essai ou séance offerte, urgence, promesse de perte de poids, injonction culpabilisante.
 
 ## Sources
 
@@ -242,6 +137,8 @@ Sources de la recherche du 2026-10-17 (`docs/_research/2026-10-17-sources-sante-
 | CLM-008 | Les gestes de boxe sans impact (garde, ombre, frappes au sac à vitesse réduite) peuvent reprendre avant les gestes à impact (corde, sautillés) ; aucune étude n'a mesuré la reprise de la boxe après un accouchement. | hypothesis (inférence du studio, à présenter comme telle ; relue par le professionnel de santé (D1)) | — |
 | CLM-009 | La boxe referme le diastasis, répare le plancher pelvien, permet de retrouver son corps d'avant ou de perdre le poids de la grossesse ; une adaptation est « sûre » ou « garantie ». | forbidden (promesse médicale ou de résultat interdite) | — |
 
+
+Mise à jour du 16 déc. : CLM-001 reformulé (au moins 12 semaines avant de planifier un retour à la course, évaluation par un·e physiothérapeute de santé pelvienne, tests de charge et d'impact ; la mention « visite des 6 semaines n'est pas un feu vert » n'est pas dans la source rouverte, retirée). CLM-004 confirmé : 60,0 % à 6 semaines, 45,4 % à 6 mois, 32,6 % à 12 mois (effectifs 285, 198, 178). CLM-006 : 25,9 % (méta-analyse, 9 études, sports à fort impact), le 20,7 % est retiré. CLM-010 : Santé.fr conseille d'éviter les sports de combat pendant la grossesse (consensus, source française). CLM-011 : césarienne, environ deux mois pour la reconstitution de la paroi abdominale (Santé.fr).
 ## Donnees brutes
 - Prix (`docs/tarifs-reference.md`) : Solo CHF 120 la séance ; Round by Round CHF 40 la séance. **Packs : ne pas les citer.**
 - Protocole de séance (`br2-05`, `proofs.md`) : échange initial, observation à l'échauffement, contenu et intensité adaptés à l'état du jour. Règle bénéfices (`br2-08`) : « potentiels et variables selon les personnes », jamais « soigne, guérit ou remplace un traitement ».
@@ -265,10 +162,3 @@ Sources de la recherche du 2026-10-17 (`docs/_research/2026-10-17-sources-sante-
 ## Spec machine
 Spec draft : `content/_drafts/blog/reprendre-boxe-apres-grossesse.spec.draft.json` (sans hashes). Artefact gatekeeper : `.seo-data/gatekeeper-reprendre-boxe-apres-grossesse.json`. La finalisation (`finalize_spec.py --research-artifact gatekeeper=…`) reste à faire après les décisions bloquantes ; l'image spec suivra la spec finalisée.
 
-## Réponses de Nicolas (2026-10-19)
-
-- **D2 politique d'accueil** : feu vert médical requis avant de reprendre au studio.
-- **D3 variantes** : variante sans saut proposée sur demande.
-- **D4 (c)** : aucun prénom de coach (Eliza comprise) sans accord écrit.
-- **D5 signature** : « Équipe Bis Repetita ».
-- **Restent ouverts** : D1 relecteur santé (bloque la publication) ; délai minimal et forme du feu vert (écrit ou non) ; formats ouverts en post-partum (Solo seulement ou aussi RbR).
