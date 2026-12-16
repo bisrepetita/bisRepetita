@@ -1,11 +1,11 @@
 ---
 slug: reprendre-boxe-six-semaines-bases
-status: brief
-planned_pubDate: 2026-12-29
+status: needs_owner_review
+planned_pubDate: 2027-01-04
 module: B
 module_secondary: E
 page_type: article
-primary_keyword: reprendre la boxe en janvier
+primary_keyword: reprendre le sport
 created_on: 2026-10-17
 source_plan: docs/seo/plan-editorial-2026-10-11.md §5 (réserve)
 ---
@@ -266,3 +266,15 @@ Spec draft : `content/_drafts/blog/reprendre-boxe-six-semaines-bases.spec.draft.
 - **Accès** : aucun prérequis pour Round by Round (on peut reprendre directement en collectif) ; première séance RbR offerte ; pas d'essai gratuit en privé ; séance privée sans minutage fixe. Small Group 2 à 8, groupe stable.
 - **Horaires** : lun.–ven. 9 h 30–19 h 30, sam. 9 h–18 h, dim. 10 h–18 h.
 - **Restent ouverts** : D2 dates de fermeture de Noël et du Nouvel An, et disponibilité RbR / Small Group en janvier ; D3 fréquence ; D5 date. Signature : « Équipe Bis Repetita ».
+
+## Mise à jour du lot T1 2027 (16 déc. 2026) : fait foi sur ce qui précède
+
+- **Requête principale** : `reprendre le sport` (n.m., recherche sujets-articles : 10). Secondaires : reprendre la boxe en janvier, reprendre la boxe après une pause (n.m.). Changée par rapport au brief d'octobre (`reprendre la boxe en janvier`) pour suivre le calendrier 2027.
+- **Intention unique** : planifier une reprise ou un début avec un cadre de six semaines.
+- **Angle** : un calendrier en trois paliers de deux semaines, honnête sur ses limites ; ne refait ni la fréquence (`combien-seances-boxe-par-semaine-debutant`), ni les prix, ni le comparatif de formats.
+- **Gatekeeper** : PASS. Aucun article existant ou du lot ne porte cette requête ; le plan en paliers est la proposition du studio (fait propre), donc un LLM ne le produit pas à l'identique. Condition : validation du plan par Nicolas.
+- **Plan H2** : avant de reprendre ; semaines 1-2 ; semaines 3-4 ; semaines 5-6 ; quel format ; après les six semaines ; FAQ ; conclusion.
+- **Liens posés (`linksNow`)** : /cours-de-boxe-geneve, /services/round-by-round, combien-seances-boxe-par-semaine-debutant, premier-cours-de-boxe-preparation, prix-cours-boxe-geneve-2026. **Différés (non liés)** : shadow-boxing-comment-faire, garde-et-deplacements-boxe, coups-de-base-boxe, boxer-le-matin-ou-a-midi-geneve, combien-de-temps-pour-apprendre-la-boxe, cours-boxe-prive-petit-groupe-collectif, round-by-round-deroule-seance.
+- **Affirmations et sources** : OMS 150 min/semaine (consensus, page consultée le 16 déc. 2026) ; Lally 2010, 96 volontaires, 18 à 254 jours, une occasion manquée sans effet notable (consensus modéré, comportements non sportifs, résumé relu via Crossref) ; Lauersen 2014, renforcement et blessures sportives, 25 essais (consensus, abstract confirmé par recherche, page éditeur non ouverte).
+- **Faits retirés** : décisions D2 (fermetures de Noël, dates de départ), exemple de calendrier daté, bilan avec le coach (existence non confirmée), première séance offerte (retirée le 15 déc.), horaires du studio, prix du Small Group (« sur demande »), lien vers `equipement-boxe-debutant-geneve` (fusionné), `coaching-solo` et `small-group-training` (hors `linksNow`), lettre I de CRISP (aucun fait vécu confirmé).
+- Les réponses de Nicolas du 19 oct. mentionnant une première séance offerte sont périmées.

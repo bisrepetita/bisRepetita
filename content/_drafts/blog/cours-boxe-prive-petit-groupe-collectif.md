@@ -1,7 +1,7 @@
 ---
 slug: cours-boxe-prive-petit-groupe-collectif
-status: brief
-planned_pubDate: 2026-10-20
+status: needs_owner_review
+planned_pubDate: 2027-01-25
 module: E
 module_secondary: B
 page_type: article
@@ -280,3 +280,14 @@ Aucune ne bloque la rédaction ; les n° 1 et 3 doivent être tranchées avant p
 - `docs/tarifs-reference.md` (« Première séance d'essai offerte »), la meta de `/services/round-by-round` et celle de `/services/small-group-training` (« Essai gratuit ») contredisent la décision d'octobre 2026. Ne rien en reprendre ; correction des pages hors périmètre.
 - Pas de volumes, pas de SERP Google.ch : priorité fondée sur l'intention et le trou de SERP, pas sur des volumes.
 - `seo-gatekeeper` non lancé : la finalisation de la spec (`finalize_spec.py`) exigera cet artefact.
+
+## Mise à jour 2027 (lot janvier, 2027-01-25)
+
+- Requête principale unique : « cours de boxe privé ou collectif » (volume n.m.) ; secondaires : coach boxe privé Genève, cours de boxe petit groupe Genève, cours collectif boxe Genève (n.m.). Requête inchangée.
+- Intention unique : choix de format. Pas « combien » (renvoi vers prix-cours-boxe-geneve-2026), pas « premier cours » (renvoi vers premier-cours-de-boxe-preparation).
+- Angle : comparatif des formats du studio avec verdict « Notre avis », plus une section studio privé / club reprise de studio-boxe-prive-vs-salle-classique-geneve (fusion 301 le même jour), sans nommer de club.
+- Gatekeeper : PASS. Aucun article du lot ne porte la même requête ; le fait du studio (formats, effectifs, prix, sans échange de coups) n'est pas devinable par un LLM. Risque de recoupement avec prix-cours-boxe-geneve-2026 : prix à la séance seulement, packs renvoyés.
+- Plan H2 : différence privé/collectif ? ; formats et prix ? ; quand le coaching privé ? ; quand un groupe ? ; studio privé ou club ? ; quel cours selon l'objectif ?
+- Liens posés (linksNow) : /services/coaching-prive, /cours-de-boxe-geneve, /services/round-by-round, /services/coaching-duo-trio, prix-cours-boxe-geneve-2026, premier-cours-de-boxe-preparation, round-by-round-deroule-seance, reprendre-boxe-six-semaines-bases. Aussi les pages de service, /tarifs et /offrir-un-cours. linksDeferred : aucun. combien-seances-boxe-par-semaine-debutant cité sans lien (hors linksNow).
+- Affirmations et sources : Wulf 2010 (débattu, enfants 10-12 ans, lancer de football), Burke 2006 (consensus modéré, ancien), recommandations suisses hepa.ch adultes 150 à 300 min d'intensité modérée (consensus).
+- Faits retirés : séance Round by Round offerte et essai gratuit (retirés le 15 déc. 2026) ; prix de pack et date « vérifié en octobre 2026 » ; critère de passage au groupe ; mention de l'application de suivi et du minutage ; matériel « bandes » apporté à domicile (non confirmé) ; repère OMS dans la FAQ (remplacé par la source suisse) ; image de couverture (champ retiré).

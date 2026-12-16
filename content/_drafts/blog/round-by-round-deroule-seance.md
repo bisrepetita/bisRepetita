@@ -1,11 +1,10 @@
 ---
 slug: round-by-round-deroule-seance
-status: blocked
-blocked_by: minutage de la séance (durées) non fourni ; organisation et déroulé répondus le 2026-10-19 (voir « Réponses de Nicolas »)
-planned_pubDate: 2026-11-19
+status: needs_owner_review
+planned_pubDate: 2027-01-18
 module: B
 page_type: article
-primary_keyword: comment se passe un cours de boxe collectif
+primary_keyword: cours de boxe collectif
 created_on: 2026-10-17
 source_plan: docs/seo/plan-editorial-2026-10-11.md §4 n° 10
 ---
@@ -247,3 +246,19 @@ Sources de terrain (analyse SERP, à ne pas citer) : https://www.geneve.ch/theme
 - **Animateur (D5)** : tous les coachs peuvent animer sauf Eliza ; chaque coach a ses créneaux, visibles sur le planning. Aucun prénom de coach à publier sans accord écrit (Jon).
 - **Accès** : aucun prérequis, débutant bienvenu directement ; pas de questionnaire avant ; première séance gratuite ; ensuite CHF 40 à l'unité, packs et abonnements (renvoyer à /tarifs, ne pas inventer de prix). Séance de 50 min, en musique ; variante sans saut sur demande.
 - **Restent ouverts** : minutage (repli n° 9 du brief : décider avec Jon si une version sans durées chiffrées est acceptable) ; D3 liste des points de correction ; D6 requête (Jon) ; D7 images ; D8 « venez deux fois » ; D10 raison des rounds de 2 minutes.
+
+
+## Reprise du 2026-12-16 (lot 2027 T1) : ce paragraphe prime sur tout ce qui précède
+
+- Requête principale unique : « cours de boxe collectif » (calendrier du lot). Secondaires : comment se passe un cours de boxe collectif, Round by Round, boxe sans contact, cours de boxe débutant (volumes : n.m.).
+- Intention unique : savoir à quoi s'attendre avant de réserver un cours collectif.
+- Angle : le déroulé concret (échauffement, circuit de 4 stations en binômes, pattes d'ours, 2 à 3 tours), sans échange de coups. Différence avec les voisins : `premier-cours-de-boxe-preparation` couvre la tenue et un déroulé privé ; `boxe-sans-contact-pour-qui` le contact ; `prix-cours-boxe-geneve-2026` les tarifs. Ici : uniquement le déroulé du collectif, un renvoi suffit pour le reste.
+- Gatekeeper : PASS. La requête ne recoupe aucun article existant ni du lot (`cours-boxe-prive-petit-groupe-collectif` vise « privé ou collectif », autre intention). Un LLM ne peut pas fournir le circuit de 4 stations, la station pattes d'ours permanente ni le nombre de tours : faits du studio (réponses de Nicolas du 19 oct.).
+- Plan H2 : Qu'est-ce que le cours collectif Round by Round ? / Comment se déroule une séance de 50 minutes ? / Que se passe-t-il à la station pattes d'ours ? / Y a-t-il des coups échangés ? / Faut-il un niveau ou du matériel ? / Quelle intensité attendre ? / Combien ça coûte et comment réserver ? / FAQ.
+- Liens posés (`linksNow`) : /services/round-by-round, /cours-de-boxe-geneve, /blog/premier-cours-de-boxe-preparation, /blog/boxe-sans-contact-pour-qui, /blog/prix-cours-boxe-geneve-2026. Non posés (`linksDeferred`) : cours-boxe-prive-petit-groupe-collectif, comment-mettre-bandes-de-boxe.
+- Affirmations et sources : 150 min/semaine d'activité modérée (OMS, fiche mise à jour le 2026-11-04, consensus). Faits du studio : pages /services/round-by-round et /tarifs, réponses de Nicolas du 2026-10-19.
+
+### Faits retirés
+- Durées de l'échauffement, du retour au calme et de la récupération : non fournies, aucune durée chiffrée sauf « rounds de 2 minutes » (page du service) et 50 minutes au total.
+- « Première séance gratuite » (réponses du 19 oct.) : retirée le 15 déc. 2026.
+- Animateurs, prénoms de coachs, raison des rounds de 2 minutes, liste des points de correction (D3), « venez deux fois » : non publiés.
