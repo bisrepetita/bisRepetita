@@ -82,6 +82,53 @@ Les chemins sont ceux du frontmatter `image:` ou de la balise Markdown (racine `
 | boxe-menopause-os-equilibre | schema image-2 | repères du consensus (rendu HTML préféré) |
 | boxe-preparation-course-escalade | schema image-3 | semaine type sur 7 jours |
 
+## Inline existantes (à générer : crédits Gemini épuisés)
+
+Sujets prêts dans `visual/.generations/blog-v2-inline-pending.tsv` (preset, slug, sujet). Relance une fois les crédits rechargés, clé `GEMINI_API_KEY` dans l'environnement :
+
+```bash
+while IFS=$'\t' read -r preset slug subj; do
+  python3 scripts/generate-blog-image.py gemini "$preset" "$slug" "public/images/blog/v2/$slug.webp" "$subj" visual/refs/studio-nb-window.webp
+done < visual/.generations/blog-v2-inline-pending.tsv
+```
+
+Puis relire chaque image (logos sur les sacs, visages nets, mains en trop) comme pour le premier lot. Les portraits de Nicolas sont remplacés par un coach anonyme (de dos ou sans visage) ; mieux vaut y mettre une vraie photo de `src/assets/`. `burn-out-prevention-sport-cadres-geneve-1` est un schéma : hors IA.
+
+| slug | ancien chemin | nouveau chemin | texte alternatif proposé |
+|---|---|---|---|
+| a-quel-age-commencer-la-boxe | `/images/blog/a-quel-age-commencer-la-boxe-2.webp` (fichier absent) | `/images/blog/v2/a-quel-age-commencer-la-boxe-2.webp` (à générer) | Gants d'un pratiquant d'âge mûr qui frappent les pattes d'ours tenues par le coach, gros plan sur les mains en mouvement |
+| a-quel-age-commencer-la-boxe | `/images/blog/a-quel-age-commencer-la-boxe-3.webp` (fichier absent) | `/images/blog/v2/a-quel-age-commencer-la-boxe-3.webp` (à générer) | Coach qui corrige la garde d'un débutant d'une cinquantaine d'années, tous deux vus de dos |
+| activites-sportives-entreprise-geneve-comparatif | `/images/blog/activites-sportives-entreprise-geneve-comparatif-3.webp` (fichier absent) | `/images/blog/v2/activites-sportives-entreprise-geneve-comparatif-3.webp` (à générer) | Deux collègues en exercice technique, l'un tient les pattes d'ours, l'autre travaille un direct contrôlé |
+| activites-sportives-entreprise-geneve-comparatif | `/images/blog/activites-sportives-entreprise-geneve-comparatif-4.webp` (fichier absent) | `/images/blog/v2/activites-sportives-entreprise-geneve-comparatif-4.webp` (à générer) | Coach vu de dos qui montre la garde de boxe à deux participants |
+| boxe-confiance-en-soi-femme-geneve | `/images/blog/boxe-confiance-en-soi-femme-geneve-2.webp` (fichier absent) | `/images/blog/v2/boxe-confiance-en-soi-femme-geneve-2.webp` (à générer) | Coach qui ajuste la hauteur de la garde d'une femme, vue par-dessus son épaule |
+| boxe-confiance-en-soi-femme-geneve | `/images/blog/boxe-confiance-en-soi-femme-geneve-3.webp` (fichier absent) | `/images/blog/v2/boxe-confiance-en-soi-femme-geneve-3.webp` (à générer) | Appuis ancrés d'une femme en garde de boxe, cadrée de la taille aux pieds |
+| boxe-femme-massive-epaules-geneve | `/images/blog/boxe-femme-massive-epaules-geneve-2.webp` (fichier absent) | `/images/blog/v2/boxe-femme-massive-epaules-geneve-2.webp` (à générer) | Épaules et bras toniques d'une femme en garde, vus de dos, sans volume musculaire |
+| boxe-perte-de-poids-femme-geneve | `/images/blog/boxe-perte-de-poids-femme-geneve-3.webp` (fichier absent) | `/images/blog/v2/boxe-perte-de-poids-femme-geneve-3.webp` (à générer) | Femme tonique en garde devant un sac de frappe, silhouette de profil |
+| boxe-perte-de-poids-femme-geneve | `/images/blog/boxe-perte-de-poids-femme-geneve-4.webp` (fichier absent) | `/images/blog/v2/boxe-perte-de-poids-femme-geneve-4.webp` (à générer) | Mains du coach qui posent les bandes de boxe sur la main d'une débutante |
+| boxe-self-defense-femme-geneve | `/images/blog/boxe-self-defense-femme-geneve-2.webp` (fichier absent) | `/images/blog/v2/boxe-self-defense-femme-geneve-2.webp` (à générer) | Femme et coach face à face en garde, à distance, pendant un exercice de distance |
+| boxe-self-defense-femme-geneve | `/images/blog/boxe-self-defense-femme-geneve-4.webp` (fichier absent) | `/images/blog/v2/boxe-self-defense-femme-geneve-4.webp` (à générer) | Pratiquante debout en fin de séance qui retire ses bandes, vue de trois quarts dos, posture assurée |
+| burn-out-prevention-sport-cadres-geneve | `/images/blog/burn-out-prevention-sport-cadres-geneve-2.webp` (fichier absent) | `/images/blog/v2/burn-out-prevention-sport-cadres-geneve-2.webp` (à générer) | Homme en garde, concentré sur les pattes d'ours du coach, vu par-dessus son épaule |
+| burn-out-prevention-sport-cadres-geneve | `/images/blog/burn-out-prevention-sport-cadres-geneve-3.webp` (fichier absent) | `/images/blog/v2/burn-out-prevention-sport-cadres-geneve-3.webp` (à générer) | Coach vu de dos devant la fenêtre d'un studio vide, posture calme |
+| effet-boxe-corps-femme-geneve | `/images/blog/effet-boxe-corps-femme-geneve-2.webp` (fichier absent) | `/images/blog/v2/effet-boxe-corps-femme-geneve-2.webp` (à générer) | Haut du corps d'une femme en garde, coudes rentrés et dos droit, cadré sous le menton |
+| effet-boxe-corps-femme-geneve | `/images/blog/effet-boxe-corps-femme-geneve-3.webp` (fichier absent) | `/images/blog/v2/effet-boxe-corps-femme-geneve-3.webp` (à générer) | Femme face au sac de frappe juste après un coup, bras et sangle abdominale en légère tension |
+| gants-de-boxe-femme-debutante | `/images/blog/gants-de-boxe-femme-debutante-3.webp` (fichier absent) | `/images/blog/v2/gants-de-boxe-femme-debutante-3.webp` (à générer) | Mains d'une femme qui enroulent une bande de boxe autour du poignet, gants posés à côté |
+| la-boxe-est-elle-dangereuse-blessures-loisir | `/images/blog/la-boxe-est-elle-dangereuse-blessures-loisir-3.webp` (fichier absent) | `/images/blog/v2/la-boxe-est-elle-dangereuse-blessures-loisir-3.webp` (à générer) | Coach qui guide un débutant aux pattes d'ours, boxe loisir sans combat |
+| la-boxe-est-elle-dangereuse-blessures-loisir | `/images/blog/la-boxe-est-elle-dangereuse-blessures-loisir-4.webp` (fichier absent) | `/images/blog/v2/la-boxe-est-elle-dangereuse-blessures-loisir-4.webp` (à générer) | Coach en tenue sobre, pattes d'ours en main, cadré sans le visage |
+| premier-cours-de-boxe-preparation | `/images/blog/premier-cours-de-boxe-preparation-2.webp` | `/images/blog/v2/premier-cours-de-boxe-preparation-2.webp` (à générer) | Tenue et équipement d'un premier cours de boxe alignés sur un banc : t-shirt, short, baskets, bandes et gourde |
+| premier-cours-de-boxe-preparation | `/images/blog/premier-cours-de-boxe-preparation-3.webp` | `/images/blog/v2/premier-cours-de-boxe-preparation-3.webp` (à générer) | Débutant au sac de frappe, le coach qui guide son coude |
+| premier-cours-de-boxe-preparation | `/images/blog/premier-cours-de-boxe-preparation-4.webp` | `/images/blog/v2/premier-cours-de-boxe-preparation-4.webp` (à générer) | Vestiaire lumineux avec banc, serviette pliée et douche vitrée |
+| prix-cours-boxe-geneve-2026 | `/images/blog/prix-cours-boxe-geneve-2026-2.webp` | `/images/blog/v2/prix-cours-boxe-geneve-2026-2.webp` (à générer) | Gants de boxe noirs et bandes blanches suspendus à une patère au-dessus d'un banc de vestiaire |
+| prix-cours-boxe-geneve-2026 | `/images/blog/prix-cours-boxe-geneve-2026-3.webp` | `/images/blog/v2/prix-cours-boxe-geneve-2026-3.webp` (à générer) | Séance individuelle : un élève frappe dans les pattes d'ours du coach, vue de dos |
+| prix-programme-sport-entreprise-geneve | `/images/blog/prix-programme-sport-entreprise-geneve-4.webp` | `/images/blog/v2/prix-programme-sport-entreprise-geneve-4.webp` (à générer) | Coach de profil devant une grande fenêtre, pattes d'ours le long du corps |
+| quelle-boxe-choisir-femme-geneve | `/images/blog/quelle-boxe-choisir-femme-geneve-2.webp` (fichier absent) | `/images/blog/v2/quelle-boxe-choisir-femme-geneve-2.webp` (à générer) | Garde de boxe anglaise d'une femme, gants près du visage, vue par-dessus l'épaule |
+| quelle-boxe-choisir-femme-geneve | `/images/blog/quelle-boxe-choisir-femme-geneve-4.webp` (fichier absent) | `/images/blog/v2/quelle-boxe-choisir-femme-geneve-4.webp` (à générer) | Coach et pratiquante face à face pendant un exercice technique aux pattes d'ours |
+| sport-en-entreprise-geneve-guide-drh | `/images/blog/sport-en-entreprise-geneve-guide-drh-2.webp` (fichier absent) | `/images/blog/v2/sport-en-entreprise-geneve-guide-drh-2.webp` (à générer) | Petit groupe de collègues qui travaillent un direct en ligne, vus de dos, coach face à eux |
+| sport-en-entreprise-geneve-guide-drh | `/images/blog/sport-en-entreprise-geneve-guide-drh-3.webp` (fichier absent) | `/images/blog/v2/sport-en-entreprise-geneve-guide-drh-3.webp` (à générer) | Intérieur d'un studio de boxe lumineux et vide : sacs de frappe, banc et grandes fenêtres |
+| sport-en-entreprise-geneve-guide-drh | `/images/blog/sport-en-entreprise-geneve-guide-drh-4.webp` (fichier absent) | `/images/blog/v2/sport-en-entreprise-geneve-guide-drh-4.webp` (à générer) | Coach vu de dos au centre du studio vide, pattes d'ours baissées |
+| team-building-boxe-geneve-cohesion-equipe | `/images/blog/team-building-boxe-geneve-cohesion-equipe-2.webp` | `/images/blog/v2/team-building-boxe-geneve-cohesion-equipe-2.webp` (à générer) | Équipe réunie en cercle avant une séance de team building, gants sous le bras, vue en plongée |
+| team-building-boxe-geneve-cohesion-equipe | `/images/blog/team-building-boxe-geneve-cohesion-equipe-3.webp` | `/images/blog/v2/team-building-boxe-geneve-cohesion-equipe-3.webp` (à générer) | Coach vu de dos qui montre un geste technique à un groupe de collaborateurs |
+| team-building-boxe-geneve-cohesion-equipe | `/images/blog/team-building-boxe-geneve-cohesion-equipe-4.webp` | `/images/blog/v2/team-building-boxe-geneve-cohesion-equipe-4.webp` (à générer) | Gants et bandes posés sur un banc au premier plan, participants qui récupèrent en arrière-plan |
+
 ## Hors périmètre
 
-Les 33 images inline déjà en place (`/images/blog/*-N.webp`, ancien style couleur) n'ont pas été refaites ; plusieurs ont un texte alternatif qui nomme Nicolas de Boccard alors qu'il s'agit d'images générées (`a-quel-age-commencer-la-boxe-3`, `burn-out-prevention-sport-cadres-geneve-3`, `sport-en-entreprise-geneve-guide-drh-4`, etc.). `burn-out-prevention-sport-cadres-geneve-1` est un schéma généré par IA.
+Les anciennes images inline (`/images/blog/*-N.webp`) : 24 des 33 chemins cités dans les articles n'existent pas sur disque. Plusieurs ont un texte alternatif qui nomme Nicolas de Boccard alors qu'il s'agit d'images générées (`a-quel-age-commencer-la-boxe-3`, `burn-out-prevention-sport-cadres-geneve-3`, `sport-en-entreprise-geneve-guide-drh-4`, etc.). `burn-out-prevention-sport-cadres-geneve-1` est un schéma généré par IA.

@@ -27,3 +27,7 @@ OpenAI : 3 essais refusés (401 `expired_secret_key`), aucune image.
 | seance-boxe-femme-specificites-4 | 1 | rejet : main en trop près des pieds |
 
 Toutes les autres images : retenues au premier essai. Retenues avec réserve : section « Qualité à surveiller » de `docs/design/blog-images-v2.md`.
+
+## Inline existantes (deuxième lot)
+
+32 demandes refusées par Gemini (`RESOURCE_EXHAUSTED` : crédits prépayés épuisés), aucune image produite. Sujets en attente : `blog-v2-inline-pending.tsv`.
