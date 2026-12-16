@@ -59,7 +59,7 @@ whatsapp_number: "+41768012596"
 
 ## Stratégie GMB
 
-Une fiche unique sur Genève centre — Bis Repetita à La Voie-Creuse 16, 1202 Genève (au sein du Swiss Gun Center). Cadence 2 posts/semaine alternant les types : "Quoi de neuf" (annonce article du blog, coulisses studio, témoignage client), "Offre" (séance d'essai gratuite, pack 10 séances, programme corporate), occasionnellement "Événement" (gala boxe, masterclass technique, intervention en entreprise).
+Une fiche unique sur Genève centre — Bis Repetita à La Voie-Creuse 16, 1202 Genève (au sein du Swiss Gun Center). Cadence 2 posts/semaine alternant les types : "Quoi de neuf" (annonce article du blog, coulisses studio, témoignage client), "Offre" (pack 10 séances, bon cadeau, programme corporate), occasionnellement "Événement" (gala boxe, masterclass technique, intervention en entreprise).
 
 L'angle local Genève est central : chaque post intègre 1-2 keywords géolocalisés ("Genève", "Genève centre", quartier voisin si pertinent — Cornavin, Pâquis, Servette, Eaux-Vives) sans être lourd, et renvoie systématiquement vers une page service ou un article du blog bisrepetita.ch. Le ton GMB suit identity (vouvoiement, sobre, premium sans prétention, technique sans élitisme) — pas de superlatifs, pas d'émojis, focus sur le bénéfice concret en première phrase.
 

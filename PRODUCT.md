@@ -32,7 +32,7 @@ Voix : `docs/brand/voice.md`, interdits : `docs/brand/anti-patterns.md` (pas de 
 
 ## Evidence on Hand
 
-Photos réelles du studio en `src/assets/` (environ 6 scènes distinctes), vidéo N&B `public/videos/video-bg.mp4`, 22 articles de blog. Aucun témoignage client validé : n'en afficher aucun. Équipe : Nicolas (fondateur, Head Coach) ; Jeremy, Lionel, Eliza nommables avec leur rôle seulement.
+Photos réelles du studio en `src/assets/` (environ 6 scènes distinctes), vidéo N&B `public/videos/studio-nb.mp4`, 22 articles de blog. Aucun témoignage client validé : n'en afficher aucun. Équipe : Nicolas (fondateur, Head Coach) ; Jeremy, Lionel, Eliza nommables avec leur rôle seulement.
 
 ## Product Principles
 

@@ -17,7 +17,7 @@ Douze articles, deux par semaine (mardi, jeudi). Fil rouge : **comparer des form
 - Vouvoiement, pas d'exclamation, pas de superlatif, pas de garantie de résultat, aucune promesse médicale (`docs/brand/anti-patterns.md`).
 - Pas de séance d'essai gratuite. CTA : « Réserver une première séance » → `/#planning` ; cadeau → `/offrir-un-cours` ; entreprise → devis `/services/corporate`.
 - Faits produit : Round by Round = 8 personnes max, 1 coach, 50 min, sans échange de coups. Small Group = 4 à 8. Prix : `docs/tarifs-reference.md` uniquement. Studio : La Voie-Creuse 16, près de la place des Nations, « un ring ».
-- Équipe : Nicolas (licence SwissBoxing #102860, 20 ans de pratique, 5 ans à la tête du studio). Lionel, Jeremy, Eliza : prénom et rôle seulement.
+- Équipe : faits citables et limites dans `eeat_proof` de `docs/seo/context.md`.
 - **Comparer des formats et des disciplines, jamais des clubs nommés.** Aucun dénigrement.
 - Femmes : « tonifier, tonicité, tonification » pour l'effet sur le corps ; « renforcement musculaire » gardé comme terme technique. Pas de sous-univers « femme », pas de peur instrumentalisée.
 - Cycle : les 4 phases sont un repère, le ressenti du jour décide. La science ne soutient pas une programmation par phase pour toutes (McNulty 2020, UEFA 2025) ; c'est notre prise de position, pas une faiblesse.

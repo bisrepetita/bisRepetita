@@ -38,37 +38,26 @@ cta_map:
 
 ### Persona principal — Le Pratiquant Individuel à Genève
 
-Le persona principal est **le plus gros gisement de trafic organique** du site. Il se décompose en 4 sous-personas qui partagent un tronc commun de questions (prix, équipement, fréquence, bienfaits) mais divergent sur les douleurs et le langage.
+Le persona principal est **le plus gros gisement de trafic organique** du site. Il se décompose en 4 sous-personas qui partagent un tronc commun de questions (prix, équipement, fréquence, bienfaits) mais divergent sur les douleurs et le langage. Profils, douleurs et questions Google détaillés de chaque sous-persona : `docs/_research/seo-persona-1-pratiquant-individuel.md` (§ 3).
 
 #### Sous-persona A — Le Débutant Total Curieux
 
-- **Profil** : Homme ou femme 25-45 ans, actif professionnellement, jamais fait de sport de combat. Volume de recherche le plus élevé du cluster.
-- **Motivation** : Défoulement, sortir du bureau, forme physique, essayer quelque chose de nouveau.
+- **Profil** : 25-45 ans, sans aucun passé en sport de combat ; le plus gros volume du cluster.
 - **Ce qu'il sait déjà** : Rien ou presque sur la boxe. Il connaît "la boxe" comme catégorie générique mais ne fait pas la différence entre anglaise, thaï, savate.
 - **Ce qu'il veut savoir** : Combien ça coûte, ce qu'il faut acheter avant de venir, à quoi s'attendre pour la première séance, si c'est dangereux.
-- **Pain points** : Peur de ne pas être au niveau, peur de prendre des coups dès la première séance, peur de l'ambiance "rugueuse" des clubs traditionnels, peur d'être le seul débutant face à des compétiteurs.
-- **Questions Google typiques** : "cours de boxe Genève débutant", "comment débuter la boxe à 35 ans", "ai-je besoin de gants pour mon premier cours", "combien coûte un cours de boxe à Genève".
 
 #### Sous-persona B — La Femme Débutante
 
-- **Profil** : Femme 25-50 ans. Cluster à forte marge de manœuvre car peu traité en profondeur sur Genève.
+- **Profil** : femme de 25 à 50 ans ; sous-cluster encore mal couvert à Genève, donc à forte marge.
 - **Motivation** : Confiance en soi, déstresser, perdre du poids, pratiquer un sport perçu comme masculin dans un cadre safe.
-- **Pain points** : Peur du regard masculin, peur de se blesser au visage, peur de "devenir massive", peur du contact, peur de la mixité brutale. Cherche un cadre exclusivement ou majoritairement féminin, ou un coach qui sait adapter.
-- **Questions Google typiques** : "boxe femme Genève débutante", "boxe pour femme qui n'a jamais fait de sport", "la boxe fait-elle grossir les épaules", "boxe et perte de poids femme".
 
 #### Sous-persona C — Le Sportif en Reconversion
 
-- **Profil** : Homme ou femme 30-55 ans déjà actif (running, crossfit, trail, triathlon, yoga, musculation). Volume plus faible mais conversion très élevée.
-- **Motivation** : Plateau atteint dans son sport actuel, cherche une discipline technique et cérébrale.
-- **Pain points** : Frustré par les cours collectifs "cardio-kickboxing-disco" sans vraie technique, cherche un coach qui pratique vraiment, veut mesurer sa progression, ne veut pas être traité comme un grand débutant.
-- **Questions Google typiques** : "boxe pour runner complément", "intégrer la boxe dans prépa crossfit", "coach boxe technique pas cardio Genève".
+- **Profil** : 30-55 ans, déjà sportif ; peu de volume, conversion très élevée.
 
 #### Sous-persona D — Le Boxeur Amateur / Compétiteur
 
-- **Profil** : Homme ou femme 18-35 ans déjà initié. Volume faible mais niche à défendre pour crédibiliser l'expertise technique du studio auprès des autres personas.
-- **Motivation** : Préparer un combat amateur, obtenir sa licence SwissBoxing, avoir un sparring encadré.
-- **Pain points** : Son club actuel n'est pas assez exigeant, ou trop "old school". Cherche du sparring technique, un coach de coin, des conseils nutrition/cut.
-- **Questions Google typiques** : "préparer combat amateur boxe Suisse", "obtenir licence SwissBoxing", "sparring boxe Genève".
+- **Profil** : 18-35 ans, déjà initié ; peu de volume, mais crédibilise l'expertise technique du studio.
 
 ### Persona secondaire — Le DRH / Cadre Dirigeant (B2B)
 
@@ -122,7 +111,7 @@ Le persona principal est **le plus gros gisement de trafic organique** du site. 
 
 ### White space éditorial à exploiter
 
-- **Aucun acteur local ne joue la carte "studio premium privé avec coaching personnalisé"**. Tous les concurrents sont soit clubs d'association, soit coachs indépendants sur plateforme. Bis Repetita peut s'imposer comme **la réponse "premium boutique"** sur un marché saturé de clubs traditionnels.
+- **Aucun acteur local ne joue la carte "studio premium privé avec coaching personnalisé"**. Tous les concurrents sont soit clubs d'association, soit coachs indépendants sur plateforme. Bis Repetita a la place de **la réponse "premium boutique"** face à des clubs traditionnels nombreux.
 - **Le contenu éditorial profond est inexistant** chez les concurrents : pas de pillar page sérieuse, pas de cluster article structuré, pas de différenciation sémantique. Le blog est le principal avantage compétitif disponible.
 - **Le segment femme débutante** est traité superficiellement (Boxygène, Le Jab) — opportunité forte sur le sous-cluster B (6 articles prévus).
 - **Le segment sportif en reconversion** (runner, crossfitter, trailer) est totalement vacant en SEO Genève — niche à conversion élevée.

@@ -50,7 +50,7 @@ sources:
 Les 16 autres articles et les 4 pages piliers (`/services/boxe-femme`, `/cours-de-boxe-geneve`, `/services/corporate`, `/studio`) sont « Envoyée et indexée ».
 
 - Les 6 URL répondent en 200, ont la bonne balise canonique, pas de `noindex`, et sont dans le sitemap.
-- « Explorée, non indexée » : Google juge la page trop proche d'une autre. Les trois cas ont un double évident (voir verdicts) : on fusionne.
+- « Explorée, non indexée » : Google voit un double de la page ailleurs sur le site. Les trois cas ont un double évident (voir verdicts) : on fusionne.
 - « Ne reconnaît pas l'URL » : Google ne l'a jamais découverte malgré le sitemap. Le site a peu d'autorité, Google n'explore pas tout. Il faut des liens depuis les pages qu'il visite souvent (piliers, accueil) et une demande d'indexation manuelle dans Search Console.
 - Les pages piliers ne lient presque aucun article : `/services/boxe-femme` en lie 1, `/cours-de-boxe-geneve` 2, `/services/corporate` 0 (bloc d'articles liés présent, mais pas de lien choisi à la main).
 
@@ -122,7 +122,7 @@ Chaque fusion se fait dans un seul commit : contenu repris, ancien `.mdx` retir�
 - `effet-boxe-corps-femme-geneve` : reçoit la section « massive ». Position 4,6 et 0 clic sur sa requête principale : réécrire la meta pour annoncer la réponse (« posture, tonicité, endurance : ce qui change en 3 mois »). Répondre au bloc « Autres questions » de Google : « Quels sont les effets de la boxe sur le corps des femmes ? ».
 - `boxe-perte-de-poids-femme-geneve` : 2 192 impressions pour 7 clics (CTR 0,3 %). Le titre d'octobre est déjà en ligne. Action : une réponse de 40 à 50 mots en tête de la section « Est-ce que la boxe fait vraiment maigrir ? », et un H2 « Est-ce que la boxe fait perdre du ventre ? » (question vue dans le bloc « Autres questions » de Google). Raccourcir le H2 « massive » en un renvoi vers l'article effet.
 - `gants-de-boxe-femme-debutante` : la page progresse (886 impressions contre 294). Action : un tableau taille en onces selon le gabarit en haut de page, le titre « Gants de boxe femme : quelle taille choisir pour débuter », un H2 « Existe-t-il des gants spécial femme ? ».
-- `boxe-confiance-en-soi-femme-geneve` : « reprendre confiance en son corps genève » reste en position 12,2 malgré le nouveau titre. Action : un H2 qui reprend la requête mot pour mot, retirer le lien vers l'article cadres (B2B), ajouter le lien vers self-défense (posé en octobre dans le plan, pas encore fait).
+- `boxe-confiance-en-soi-femme-geneve` : la requête « reprendre confiance en son corps genève » reste en position 12,2 malgré le nouveau titre. Action : un H2 qui reprend la requête mot pour mot, retirer le lien vers l'article cadres (B2B), ajouter le lien vers self-défense (posé en octobre dans le plan, pas encore fait).
 - `boxe-self-defense-femme-geneve` : en hausse (387 impressions contre 56). La recherche locale « self défense femme genève » montre surtout des stages d'autodéfense féministe et du krav maga. Action : assumer l'angle informationnel « la boxe est-elle une bonne self-défense pour une femme ? », dire que des stages d'autodéfense existent à Genève (sans nommer de structure), garder les limites. Mise à jour avant le 8 mars.
 - `boxe-regles-cycle-menstruel` et `quelle-boxe-choisir-femme-geneve` : contenu correct, jamais découvert. Action : liens depuis `/services/boxe-femme` (bloc « à lire ») et depuis le guide, puis « Demander l'indexation » dans Search Console. `quelle-boxe` répond aussi à la question Google « Quel type de boxe pour une femme ? ».
 - `a-quel-age-commencer-la-boxe` : jamais découvert. Action : liens depuis le pilier `/cours-de-boxe-geneve` et `combien-seances`, demande d'indexation, et une section « Commencer à 40 ou 50 ans quand on est une femme » (la requête « reprendre le sport après 50 ans genève » apparaît sur l'article confiance, position 6,4), avec un lien vers l'article ménopause quand il sort.
@@ -170,7 +170,7 @@ Chaque fusion se fait dans un seul commit : contenu repris, ancien `.mdx` retir�
 
 ## 7. Brouillons (7) et briefs restants
 
-Faits à reporter dans tous les brouillons avant publication : Small Group au prix « selon le nombre de personnes » ; pack Round by Round de 10 séances à CHF 300 ; boxe anglaise uniquement ; contact léger seulement en séance privée ; pas de séance femme dédiée, mais une séance collective femme privatisable ; aucune affirmation sur le post-partum au studio. Le fichier `docs/tarifs-reference.md` date de mars (Small Group à CHF 200) : il doit être aligné avant de servir de source.
+Faits à reporter dans tous les brouillons avant publication : ceux de la liste « Faits du studio à jour au 15 déc. » et la ligne post-partum de `docs/seo/plan-editorial-2027.md`. Le fichier `docs/tarifs-reference.md` date de mars (Small Group à CHF 200) : il doit être aligné avant de servir de source.
 
 | Brouillon | État | Verdict | Créneau |
 |---|---|---|---|

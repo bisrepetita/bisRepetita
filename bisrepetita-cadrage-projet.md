@@ -54,7 +54,7 @@ Deux formats :
 
 Usages : team-building sportif, gestion du stress, bien-être au travail, événement ponctuel, contrat récurrent hebdomadaire.
 
-**Angle SEO** : "team building boxe Genève entreprise", "cours de boxe entreprise Genève", "bien-être au travail sport Genève", "coach boxe corporate Genève"
+**Angle SEO** : les « Questions Google typiques » du persona DRH dans `docs/seo/context.md`, plus "coach boxe corporate Genève"
 
 ### 2.4 Cours running / complémentaires
 Coach externe intervenant ponctuellement. À positionner comme service annexe pour l'instant, pas un axe SEO prioritaire.
@@ -63,7 +63,7 @@ Coach externe intervenant ponctuellement. À positionner comme service annexe po
 
 ## 3. Le studio
 
-- **Adresse** : La Voie-Creuse 16, 1202 Genève (au sein du Swiss Gun Center)
+- **Adresse** : voir `docs/business/profile.md` (studio au sein du Swiss Gun Center)
 - **Surface** : très grande salle, ring de boxe professionnel, nombreux matériaux de frappe (sacs, etc.)
 - **Ambiance** : propre, premium, espace privé
 - **Équipements** : vestiaires, douches, serviettes et produits fournis

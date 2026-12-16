@@ -43,6 +43,5 @@ review_due: "2027-01-30"
 - « 98 % de réussite » ;
 - promesse de progression, confiance, perte de poids ou santé ;
 - nom, qualification, photo, citation ou biographie de Jeremy, Lionel ou Eliza avant autorisation individuelle ;
-- toute utilisation de `100+`, `98 %` ou `10K+` ;
-- `99% de nos clients ont atteint leurs objectifs` sans arbitrage et méthode documentée ;
+- les métriques `100+`, `98 %`, `10K+` et le 99 % de clients satisfaits : règle dans [anti-patterns.md](anti-patterns.md) ;
 - « Technique avant intensité. »

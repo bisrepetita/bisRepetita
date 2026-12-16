@@ -13,7 +13,7 @@ Photographie noir et blanc neutre, lumière du jour douce par une grande fenêtr
 
 ## Correspondance
 
-Les chemins sont ceux du frontmatter `image:` ou de la balise Markdown (racine `public/`). Inline : remplacer le marqueur `{/* TODO:image ... */}` indiqué par `![alt](chemin)`.
+Les chemins sont ceux du frontmatter `image:` ou de la balise Markdown (racine `public/`). Inline : remplacer le marqueur `{/* TODO:image ... */}` indiqué par une balise image Markdown (texte alternatif, puis le nouveau chemin).
 
 | slug | rôle | ancien chemin | nouveau chemin | texte alternatif proposé |
 |---|---|---|---|---|

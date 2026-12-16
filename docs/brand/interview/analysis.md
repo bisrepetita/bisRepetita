@@ -27,7 +27,7 @@ Les dérivés restent `provisional` : la soumission valide des réponses et cert
 
 ### Positionnement et priorités
 
-- Nicolas confirme sans correction que Bis Repetita est un studio genevois de boxe anglaise sur mesure, positionné sur la progression technique, l'adaptation individuelle et un cadre premium sobre, sans élitisme.
+- Nicolas confirme sans correction l'activité et le positionnement résumés en BR2-10 (lignes 1 et 2) dans [questionnaire-v2.md](questionnaire-v2.md).
 - Les publics et formats déjà documentés sont confirmés sans correction.
 - Priorité 1 sur les 12 prochains mois : **Small Group**, « le plus rentable à l'heure et le plus stable ».
 - Priorité 2 : **Round by Round**, également pour sa rentabilité.
