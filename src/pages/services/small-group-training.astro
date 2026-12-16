@@ -55,7 +55,7 @@ const features = [
     {
         title: "Tarif partagé",
         description:
-            "Le prix est celui du groupe, à partager : par personne, moins cher qu'en solo.",
+            "Le prix de la séance dépend du nombre de personnes dans le groupe.",
         icon: "lucide:wallet",
     },
 ];
@@ -64,28 +64,12 @@ const tiers = [
     {
         name: "Séance unité",
         description: "Un cours small group à la carte.",
-        price: "CHF 200.-",
-        priceNote: "/ séance",
+        price: "Sur demande",
         features: [
             "60 minutes de coaching",
-            "Prix du groupe, à partager",
+            "Prix selon le nombre de personnes",
             "Programme structuré",
             "Matériel fourni",
-        ],
-        cta: { text: "Réserver une séance", href: "#planning" },
-    },
-    {
-        name: "Pack 10 séances",
-        description: "Pour un suivi régulier.",
-        price: "CHF 1'800.-",
-        priceNote: "/ 10 séances",
-        highlighted: true,
-        features: [
-            "10 × 60 minutes",
-            "Prix du groupe, à partager",
-            "Suivi de progression",
-            "Matériel fourni",
-            "Tarif préférentiel",
         ],
         cta: { text: "Réserver une séance", href: "#planning" },
     },
@@ -110,7 +94,7 @@ const faqs = [
     },
     {
         question: "Quels sont les tarifs du small group training ?",
-        answer: "Le small group est notre format privé le plus accessible par personne : CHF 200 la séance pour le groupe, à partager, à l'unité ou en pack de 10 avec tarif préférentiel. Le prix par personne est nettement inférieur au coaching solo. Consultez nos <a href='/tarifs' class='link-line'>tarifs détaillés</a> ou <a href='/contact' class='link-line'>contactez-nous</a>.",
+        answer: "Le prix de la séance dépend du nombre de participants, de 2 à 8. Consultez nos <a href='/tarifs' class='link-line'>tarifs détaillés</a> ou <a href='/contact' class='link-line'>contactez-nous</a>.",
     },
 ];
 ---

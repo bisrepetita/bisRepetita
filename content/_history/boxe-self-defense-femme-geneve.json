@@ -75,5 +75,18 @@
       }
     ],
     "reason": "Alignement sur les faits confirmés par Nicolas (17–19 oct. 2026)."
+  },
+  {
+    "date": "2026-12-16",
+    "trigger": "manual",
+    "page_type": "article",
+    "gsc_snapshot": null,
+    "changes": [
+      {
+        "type": "avis",
+        "detail": "Notre avis réécrit : boxe en séance privée axée self-défense (condition physique, appréhension du coup, stress) ; stage dédié en complément",
+        "reason": "réponses de Nicolas du 1er déc. 2026 (page de questions) : p_avis_selfdef"
+      }
+    ]
   }
 ]
