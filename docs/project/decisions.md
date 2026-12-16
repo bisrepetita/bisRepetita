@@ -28,7 +28,7 @@ Champ optionnel, affiché « Mis à jour le » et exposé en `dateModified` (JSO
 L'article cycle et la page femmes présentent les phases comme un repère ; le ressenti du jour décide. Raison : la recherche (McNulty 2020, UEFA 2025) ne soutient pas une programmation par phase pour toutes. Rejeté : « cycle syncing » prescriptif.
 
 ## 2026-10-17 — `docs/seo/context.md` seul contexte SEO
-Doublon `docs/seo-context.md` supprimé ; CTA « essai gratuit », palmarès de Lionel et « ring complet » retirés du contexte lu par les skills.
+Ancien doublon seo-context.md (racine de docs/) supprimé ; CTA « essai gratuit », palmarès de Lionel et « ring complet » retirés du contexte lu par les skills.
 
 ## 2026-10-17 — Fin de l'essai gratuit sur le site
 - Choix : « Essai gratuit / séance offerte » retiré des meta de 8 pages (accueil, tarifs, services) et de la séance découverte corporate (« Sur devis ») ; `/cours-gratuit` supprimée, redirection 301 vers `/offrir-un-cours` dans `vercel.json` (premier fichier de redirections actif sur Vercel).
@@ -91,6 +91,12 @@ Doublon `docs/seo-context.md` supprimé ; CTA « essai gratuit », palmarès de 
 ## 2026-12-16 — Refonte mise en production
 - Choix (Jon : « fais tout en autonome », étapes 1 à 4) : PR n°1 fusionnée dans `main` après build, lint, liens internes et captures.
 - Ajouts avant prod : page `/politique-de-confidentialite` (faits du code), règle ESLint `no-irregular-whitespace` coupée (insécables voulues), aperçu au survol masqué sur mobile.
+
+## 2026-12-16 — Rythme du blog : 3 articles neufs par semaine, santé relue après publication
+- Choix (Jon) : publier trois fois par semaine dès janvier sans attendre la fin des réparations, avec tous les articles produits d'avance ; aucun article n'attend un relecteur, les articles santé sont relus après publication. Remplace le « 1 article par semaine, le mardi » et la règle « santé seulement avec relecteur » du plan 2027.
+- Écarté : 1 par semaine (plan 2027) et 2 neufs par semaine (recherche du 16 déc.) ; janvier réservé aux réparations.
+- Ce qui prouverait que c'est faux : au bilan d'avril, une part des articles neufs absente de Google comparable à l'audit (6 sur 22), ou des requêtes qui se concurrencent entre articles.
+- Détail : le ticket du même nom dans la carte acquisition 2027 ; calendrier : `docs/seo/plan-editorial-2027.md` § 5.
 
 ## 2026-12-16 — Images du blog : N&B éditorial sans texte
 - Choix (Jon) : fin du procédé photo + titre en surimpression ; images générées sans aucun texte, en noir et blanc, cohérentes avec `DESIGN.md`. Gemini retenu (OpenAI : clé expirée). Schémas et infographies hors IA.

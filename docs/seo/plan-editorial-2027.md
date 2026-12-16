@@ -1,5 +1,5 @@
 ---
-status: plan proposé le 2026-12-16, à valider par Jon ; remplace la partie calendrier de docs/seo/plan-editorial-2026-10-11.md
+status: calendrier validé par Jon le 2026-12-16 (ticket Rythme et calendrier du blog) ; remplace la partie calendrier de docs/seo/plan-editorial-2026-10-11.md
 created_on: 2026-12-16
 period: 2027-01-04 → 2027-07-02 (26 semaines)
 sources:
@@ -14,8 +14,8 @@ sources:
 
 ## Les 5 décisions les plus importantes
 
-1. **Les quatre premières semaines servent à réparer, pas à publier** : fusions, indexation et quick wins de l'audit passent avant tout nouvel article.
-2. **Un article par semaine, le mardi**, plus un article Meeeters le premier jeudi du mois. Les articles santé (séance femme, ménopause, post-partum) ne sortent qu'avec un relecteur ; sinon le créneau de repli prend la place.
+1. **Janvier répare en même temps qu'il publie** : fusions, indexation et quick wins de l'audit tournent en parallèle des premiers articles neufs, qui ne pointent jamais vers une page en cours de fusion.
+2. **Trois articles neufs par semaine dès janvier** (lundi, mercredi, vendredi), en parallèle des réparations, plus un rafraîchissement par semaine dès février et un article Meeeters le premier jeudi du mois. Aucun article n'attend de relecteur : les articles santé sortent à leur date, relus après coup (§ 5).
 3. **Femmes : approfondir ce qui marche** (silhouette, débutante, équipement, cycle, âge) et ouvrir trois sujets neufs : venir entre amies, la tenue, offrir un cours. Pas de nouvel article qui double un article existant.
 4. **Entreprises : un guide, une page « organiser », une page burn-out, puis des sujets suisses que personne à Genève ne traite** : chiffres du stress au travail, label Friendly Work Space, assurance accident, pause active. On écarte « afterwork Genève » (Google n'y montre que des bars).
 5. **Chaque section d'article suit la méthode CRISP** : une question en H2, la réponse dès la première phrase, puis la raison, un fait du studio confirmé, un chiffre sourcé et une phrase qui amène la question suivante.
@@ -40,18 +40,18 @@ Volumes : DataForSEO, Google Ads, Suisse, français, moyenne mensuelle par palie
 | `effet-boxe-corps-femme-geneve` | Reçoit `massive` (S1) | effet de la boxe sur le corps femme | boxe avant après femme, la boxe rend-elle massive, est-ce que la boxe muscle les bras | Information | 10 ; ≈100 impr. (2 pages) | hub, `/services/boxe-femme` |
 | `boxe-perte-de-poids-femme-geneve` | À rafraîchir (S3) | est-ce que la boxe fait maigrir | la boxe fait-elle perdre du ventre, boxe calories (10), 1 h de boxe calories | Information | 10 ; 53 + 19 + 15 impr. | `effet`, hub |
 | `gants-de-boxe-femme-debutante` | À rafraîchir (S3) | gants de boxe femme | taille gants de boxe femme (10), gant de boxe femme débutant | Information, mi-commerciale | 20 ; 80 + 79 + 40 impr. | `premier-cours`, hub |
-| Tenue de boxe pour femme | Nouveau (S14) | tenue boxe femme | brassière pour boxer, chaussures, cheveux, bijoux | Information | 10 ; impressions sur `massive` et `effet` | `gants`, `premier-cours` |
+| Tenue de boxe pour femme | Nouveau (1er mars) | tenue boxe femme | brassière pour boxer, chaussures, cheveux, bijoux | Information | 10 ; impressions sur `massive` et `effet` | `gants`, `premier-cours` |
 | `boxe-confiance-en-soi-femme-geneve` | À rafraîchir (S3) | reprendre confiance en son corps | confiance en soi femme (10), se sentir bien dans son corps | Information | 10 ; 77 impr., pos. 12,2 | `self-defense`, `/services/boxe-femme` |
 | `boxe-self-defense-femme-geneve` | À rafraîchir (S4) | la boxe pour se défendre (femme) | self défense femme (90), cours self défense femme (30) | Information | 90 ; 387 impr. | `confiance`, `/services/boxe-femme` |
 | `boxe-regles-cycle-menstruel` | Indexation (S1) | boxe pendant les règles | sport pendant les règles (10), sport et cycle menstruel (10) | Information | n.m. ; jamais découvert | `seance-femme`, `/services/boxe-femme` |
 | `quelle-boxe-choisir-femme-geneve` | Indexation (S1) | quel sport de combat pour une femme | kickboxing femme (30), boxe anglaise femme (10) | Comparaison | 10 ; jamais découvert | hub, `/services/boxe-femme` |
-| `seance-boxe-femme-specificites` | Brouillon (S7) | séance de boxe femme | programme boxe femme, brassière et sauts, cycle au ressenti | Information | n.m. | `/services/boxe-femme` |
-| `boxe-ou-pilates-se-tonifier` | Brouillon (S10) | boxe ou pilates | quel sport pour se tonifier | Comparaison | n.m. (« pilates genève » 140 vise des studios de Pilates) | `effet`, `/services/boxe-femme` |
-| `boxe-menopause-os-equilibre` | Brouillon (S13) | sport ménopause | quel sport pour perdre du ventre à la ménopause, os et impacts | Information santé | 10 | `a-quel-age`, `/services/boxe-femme` |
-| `reprendre-boxe-apres-grossesse` | Brief (S20) | reprise du sport après accouchement | sport post partum (10), quel sport pour muscler le périnée | Information santé | 10 | `seance-femme`, physio partenaire |
+| `seance-boxe-femme-specificites` | Brouillon (8 mars) | séance de boxe femme | programme boxe femme, brassière et sauts, cycle au ressenti | Information | n.m. | `/services/boxe-femme` |
+| `boxe-ou-pilates-se-tonifier` | Brouillon (15 mars) | boxe ou pilates | quel sport pour se tonifier | Comparaison | n.m. (« pilates genève » 140 vise des studios de Pilates) | `effet`, `/services/boxe-femme` |
+| `boxe-menopause-os-equilibre` | Brouillon (22 mars) | sport ménopause | quel sport pour perdre du ventre à la ménopause, os et impacts | Information santé | 10 | `a-quel-age`, `/services/boxe-femme` |
+| `reprendre-boxe-apres-grossesse` | Brief (29 mars) | reprise du sport après accouchement | sport post partum (10), quel sport pour muscler le périnée | Information santé | 10 | `seance-femme`, physio partenaire |
 | `a-quel-age-commencer-la-boxe` | Section « femmes 40 ans et plus » (S4) | commencer la boxe à 40 ou 50 ans | reprendre le sport après 50 ans | Information | n.m. ; 8 impr. sur `confiance` | `menopause`, pilier |
-| Cours de boxe entre amies à Genève | Nouveau (S9) | cours de boxe entre amies | duo entre amies, séance collective femme privatisable, enterrement de vie de jeune fille (evjf genève : 10) | Commerciale | n.m. | `/services/coaching-duo-trio`, `/services/boxe-femme` |
-| Offrir un cours de boxe | Brief réécrit (S6, mise à jour S18) | offrir un cours de boxe | idée cadeau sport (20), cadeau Saint-Valentin, fête des mères | Commerciale | 20 | `/offrir-un-cours` |
+| Cours de boxe entre amies à Genève | Nouveau (15 févr.) | cours de boxe entre amies | duo entre amies, séance collective femme privatisable, enterrement de vie de jeune fille (evjf genève : 10) | Commerciale | n.m. | `/services/coaching-duo-trio`, `/services/boxe-femme` |
+| Offrir un cours de boxe | Brief réécrit (1er févr., mise à jour S18) | offrir un cours de boxe | idée cadeau sport (20), cadeau Saint-Valentin, fête des mères | Commerciale | 20 | `/offrir-un-cours` |
 
 Chaque article femme lie le hub en haut, `/services/boxe-femme` en bas, et deux articles frères. La page `/services/boxe-femme` reçoit un bloc de 4 liens choisis à la main : guide, effet, règles, quelle boxe (S1).
 
@@ -65,11 +65,11 @@ Chaque article femme lie le hub en haut, `/services/boxe-femme` en bas, et deux 
 | `activites-sportives-entreprise-geneve-comparatif` | Reçoit le guide DRH (S2) | sport en entreprise | activité sportive entreprise (10), coach sportif entreprise (10), bien-être au travail (40) | Information | 10 à 40 | `/services/corporate` |
 | `team-building-boxe-geneve-cohesion-equipe` | Nouvel angle, reçoit le prix (S2) | team building genève | idée team building (20), idée sortie entreprise (20), activité team building genève (10), prix team building genève | Commerciale | 70 (CPC CHF 9,6) | `/services/corporate` |
 | `burn-out-prevention-sport-cadres-geneve` | Reçoit l'article cadres (S2) | burn-out et sport | prévention burn out (20), santé mentale au travail (20), gestion du stress au travail (10) | Information | 20 | hub, `/services/corporate` |
-| Stress au travail en Suisse : les chiffres clés | Nouveau (S11), page de chiffres | job stress index | santé au travail (90), risques psychosociaux (90) | Information | 140 | `burn-out`, hub |
-| Label Friendly Work Space : la place de l'activité physique | Nouveau (S12) | friendly work space | promotion santé suisse (320), santé en entreprise (10) | Information | 140 | hub, `/services/corporate` |
-| Activité sportive d'entreprise : qui est assuré en cas d'accident ? | Nouveau (S16), relecture juridique | assurance accident activité sportive entreprise | accident non professionnel, sortie d'entreprise | Information | n.m. ; question récurrente des RH (`docs/seo/context.md`) | `team-building`, `/services/corporate` |
-| Pause active au bureau, avec un physio | Nouveau (S17), co-écrit | pause active au travail | sédentarité au travail (10), mal de dos bureau (10) | Information | 10 | hub, physio partenaire |
-| Un programme sport en entreprise sur 3 mois | Nouveau (S19), contenu à valider par Nicolas | programme bien-être entreprise | formule trimestrielle, séances hebdomadaires sur site | Commerciale | 10 | `/services/corporate` |
+| Stress au travail en Suisse : les chiffres clés | Nouveau (22 janv.), page de chiffres | job stress index | santé au travail (90), risques psychosociaux (90) | Information | 140 | `burn-out`, hub |
+| Label Friendly Work Space : la place de l'activité physique | Nouveau (5 févr.) | friendly work space | promotion santé suisse (320), santé en entreprise (10) | Information | 140 | hub, `/services/corporate` |
+| Activité sportive d'entreprise : qui est assuré en cas d'accident ? | Nouveau (19 mars), relecture juridique après coup | assurance accident activité sportive entreprise | accident non professionnel, sortie d'entreprise | Information | n.m. ; question récurrente des RH (`docs/seo/context.md`) | `team-building`, `/services/corporate` |
+| Pause active au bureau, avec un physio | Nouveau (avril), co-écrit | pause active au travail | sédentarité au travail (10), mal de dos bureau (10) | Information | 10 | hub, physio partenaire |
+| Un programme sport en entreprise sur 3 mois | Nouveau (26 mars) | programme bien-être entreprise | formule trimestrielle, séances hebdomadaires sur site | Commerciale | 10 | `/services/corporate` |
 
 **Écartés, avec la raison** :
 - « afterwork genève » (110) : la page de résultats ne montre que des bars ; une ligne dans l'article team building suffit.
@@ -93,40 +93,89 @@ Chaque article femme lie le hub en haut, `/services/boxe-femme` en bas, et deux 
 
 Concurrents éditoriaux locaux (rappel d'octobre) : seul Le Carré Boxing Club publie régulièrement (environ 3 billets par mois, sans auteur ni source). Les plateformes (coachs-sportifs.ch, Superprof) tiennent les requêtes de prix. Notre avantage reste un auteur identifié, des prix publics, un cadre sans contact assumé et des articles sourcés.
 
-## 5. Calendrier (26 semaines)
+## 5. Calendrier
 
-Publication le mardi. Ordre imposé : actions de l'audit, puis brouillons, puis nouveaux articles. Un article bloqué cède sa place au créneau de repli indiqué ; jamais d'offre non décidée.
+Décidé le 16 déc. 2026 (ticket [Rythme et calendrier du blog](../plans/acquisition-2027/tickets/04-rythme-calendrier-blog.md)) : 3 articles neufs par semaine dès le 4 janvier (lundi, mercredi, vendredi), en parallèle des réparations de janvier ; 1 rafraîchissement par semaine dès février ; Meeeters le premier jeudi du mois (§ 7). Tous les articles sont produits d'avance, en lot, pour poser le maillage complet avant la première publication. Aucun article n'attend un relecteur : il sort à sa date et la relecture se fait après coup.
 
-| Semaine | Mardi | Type | Contenu | Cluster | Condition, repli |
-|---|---|---|---|---|---|
-| S1 | 5 janv. | Audit | Fusion `massive` → `effet` (301) ; liens vers `regles`, `quelle-boxe`, `a-quel-age` depuis `/services/boxe-femme`, le guide et le pilier ; demande d'indexation des 3 URL dans Search Console (Jon) | Femmes | Meeeters n° 1 le jeu. 7 janv. |
-| S2 | 12 janv. | Audit | Fusions entreprise : guide DRH → comparatif, prix → team building, cadres → burn-out (3 redirections) ; nouvel angle team building avec le prix public ; liens choisis à la main sur `/services/corporate` | Entreprises | aucune |
-| S3 | 19 janv. | Audit | Quick wins femmes : guide débutante, gants (tableau des tailles), perte de poids (réponse courte, H2 « ventre »), confiance (H2 « reprendre confiance en son corps ») | Femmes | aucune |
-| S4 | 26 janv. | Audit | Fusion `equipement` → `premier-cours` ; self-défense réangulée ; `a-quel-age` + section femmes 40 ans et plus | Femmes, débutants | aucune |
-| S5 | 2 févr. | Brouillon | `cours-boxe-prive-petit-groupe-collectif` + fusion `studio-vs-salle` (301 le même jour) | Débutants | Avis validé par Nicolas ; Meeeters n° 2 le 4 févr. |
-| S6 | 9 févr. | Brief réécrit | Offrir un cours de boxe (Saint-Valentin, duo) | Femmes, cadeau | aucune |
-| S7 | 16 févr. | Brouillon | `seance-boxe-femme-specificites` | Femmes | Relecteur santé ; sinon échange avec S8 |
-| S8 | 23 févr. | Brief | `round-by-round-deroule-seance` | Débutants | aucune |
-| S9 | 2 mars | Nouveau | Cours de boxe entre amies à Genève (duo, trio, séance femme privatisable) | Femmes | Prix et conditions de la séance privatisable demandés à Nicolas ; sinon « sur demande » ; Meeeters n° 3 le 4 mars |
-| S10 | 9 mars | Brouillon | `boxe-ou-pilates-se-tonifier` | Femmes | Relecture santé du H3 reprise |
-| S11 | 16 mars | Nouveau | Stress au travail en Suisse : les chiffres clés (page de chiffres) | Entreprises | Chiffres de la dernière édition du Job Stress Index |
-| S12 | 23 mars | Nouveau | Label Friendly Work Space : la place de l'activité physique | Entreprises | Aucune promesse d'aide au label |
-| S13 | 30 mars | Brouillon | `boxe-menopause-os-equilibre` | Femmes | Relecteur santé (physio possible) ; repli : S14 avancée |
-| S14 | 6 avr. | Nouveau | Tenue de boxe pour femme | Femmes | Meeeters n° 4 le 1er avr. |
-| S15 | 13 avr. | Mesure | Bilan Search Console à 3 mois des fusions ; rafraîchir les 2 ou 3 pages qui ont le plus bougé | Les deux | aucune |
-| S16 | 20 avr. | Nouveau | Activité sportive d'entreprise : qui est assuré en cas d'accident ? | Entreprises | Sources Suva et loi sur l'assurance accidents ; relecture juridique ; repli : S19 avancée |
-| S17 | 27 avr. | Nouveau, partenaire | Pause active au bureau, co-écrit avec le physio | Entreprises | Accord du physio |
-| S18 | 4 mai | Mise à jour | Article cadeau : section fête des mères (dimanche 9 mai) | Femmes, cadeau | Meeeters n° 5 le 6 mai |
-| S19 | 11 mai | Nouveau | Un programme sport en entreprise sur 3 mois | Entreprises | Déroulé validé par Nicolas |
-| S20 | 18 mai | Brief | `reprendre-boxe-apres-grossesse` | Femmes | Relecture physio obligatoire ; repli : S24 avancée |
-| S21 | 25 mai | Brouillon | `cardio-boxe-ou-boxe-technique` | Débutants (réserve) | Avis validé |
-| S22 | 1er juin | Nouveau, partenaire | Préparer un camp de Muay Thai en Thaïlande depuis Genève | Partenaire Wildcat | Domaine Wildcat connu ; Meeeters n° 6 le 3 juin |
-| S23 | 8 juin | Brouillon | `boxe-ou-crossfit-hyrox` | Débutants (réserve) | Sources revérifiées |
-| S24 | 15 juin | Créneau données | Sujet femme ou entreprise apparu dans Search Console entre avril et juin (requête sans page dédiée) | Les deux | aucune |
-| S25 | 22 juin | Mesure | Bilan semestriel, mise à jour de ce plan pour juillet–décembre | Les deux | aucune |
-| S26 | 29 juin | Brief | `ce-que-nous-refusons-studio-boxe` (manifeste) | Marque | Entretien de 15 min avec Nicolas ; sinon réserve |
+Règles du calendrier :
+- Une requête principale par article ; aucune ne figure deux fois ni ne recoupe celle d'un article existant. `seo-gatekeeper` la contrôle au brief ; title, H1 et structure se règlent en production.
+- Un sujet à risque fort (voir la recherche [sujets d'articles](../plans/acquisition-2027/research/sujets-articles.md)) n'est jamais un article : il devient une section d'un article existant, ajoutée pendant un rafraîchissement.
+- En janvier, un article neuf ne pointe jamais vers une page fusionnée : ses liens visent la page qui reste.
+- Chaque article neuf donne au moins un carrousel la même semaine ; un article technique donne aussi un réel s'il existe une vidéo de Nicolas qui montre le geste (rythme et compte Instagram : ticket « Ligne éditoriale Instagram »).
+- Lundi : femmes et cours à Genève. Mercredi : technique et comparatifs. Vendredi : entreprises et pratique. Dans chaque groupe, les sujets de saison d'abord, puis par volume.
 
-Bilan : 4 semaines d'audit, 9 brouillons ou briefs (5 dans le cluster femmes), 8 nouveaux contenus (2 femmes, 5 entreprises dont 1 avec le physio, 1 avec Wildcat), 2 semaines de mesure, 1 mise à jour saisonnière, 1 créneau piloté par les données, 1 manifeste conditionnel. Hors fenêtre : Escalade 2027 (début novembre), reprise de rentrée en six semaines (septembre), section décembre du team building (octobre).
+### Réparations de janvier (en parallèle des articles neufs)
+
+| Semaine | Contenu | Cluster |
+|---|---|---|
+| S1 (4 janv.) | Fusion `massive` → `effet` (301) ; liens vers `regles`, `quelle-boxe`, `a-quel-age` depuis `/services/boxe-femme`, le guide et le pilier ; demande d'indexation des 3 URL dans Search Console (Jon) | Femmes |
+| S2 (11 janv.) | Fusions entreprise : guide DRH → comparatif, prix → team building, cadres → burn-out (3 redirections) ; nouvel angle team building avec le prix public ; liens choisis à la main sur `/services/corporate` | Entreprises |
+| S3 (18 janv.) | Quick wins femmes : guide débutante, gants (tableau des tailles), perte de poids (réponse courte, H2 « ventre »), confiance (H2 « reprendre confiance en son corps ») | Femmes |
+| S4 (25 janv.) | Fusion `equipement` → `premier-cours` ; self-défense réangulée ; `a-quel-age` + section femmes 40 ans et plus | Femmes, débutants |
+
+Dès février : 1 rafraîchissement par semaine, pris dans les verdicts « rafraîchir » de `docs/seo/audit-articles-2026-12.md`, en commençant par les pages qui ont le plus d'impressions ; chaque rafraîchissement absorbe les sujets à risque fort qui le concernent.
+
+### Articles neufs, janvier à mars (39)
+
+Source : brouillon ou brief existant dans `content/_drafts/blog/`, sinon nouveau. « Lien vers » : la page commerciale ou le pilier que l'article sert.
+
+| Date | Article | Requête principale | Source | Lien vers |
+|---|---|---|---|---|
+| lun. 4 janv. | Reprendre le sport en janvier : six semaines pour poser les bases | reprendre le sport | brouillon `reprendre-boxe-six-semaines-bases` | `/cours-de-boxe-geneve` |
+| mer. 6 janv. | Shadow boxing : c'est quoi, comment faire, est-ce efficace | shadow boxing | nouveau | `/services/round-by-round` |
+| ven. 8 janv. | Boxer le matin ou à midi à Genève | boxe le matin | nouveau | `/services/round-by-round` |
+| lun. 11 janv. | Boxe sans contact : c'est quoi, pour qui | boxe sans contact | nouveau | `/services/boxe-femme` |
+| mer. 13 janv. | Les coups de base : jab, direct, crochet, uppercut | jab boxe | nouveau | `/cours-de-boxe-geneve` |
+| ven. 15 janv. | Une activité sportive pour intégrer les nouveaux collaborateurs | intégration nouveaux collaborateurs | nouveau | `/services/corporate` |
+| lun. 18 janv. | Comment se passe un cours Round by Round | cours de boxe collectif | brief `round-by-round-deroule-seance` | `/services/round-by-round` |
+| mer. 20 janv. | Comment mettre ses bandes de boxe | bande de boxe | nouveau | `/blog/premier-cours-de-boxe-preparation` |
+| ven. 22 janv. | Stress au travail en Suisse : les chiffres clés | job stress index | nouveau (page de chiffres) | `/services/corporate` |
+| lun. 25 janv. | Cours privé, petit groupe ou collectif : lequel choisir (fusion `studio-vs-salle` le même jour, 301) | cours de boxe privé ou collectif | brouillon `cours-boxe-prive-petit-groupe-collectif` | `/services/coaching-prive` |
+| mer. 27 janv. | La corde à sauter en boxe : pourquoi, comment | corde à sauter boxe | nouveau | `/cours-de-boxe-geneve` |
+| ven. 29 janv. | Certificat médical et contre-indications à la boxe | boxe contre indication | nouveau | `/cours-de-boxe-geneve` |
+| lun. 1er févr. | Offrir un cours de boxe | offrir un cours de boxe | brouillon `offrir-cours-boxe-noel-geneve`, réécrit toute l'année | `/offrir-un-cours` |
+| mer. 3 févr. | La garde et les déplacements en boxe | garde boxe | nouveau | `/cours-de-boxe-geneve` |
+| ven. 5 févr. | Label Friendly Work Space : la place de l'activité physique | friendly work space | nouveau | `/services/corporate` |
+| lun. 8 févr. | La boxe en couple | boxe couple | nouveau | `/services/coaching-duo-trio` |
+| mer. 10 févr. | Boxe ou musculation | boxe ou musculation | nouveau | `/services/coaching-solo` |
+| ven. 12 févr. | La boxe est-elle bonne pour le dos ? | boxe mal de dos | nouveau | `/blog/la-boxe-est-elle-dangereuse-blessures-loisir` |
+| lun. 15 févr. | Cours de boxe entre amies à Genève | cours de boxe entre amies | nouveau | `/services/coaching-duo-trio` |
+| mer. 17 févr. | Quels muscles la boxe fait travailler | boxe muscles sollicités | nouveau | `/cours-de-boxe-geneve` |
+| ven. 19 févr. | Sport offert par l'employeur : quel traitement fiscal en Suisse | sport en entreprise avantage fiscal | nouveau | `/services/corporate` |
+| lun. 22 févr. | Quel sport pour se défouler et évacuer la colère | quel sport pour se défouler | nouveau | `/services/round-by-round` |
+| mer. 24 févr. | Cardio-boxe ou boxe technique | boxe cardio | brouillon `cardio-boxe-ou-boxe-technique` | `/services/round-by-round` |
+| ven. 26 févr. | Boxe ou course à pied | boxe ou course à pied | nouveau | `/cours-de-boxe-geneve` |
+| lun. 1er mars | Tenue de boxe pour femme (avec les protections) | tenue boxe femme | nouveau | `/services/boxe-femme` |
+| mer. 3 mars | Combien de temps pour apprendre la boxe | combien de temps pour apprendre la boxe | nouveau | `/cours-de-boxe-geneve` |
+| ven. 5 mars | Salle de sport ou abonnement fitness payé par l'employeur | salle de sport entreprise | nouveau | `/services/corporate` |
+| lun. 8 mars | Comment se passe une séance de boxe pour femme | séance de boxe femme | brouillon `seance-boxe-femme-specificites` | `/services/boxe-femme` |
+| mer. 10 mars | Peut-on apprendre la boxe seul ? (angle : limites, coaching) | apprendre la boxe seul | nouveau | `/services/coaching-solo` |
+| ven. 12 mars | Boxe, coordination et concentration | boxe concentration | nouveau | `/cours-de-boxe-geneve` |
+| lun. 15 mars | Boxe ou Pilates pour se tonifier | boxe ou pilates | brouillon `boxe-ou-pilates-se-tonifier` | `/services/boxe-femme` |
+| mer. 17 mars | La boxe anglaise : principe, règles, ce qui la distingue | qu'est-ce que la boxe anglaise | nouveau | `/cours-de-boxe-geneve` |
+| ven. 19 mars | Activité sportive d'entreprise : qui est assuré en cas d'accident ? | assurance accident activité sportive entreprise | nouveau | `/services/corporate` |
+| lun. 22 mars | Sport à la ménopause : os, équilibre, impacts | sport ménopause | brouillon `boxe-menopause-os-equilibre` | `/services/boxe-femme` |
+| mer. 24 mars | Boxe ou CrossFit et Hyrox | boxe ou crossfit | brouillon `boxe-ou-crossfit-hyrox` | `/cours-de-boxe-geneve` |
+| ven. 26 mars | Un programme sport en entreprise sur 3 mois | programme bien-être entreprise | nouveau | `/services/corporate` |
+| lun. 29 mars | Reprendre le sport après une grossesse (grossesse comprise) | sport post partum | brief `reprendre-boxe-apres-grossesse` | `/services/boxe-femme` |
+| mer. 31 mars | Un sac de frappe à la maison : utile pour débuter ? | sac de frappe | nouveau | `/services/coaching-solo` |
+| ven. 2 avr. | Mesurer l'effet d'un programme sport en entreprise | sport en entreprise chiffres | nouveau | `/services/corporate` |
+
+Angle à tenir au brief (voisins proches) : apprendre seul / shadow boxing ; combien de temps / `combien-seances-boxe-par-semaine-debutant` ; boxe anglaise / `quelle-boxe-choisir-femme-geneve` ; mesurer l'effet / programme 3 mois ; couple / entre amies / offrir.
+
+### Avril à juin (à revoir au bilan d'avril)
+
+| Semaine | Contenu | Condition |
+|---|---|---|
+| S15 (12 avr.) | Bilan Search Console à 3 mois des fusions ; rafraîchir les pages qui ont le plus bougé | aucune |
+| avril | Pause active au bureau, co-écrit avec le physio | accord du physio |
+| S18 (3 mai) | Article cadeau : section fête des mères (dimanche 9 mai) | aucune |
+| juin | Préparer un camp de Muay Thai en Thaïlande depuis Genève | domaine Wildcat connu |
+| S24 (14 juin) | Créneau données : requête apparue dans Search Console sans page dédiée | aucune |
+| S25 (21 juin) | Bilan semestriel, mise à jour de ce plan pour juillet–décembre | aucune |
+| juin | `ce-que-nous-refusons-studio-boxe` (manifeste) | entretien de 15 min avec Nicolas |
+
+Hors fenêtre : Escalade 2027 (début novembre), section décembre du team building (octobre). Abandonnés ou bloqués : `choisir-boxe-anglaise-thai-kickboxing`, `cours-sport-rembourses-assurance-complementaire`, `team-building-fin-annee-geneve-boxe`, `boxe-parent-enfant-seance` (assurance des mineurs), `coaching-boxe-domicile-ou-studio` (faits domicile non tranchés).
 
 ## 6. Format des sections : la méthode CRISP
 
@@ -163,7 +212,7 @@ Contrôle avant publication : lire seulement la première phrase de chaque H2 ; 
 | jeu. 7 janv. | Reprendre le sport en janvier sans abandonner en février | `/cours-de-boxe-geneve` | « des cours de boxe pour débutants à Genève » |
 | jeu. 4 févr. | Offrir une expérience sportive plutôt qu'un objet | `/offrir-un-cours` | « offrir un cours de boxe » |
 | jeu. 4 mars | Femmes et sports de combat : ce qui freine, ce qui aide | `/services/boxe-femme` | « un cours de boxe femme sans contact imposé » |
-| jeu. 1er avr. | Stress au travail en Suisse : ce que disent les chiffres | article chiffres (S11) | « les chiffres du stress au travail en Suisse » |
+| jeu. 1er avr. | Stress au travail en Suisse : ce que disent les chiffres | article chiffres (22 janv.) | « les chiffres du stress au travail en Suisse » |
 | jeu. 6 mai | Fête des mères : idées de cadeaux qui se vivent | `/offrir-un-cours` | « un bon pour une séance de boxe » |
 | jeu. 3 juin | Une activité d'équipe avant l'été, sans compétition entre collègues | `/services/corporate` | « une séance de boxe pour votre équipe » |
 
@@ -175,7 +224,7 @@ Domaines encore inconnus : `{{WILDCAT_DOMAIN}}` (Muay Thai en Thaïlande) et `{{
 
 | Sens | Sujet | Lien |
 |---|---|---|
-| Bis Repetita → Wildcat | Préparer un camp de Muay Thai en Thaïlande depuis Genève : 8 semaines de boxe anglaise pour arriver avec une garde, des poings propres et le souffle des rounds (S22). Dire clairement que le studio enseigne la boxe anglaise, pas le Muay Thai. | `{{WILDCAT_DOMAIN}}` (page camp ou séjour) |
+| Bis Repetita → Wildcat | Préparer un camp de Muay Thai en Thaïlande depuis Genève : 8 semaines de boxe anglaise pour arriver avec une garde, des poings propres et le souffle des rounds (juin). Dire clairement que le studio enseigne la boxe anglaise, pas le Muay Thai. | `{{WILDCAT_DOMAIN}}` (page camp ou séjour) |
 | Wildcat → Bis Repetita | Rentrer d'un camp : continuer à s'entraîner en Suisse romande sans perdre ses acquis | `/cours-de-boxe-geneve` ou `/services/round-by-round` |
 | Wildcat → Bis Repetita | Partir en camp de Muay Thai quand on est une femme : préparer son séjour | `/blog/quelle-boxe-choisir-femme-geneve` |
 
@@ -185,18 +234,18 @@ Volumes Suisse : « muay thai phuket » 170, « muay thai thaïlande » 10, « c
 
 | Sens | Sujet | Lien |
 |---|---|---|
-| Bis Repetita → physio | Pause active au bureau, co-écrite (S17) | `{{PHYSIO_DOMAIN}}` (page du cabinet ou article) |
-| Bis Repetita → physio | Relecture santé nommée (avec son accord) des articles ménopause (S13) et post-partum (S20), lien dans l'encadré « relu par » | `{{PHYSIO_DOMAIN}}` |
+| Bis Repetita → physio | Pause active au bureau, co-écrite (avril) | `{{PHYSIO_DOMAIN}}` (page du cabinet ou article) |
+| Bis Repetita → physio | Relecture santé nommée (avec son accord) des articles ménopause (22 mars) et post-partum (29 mars), après publication, lien dans l'encadré « relu par » | `{{PHYSIO_DOMAIN}}` |
 | Bis Repetita → physio | H2 « Les blessures les plus fréquentes en boxe » dans `la-boxe-est-elle-dangereuse` (« blessure boxe » : 48 impressions, position 31) ; plus tard, « douleur au poignet en boxe : bandes, gants, quand consulter » | `{{PHYSIO_DOMAIN}}` |
 | Physio → Bis Repetita | Reprendre un sport après une blessure : pourquoi une boxe technique et sans contact peut convenir | `/blog/la-boxe-est-elle-dangereuse-blessures-loisir` |
-| Physio → Bis Repetita | Plancher pelvien et sports à impact après un accouchement | article post-partum (S20), une fois publié |
+| Physio → Bis Repetita | Plancher pelvien et sports à impact après un accouchement | article post-partum (29 mars), une fois publié |
 
 Volumes Suisse : « physio sport » 480, « physiothérapeute genève » 210, « physio genève » 90.
 
 ## 8. Questions ouvertes (Jon et Nicolas)
 
 - Séance collective femme privatisable : prix, nombre de personnes, créneaux (pour S9).
-- Relecteurs : santé (séance femme, Pilates, ménopause), physio (post-partum), juridique ou assureur (S16).
+- Relecteurs : santé (séance femme, Pilates, ménopause), physio (post-partum), juridique ou assureur (19 mars), tous après publication.
 - Domaines exacts de Wildcat et du site physio, et accord des deux pour les articles croisés.
 - Format attendu par Meeeters (longueur, liens autorisés, validation).
 - Cohérence « studio depuis février 2024 » et « 5 ans à la tête du studio » dans les articles et les pages.
