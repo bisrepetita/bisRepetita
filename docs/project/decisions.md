@@ -98,3 +98,9 @@ Doublon `docs/seo-context.md` supprimé ; CTA « essai gratuit », palmarès de 
 
 ## 2026-12-16 — Meeeters branché
 - Choix (Jon) : connecteur MCP `meeeters` pour bisrepetita.ch (backlinks organiques suisses), un article par mois quand un lien est à poser. Jamais de publication sans oui explicite de Jon.
+
+## 2026-12-15 — Séance offerte retirée du site, gratuité réservée aux ambassadeurs
+- Choix (Nicolas et Jon, réunion du 15 déc.) : plus de première séance offerte en Round by Round, sur le site comme dans les articles. Une séance gratuite ne s'accorde plus qu'aux ambassadeurs (contrat et lien d'affiliation) ou en privé, au cas par cas, par Nicolas.
+- Pourquoi : l'offre attirait des personnes venues pour la gratuité, pas des clients.
+- Hors de ce choix : la séance découverte corporate (6 personnes), à trancher à part.
+

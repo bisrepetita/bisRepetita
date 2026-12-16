@@ -72,11 +72,11 @@ L'angle local Genève est central : chaque post intègre 1-2 keywords géolocali
 ## Types de posts à privilégier
 
 - **Quoi de neuf** : annonce d'un nouvel article du cluster (cours débutant, boxe femme, sportif reconversion), retour sur une session corporate, focus sur un format (Round by Round, coaching solo, à domicile).
-- **Offre** : séance d'essai gratuite (CTA principal), pack 10 séances solo/duo/trio, devis corporate sur demande, première séance offerte tous formats.
+- **Offre** : pack 10 séances (Round by Round, solo, duo, trio), bon cadeau `/offrir-un-cours`, devis corporate sur demande. Pas de séance d'essai gratuite.
 - **Événement** : intervention en entreprise, gala SwissBoxing local, journée portes ouvertes, masterclass technique avec coach invité.
 
 ## CTA prioritaires
 
-1. **Réserver séance d'essai gratuite** → /contact ou WhatsApp +41 76 801 25 96
+1. **Réserver une première séance** → /contact ou WhatsApp +41 76 801 25 96
 2. **Demander un devis corporate** → /services/corporate
 3. **Découvrir une formule** → page service correspondante

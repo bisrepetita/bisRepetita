@@ -23,7 +23,7 @@ sources:
 ## 1. Ce qui ne bouge pas
 
 - Les règles de marque, de signature, de santé et de production du plan d'octobre restent valables (`docs/seo/plan-editorial-2026-10-11.md`, § 1 et § 6) : vouvoiement, aucune promesse de résultat ou de santé, aucun club nommé dans un article, bloc « Notre avis » dans les comparatifs, signature « Équipe Bis Repetita » tant que Nicolas n'a pas validé le texte.
-- Faits du studio à jour au 1er déc. : boxe anglaise uniquement ; studio depuis février 2024 ; Small Group au prix « selon le nombre de personnes » ; Round by Round 8 personnes au plus, 1 coach, 50 min, première séance offerte, pack de 10 séances à CHF 300 ; contact léger seulement en séance privée ; pas de séance femme dédiée, mais une séance collective femme privatisable ; bon cadeau dès 8 ans, réservé aux particuliers ; pas de fermeture à Noël pour le privé ; entreprises : CHF 220 à 600 la séance, devis sous 48 h, jusqu'à 30 km autour du canton (pas en France).
+- Faits du studio à jour au 15 déc. : boxe anglaise uniquement ; studio depuis février 2024 ; Small Group au prix « selon le nombre de personnes » ; Round by Round 8 personnes au plus, 1 coach, 50 min, pas de séance offerte (retirée le 15 déc.), pack de 10 séances à CHF 300 ; contact léger seulement en séance privée ; pas de séance femme dédiée, mais une séance collective femme privatisable ; bon cadeau dès 8 ans, réservé aux particuliers ; pas de fermeture à Noël pour le privé ; entreprises : CHF 220 à 600 la séance, devis sous 48 h, jusqu'à 30 km autour du canton (pas en France).
 - Ne rien affirmer sur le post-partum au studio ; parent-enfant bloqué.
 - Liens entrants datés : `docs/seo/maillage.md`, à compléter à chaque publication.
 
