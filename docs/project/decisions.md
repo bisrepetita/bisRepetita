@@ -102,5 +102,5 @@ Doublon `docs/seo-context.md` supprimé ; CTA « essai gratuit », palmarès de 
 ## 2026-12-15 — Séance offerte retirée du site, gratuité réservée aux ambassadeurs
 - Choix (Nicolas et Jon, réunion du 15 déc.) : plus de première séance offerte en Round by Round, sur le site comme dans les articles. Une séance gratuite ne s'accorde plus qu'aux ambassadeurs (contrat et lien d'affiliation) ou en privé, au cas par cas, par Nicolas.
 - Pourquoi : l'offre attirait des personnes venues pour la gratuité, pas des clients.
-- Hors de ce choix : la séance découverte corporate (6 personnes), à trancher à part.
+- Hors de ce choix (Jon, 16 déc.) : la séance découverte corporate offerte (6 personnes) reste, c'est une offre B2B.
 
