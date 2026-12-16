@@ -1,83 +1,73 @@
 ---
 extends: identity
-base_style: photoreal-dslr
+base_style: editorial-cinematic
 typography:
-  display: LASVALLES (Regular, Rounded, Vintage) — titres, watermarks
-  body: Bricolage Grotesque / Manrope — corps de texte, labels
+  in_image: "Aucune. Les images ne portent ni texte, ni chiffre, ni logo ; le titre vit dans la page (Inter, voir DESIGN.md)."
 photography:
-  rendering: "Photographie DSLR photoréaliste lifestyle — pas d'illustration, pas de rendu 3D"
-  lighting: "Lumière douce diffuse, naturelle ou window light simulée. Ombres légères et sculptantes. Contraste modéré — sauf option B&W éditoriale plus contrastée."
-  lens: "Portrait 85mm f/2.0 pour les portraits. 35–50mm pour les scènes d'ensemble. Profondeur de champ modérée."
-  skin: "Naturel, athlétique, tonique. Teintes earthy — pas de retouche excessive. Feeling réel, pas publicité."
-  composition: "Cadrage centré, poses statiques ou légèrement asymétriques. Beaucoup d'espace négatif. Focus silhouette + matière + posture. Fond clair (béton, mur blanc/gris, vestiaires propres)."
-  ratios_allowed:
-    - "16:9 (blog-cover)"
-    - "4:3 (blog-inline)"
-    - "1:1 (service-portrait)"
-    - "4:5 (category-hero)"
-    - "16:10 (scene-wide)"
+  color_grade: "true monochrome black-and-white photograph, neutral grey scale with no colour cast, no sepia, no warm or cool tint; clean whites, rich mid-greys, blacks kept to small areas"
+  lighting: "soft natural daylight from a large window or an overcast skylight, gentle directional falloff, open shadows; the frame reads light and airy overall, never dark or moody"
+  grain: "fine, even 35mm film grain, identical across the series; moderate contrast, matte blacks, no crushed shadows, no HDR"
+  location: "a quiet private boxing studio: pale off-white or light grey walls, large windows, matte dark rubber floor with a few thin painted lines, black heavy bags, a simple pale wooden bench; uncluttered, no posters, no signage"
+  composition: "fashion lookbook framing: straight horizon, right angles, generous negative space, one clear subject; full-bleed photograph, no border or frame; people cropped boldly (hands, torso, legs, back) rather than a centred face"
+  people: "ordinary real-looking adults in plain unbranded sportswear in black, white or grey; faces turned away, out of frame, in shadow or softly out of focus, never a sharp frontal portrait, never a look-alike of a real or famous person; calm, controlled, never aggressive or sexualised"
+  equipment: "plain black or white boxing gloves and pads, white hand wraps, completely plain black heavy bags, plain trainers and clothing without stripes; no brand, no lettering, no logo, no white marks or emblems on any object"
+  mood: "calm, precise, premium, quiet concentration; repetition and control rather than spectacle"
+  lens: "35mm or 50mm prime, natural perspective, moderate depth of field"
 negatives:
-  - Pas de fond entièrement noir ou ambiance dark cinématique
-  - Pas de rim light dramatique ou éclairage de scène
-  - Pas de mouvement extrême — pas d'action boxing agressive (sparring, coups échangés)
-  - Pas de couleurs vives ou saturées (rouge flashy, bleu fluo)
-  - Pas d'ambiance street/urban dur — pas de graffiti, entrepôt, ruelle
-  - Pas de texte dans l'image
-  - Pas d'effet HDR, pas de saturation excessive
-  - Pas de foule, spectateurs, ambiance compétition
+  - "any text, letters, words, numbers, signage, watermark, caption"
+  - "logo, brand mark, pseudo-logo, emblem, three stripes or lettering on clothing, shoes, gloves, pads or heavy bags"
+  - "colour, sepia, gold, yellow, warm or cool tint, brown leather"
+  - "dominant black background, dark moody gym, spotlight, rim light, glow, haze, smoke, lens flare"
+  - "boxing ring under lights, crowd, competition, sparring, a punch landing on a person, blood, injury"
+  - "vignette, border, frame, rounded corners, collage, split screen"
+  - "sharp frontal face portrait, celebrity look-alike, stock photo smile, exaggerated sweat"
+  - "HDR, oversaturated, plastic skin, CGI"
 references:
-  default_portrait: ../moodboard/refs/portrait-ambient.webp
-  default_scene: ../moodboard/refs/scene-wide.webp
-  default_blog_cover: ../moodboard/refs/blog-cover-style.webp
+  default_style: refs/studio-nb-window.webp
+  series_anchor: refs/blog-v2-series-anchor.webp
+  legacy_do_not_use:
+    - refs/blog-cover-style.webp
+    - refs/portrait-ambient.webp
+    - refs/scene-wide.webp
 ---
 
 # Moodboard — Bis Repetita
 
-> Extension d'`identity.md`. ADN visuel : style photographique, typographie, negatives.
-> `colors` (palette principale) sont dans `identity.md`.
-> Les presets et fonts vivent dans `moodboard/` (consommés par scripts Python).
->
-> Lu par `/generate-images`, `/generate-cover`, `/open-carrusel`, `/seo-enrich`.
+> Extension d'`identity.md` ; l'interface est décrite dans `DESIGN.md` (fait foi pour la cohérence site/image).
+> Lu par `generate-images`, `generate-cover`. Presets : `visual/presets.yaml`. Journal : `visual/.generations/`.
+> La v1 (photo couleur earthy + titre collé en surimpression PIL, or #B8A47E, Bricolage) est abandonnée.
 
 ## ADN visuel
 
-Bis Repetita est un studio de boxe premium genevois. Les images incarnent **la performance maîtrisée** : un athlète calme et confiant dans un espace épuré, une lumière douce qui sculpte sans dramatiser, des matières techniques qui disent le soin apporté à chaque détail. L'esthétique est celle d'une **luxury wellness brand** — clean athletic editorial, pas de boxe agressive.
+Le blog suit le « lookbook suisse » du site : photographie noir et blanc neutre, lumière du jour douce, beaucoup d'air, angles droits, image bord à bord. Une image dit une seule chose : un geste, une matière, une posture. Le grain, le contraste et la lumière sont les mêmes d'une image à l'autre ; c'est la série qui fait le haut de gamme.
 
-Le fond est clair — béton poli, mur blanc ou gris doux, vestiaires premium. La palette est neutre et earthy (beige, blanc cassé, noir sobre, terracotta). Pas de noir dominant. L'or (#B8A47E) apparaît dans les matières (cuir des gants, bandes de boxe) et nulle part ailleurs. La sobriété est le luxe.
+**Aucun texte dans l'image** (`text_mode: none` sur tous les presets blog) : ni titre, ni chiffre décoratif, ni logo, ni filigrane. Le titre de l'article est posé par la page.
 
-## Lieux et environnements types
+## Références
 
-- **Studio épuré** : mur blanc ou béton clair, sol béton poli ou parquet, sacs de frappe en cuir naturel en arrière-plan discret.
-- **Vestiaires premium** : mur de casiers gris/sage, banc simple, lumière douce — moment de préparation ou récupération.
-- **Espace neutre lifestyle** : fond mur béton texture, dallage propre — pour portraits et duos fitness.
+| Fichier | Rôle | Fidélité |
+|---|---|---|
+| `visual/refs/studio-nb-window.webp` (copie de `src/assets/ambiance-bis-repetita.webp`, vraie photo du studio) | ton, grain, lumière de fenêtre | `style` |
+| `visual/refs/blog-v2-series-anchor.webp` (cover v2 validée) | cohérence de série | `style` |
+| `design/references/` (Kanso, DAS Studio, Zara) | air, angles droits, bord à bord | `inspiration` |
+| `src/assets/*` (studio réel) | lieu et ambiance | `inspiration` ; jamais pour reproduire une personne réelle |
 
-## Sujets autorisés
+Les anciennes refs (`blog-cover-style`, `portrait-ambient`, `scene-wide`) restent sur disque pour le preset GMB et l'historique ; ne plus les utiliser pour le blog.
 
-- Athlète au repos ou en préparation (enroulement de bandes, équipement posé, geste calme et concentré).
-- Portrait coach : debout, confiant, tenue technique stylée — expression calme, pas en action.
-- Duo mixte ou duo homme/femme en tenue sport — complicité, énergie positive, pas de contact brutal.
-- Détail matière : gants de boxe en cuir naturel, bandes blanches, chaussures de sport propres.
-- Femme en studio boxing : posture assurée, élégante, jamais agressive ni sexualisée.
+## Personnes
+
+- Adultes ordinaires, tenue unie sans marque. Visage de dos, hors cadre, dans l'ombre ou flou : jamais un portrait frontal net d'une personne inventée.
+- Jamais Nicolas ni un membre de l'équipe : leurs portraits viennent de vraies photos (`src/assets/`).
+- Sujet santé (règles, ménopause) : pas de personne générée présentée comme cliente ; préférer nature morte, studio vide ou corps cadré sans visage.
+- Pas de contact entre deux personnes autre que gants contre pattes d'ours.
 
 ## Sujets interdits
 
-- Boxe en action agressive — sparring, échange de coups, mouvement extrême.
-- Ambiance dark / cinématique / sombre — ring sous projecteurs, fond noir dominant.
-- Blessures, sang, visages marqués ou sueur excessive.
-- Ambiance club de masse, foule, compétition, ring de gala.
-- Équipements colorés vifs (rouge/bleu flashy), logos sportifs mainstream trop visibles.
-- Fond entièrement noir, éclairage dramatique de scène, rim light agressif.
-
-## Références inspirations externes
-
-- Marques : BOXRAW (editorial boxing lifestyle), Reigning Champ (minimal performance), Vuori (wellness clean).
-- Style : campagnes Nike Training Club (moments calmes), Lululemon editorial (lifestyle athlétique).
-- Photo B&W éditoriale autorisée : style mode/fashion avec contexte boxing — mur blanc, sacs en cuir, poses mode.
+Sparring, coup porté sur une personne, ring sous projecteurs, foule, blessure, sang ; fond noir dominant, or, halo, glow ; équipement à logo ; balance, mètre ruban et autres clichés « perte de poids ».
 
 ## Notes prompt-engineering
 
-**Toujours inclure** : `soft diffuse light`, `clean light background`, `neutral earthy tones`, `athletic lifestyle editorial`, `premium boxing studio`, `calm confident pose`, `technical sportswear`, `minimal composition`, `negative space`.
-
-**Toujours exclure** : `dark background`, `dramatic rim light`, `aggressive boxing action`, `colorful equipment`, `crowd`, `competition`, `text overlay`, `HDR`, `oversaturated`, `street style`.
-
-Pour les covers blog : sujet positionné sur la moitié droite du cadre, côté gauche clair avec espace négatif — réserve l'espace pour le texte en post-traitement.
+- Les overrides `photography` ci-dessus sont injectés après le bloc `editorial-cinematic` ; les négatifs s'ajoutent aux siens.
+- La cover est recadrée au centre en 16:9 (1536x864), l'inline en 4:3 (1200x900) : garder le sujet dans la bande centrale.
+- Gemini n'accepte qu'une référence (`studio-nb-window`) ; `reference_images` (deux ancres, dont la cover de série) ne sert qu'à OpenAI.
+- Post-traitement systématique (`scripts/generate-blog-image.py`) : conversion en niveaux de gris (garantit l'absence de dominante), recadrage aux dimensions du preset, grain gaussien commun (`post.grain`, les modèles rendent une image trop lisse et inégale d'une image à l'autre), webp < 200 Ko.

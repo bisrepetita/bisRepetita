@@ -1,126 +1,84 @@
 # presets.yaml — cas d'usage de génération d'image pour bis-repetita
 #
-# Chaque preset = une configuration technique (ratio, dimensions, layout) réutilisable.
-# Composable avec le base_style du moodboard.md via le moteur render_prompt.py.
-#
-# IMPORTANT : le ratio n'est PAS forçable via l'API Gemini nano-banana.
-# Il est injecté textuellement dans le prompt via le champ `layout_directives`.
+# Chaque preset = une configuration technique (ratio, dimensions, layout) réutilisable,
+# composée avec le base_style et les overrides de docs/design/moodboard.md (render_prompt.py).
+# reference_images : chemins relatifs à la racine du projet (c'est ainsi que openai_client les lit).
+# Blog : photo N&B sans aucun texte (text_mode none). L'ancien blog-cover-text (titre PIL) est retiré.
+# gpt-image ne rend que 1536x1024 / 1024x1536 / 1024x1024 : on rend en 1536x1024 puis on recadre au centre.
 
-version: 1
+version: 2
 
 defaults:
-  reference_image: refs/portrait-ambient.webp
+  # gemini (nano-banana-pro-preview) : la clé OpenAI était expirée lors du lot blog v2, gpt-image non comparé.
+  ai_provider: gemini
+  reference_image: refs/studio-nb-window.webp
   output_format: webp
-  output_quality: 85
+  output_quality: 82
+  text_mode: none
 
 # Placement-first routing
 placement_to_preset:
-  cover: blog-cover-text
+  cover: blog-cover
   "after-h2:*": blog-inline
   "after-h3:*": blog-inline
 
 # Fallback mapping
 brief_type_to_preset:
   photo: blog-inline
-  portrait: service-portrait
-  cover: blog-cover-text
+  portrait: blog-inline
+  cover: blog-cover
   infographic: SKIP
   schema: SKIP
+  diagram: SKIP
   illustration: SKIP
 
 presets:
 
-  blog-cover-text:
-    description: "Cover 16:9 — photo clean (Gemini) + texte overlay freetype (PIL)"
+  blog-cover:
+    description: "Cover 16:9 bord à bord, photo N&B éditoriale, sans texte"
+    source: ai
     aspect_ratio: "16:9"
-    dimensions: "1792x1024"
+    dimensions: "1536x1024"
+    finish: crop
+    finish_target: "16:9"
+    text_mode: none
+    openai_quality: high
     layout_directives: |
-      Generate a VERY WIDE horizontal banner in 16:9 landscape ratio, 1792x1024px.
-      CLEAN PHOTO ONLY — absolutely NO text, NO typography, NO letters anywhere.
-      Subject positioned on the RIGHT HALF of the frame.
-      LEFT HALF must be mostly empty, light, or a clean neutral background — pale concrete,
-      off-white wall, or soft out-of-focus light background. NOT dark, NOT black.
-      Soft diffuse natural light, neutral earthy tones, low saturation.
-      Clean athletic editorial fitness photography style. Calm, premium, minimal.
-      Alternate between male and female subjects across different generations.
-    text_overlay_supported: false
-    compose_text: true
-    font_file: fonts/BricolageGrotesque-Variable.ttf
-    banner_color: "#1a1a1a"
-    reference_image: refs/blog-cover-style.webp
-    output_dir: public/images/blog
+      Wide horizontal editorial photograph, 3:2 frame that will be centre-cropped to 16:9:
+      keep the whole subject inside the central horizontal band, nothing important near the top or bottom edge.
+      Full-bleed photograph, no border, no frame, no inset.
+      Use the attached image ONLY as a reference for tone, film grain and daylight; create a completely different scene and different people.
+      Absolutely NO text, letters, numbers, logos or watermarks anywhere in the image.
+    reference_images:
+      - visual/refs/studio-nb-window.webp
+      - visual/refs/blog-v2-series-anchor.webp
+    output_dir: public/blog/v2
     output_naming: "{slug}.webp"
-    text_overlay:
-      position: "bottom-left"
-      title_anchor: bottom
-      title_y_ratio: 0.92
-      banner: false
-      uppercase: false
-      rotation: 0.0
-      gradient: true
-      shadow: false
-      text_color: "#ffffff"
-      font_size_ratio: 0.072
-      font_weight: 700
-      tracking: -0.02
-      line_spacing: 1.1
-      max_title_width_ratio: 0.55
+    # post : lu par scripts/generate-blog-image.py ; grain = sigma du bruit gaussien commun à la série
+    post: {grayscale: true, width: 1536, height: 864, grain: 6, max_kb: 200}
 
   blog-inline:
-    description: "Image 4:3 pour insertion dans le corps d'un article"
+    description: "Image 4:3 dans le corps d'un article, photo N&B, sans texte"
+    source: ai
     aspect_ratio: "4:3"
-    dimensions: "1600x1200"
+    dimensions: "1536x1024"
+    finish: crop
+    finish_target: "4:3"
+    text_mode: none
+    openai_quality: high
     layout_directives: |
-      Generate a landscape 4:3 photo (1600x1200px).
-      Use the attached image ONLY as style reference — generate a COMPLETELY DIFFERENT scene.
-      Dark premium boxing gym, dramatic side lighting, no text.
-      Cinematic grain, editorial sports photography style.
-    text_overlay_supported: false
-    reference_image: refs/portrait-ambient.webp
-    output_dir: public/images/blog
-    output_naming: "{slug}-{index}.webp"
-
-  service-portrait:
-    description: "Portrait 1:1 pour page service"
-    aspect_ratio: "1:1"
-    dimensions: "1280x1280"
-    layout_directives: |
-      Generate a square 1:1 photo (1280x1280px).
-      Close-up portrait, single subject, head and shoulders framing.
-      Dark background, dramatic side lighting, athletic subject.
-      No props in foreground. No text.
-    text_overlay_supported: false
-    reference_image: refs/portrait-ambient.webp
-    output_dir: public/images/services
-    output_naming: "service-{slug}.webp"
-
-  category-hero:
-    description: "Portrait 4:5 hero pour catégorie de service"
-    aspect_ratio: "4:5"
-    dimensions: "1024x1280"
-    layout_directives: |
-      Generate a portrait 4:5 photo (1024x1280px).
-      Use the attached image as style reference only — different scene required.
-      Premium boxing studio, dark dramatic atmosphere, single subject in action.
-      No text.
-    text_overlay_supported: false
-    reference_image: refs/scene-wide.webp
-    output_dir: public/images/categories
-    output_naming: "cat-{slug}.webp"
-
-  scene-wide:
-    description: "Scène d'ambiance large 16:10 pour hero/landing"
-    aspect_ratio: "16:10"
-    dimensions: "1600x1000"
-    layout_directives: |
-      Generate a wide 16:10 landscape photo (1600x1000px).
-      Environmental shot of a premium boxing studio, 1–2 subjects allowed.
-      Dark, moody, cinematic atmosphere. Leather punching bags, professional ring.
-      No text.
-    text_overlay_supported: false
-    reference_image: refs/scene-wide.webp
-    output_dir: public/images/scenes
-    output_naming: "scene-{slug}.webp"
+      Horizontal editorial photograph, 3:2 frame that will be centre-cropped to 4:3:
+      keep the whole subject inside the central part of the frame, nothing important near the left or right edge.
+      Full-bleed photograph, no border, no frame, no inset.
+      Use the attached image ONLY as a reference for tone, film grain and daylight; create a completely different scene and different people.
+      Absolutely NO text, letters, numbers, logos or watermarks anywhere in the image.
+    reference_images:
+      - visual/refs/studio-nb-window.webp
+      - visual/refs/blog-v2-series-anchor.webp
+    output_dir: public/images/blog/v2
+    # single mode : passer --slug "{slug}-{n}" (n = numéro de l'image dans le brief)
+    output_naming: "{slug}.webp"
+    post: {grayscale: true, width: 1200, height: 900, grain: 6, max_kb: 200}
 
   gmb-post-template:
     description: "Image GMB 1200x900 (4:3) depuis fond statique + dual-text overlay PIL (titre photo + sous-titre bande). Lue par /gmb-generate-images."
