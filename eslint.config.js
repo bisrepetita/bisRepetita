@@ -21,6 +21,8 @@ export default tseslint.config(
       "jsx-a11y/alt-text": "error",
       "jsx-a11y/anchor-is-valid": "error",
       "jsx-a11y/no-static-element-interactions": "off",
+      // Les types globaux d'Astro (ImageMetadata) sont vérifiés par tsc.
+      "no-undef": "off",
     },
   },
   {
@@ -35,6 +37,8 @@ export default tseslint.config(
   {
     rules: {
       "no-unused-vars": "warn",
+      // Typographie française : espaces insécables voulues dans les textes.
+      "no-irregular-whitespace": "off",
       "@typescript-eslint/no-unused-vars": [
         "warn",
         { argsIgnorePattern: "^_" },

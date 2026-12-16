@@ -160,6 +160,7 @@ export const siteConfig = {
       { text: "Blog", href: "/blog" },
       { text: "Cours de boxe à Genève", href: "/cours-de-boxe-geneve" },
       { text: "CGV", href: "/cgv" },
+      { text: "Confidentialité", href: "/politique-de-confidentialite" },
     ],
   },
 };

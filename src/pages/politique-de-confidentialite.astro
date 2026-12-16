@@ -1,0 +1,81 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+const metadata = {
+    title: "Politique de confidentialité",
+    description: "Quelles données personnelles Bis Repetita SARL traite sur bisrepetita.ch, pourquoi, avec quels prestataires, et comment exercer vos droits.",
+};
+---
+
+<BaseLayout {metadata}>
+    <article class="wrap legal">
+        <header class="legal-head">
+            <h1 class="t-title">Politique de confidentialité</h1>
+            <p class="t-meta">Dernière mise à jour : décembre 2026</p>
+        </header>
+
+        <div class="legal-body">
+            <h2>1. Responsable du traitement</h2>
+            <p>
+                Bis Repetita SARL, chemin du Domaine-Patry 8, 1224 Chêne-Bougeries, Suisse<br />
+                IDE : CHE-143.100.981<br />
+                Contact : <a href="mailto:contact@bisrepetita.ch">contact@bisrepetita.ch</a>
+            </p>
+            <p>Cette politique s'appuie sur la loi fédérale sur la protection des données (LPD).</p>
+
+            <h2>2. Formulaire de contact</h2>
+            <p>
+                Quand vous nous écrivez par le formulaire, nous recevons les informations que vous saisissez
+                (nom, adresse e-mail, téléphone si vous l'indiquez, message). Elles servent uniquement à vous
+                répondre. Le message nous est transmis par e-mail via le prestataire d'envoi Resend.
+            </p>
+
+            <h2>3. Réservations</h2>
+            <p>
+                Le planning et les réservations passent par la plateforme Zenamu (app.bisrepetita.ch). Les données
+                que vous y saisissez sont traitées selon ses propres conditions, pour gérer vos réservations.
+            </p>
+
+            <h2>4. Mesure d'audience</h2>
+            <p>
+                Nous mesurons la fréquentation du site avec Plausible Analytics, un outil sans cookie qui ne produit
+                que des statistiques agrégées et ne permet pas de vous identifier.
+            </p>
+
+            <h2>5. Carte et hébergement</h2>
+            <p>
+                La carte d'accès au studio est fournie par Google Maps : en l'affichant, votre navigateur se connecte
+                aux serveurs de Google. Le site est hébergé par Vercel.
+            </p>
+
+            <h2>6. Partage des données</h2>
+            <p>
+                Nous ne vendons pas vos données et ne les partageons pas avec des tiers, hors des prestataires
+                cités ci-dessus, qui agissent pour notre compte.
+            </p>
+
+            <h2>7. Vos droits</h2>
+            <p>
+                Vous pouvez demander à consulter, corriger ou supprimer vos données, ou vous opposer à leur
+                traitement, en écrivant à <a href="mailto:contact@bisrepetita.ch">contact@bisrepetita.ch</a>.
+            </p>
+        </div>
+
+        <p class="legal-end">Une question sur vos données ? <a href="/contact" class="link-line">Nous contacter</a></p>
+    </article>
+</BaseLayout>
+
+<style>
+    .legal { padding-block: clamp(48px, 7vw, 112px) var(--section); }
+    .legal-head { display: grid; gap: 16px; padding-bottom: clamp(32px, 4vw, 56px); border-bottom: 1px solid var(--line); }
+    .legal-head h1 { max-width: 18ch; }
+    .legal-body { max-width: 68ch; padding-top: clamp(32px, 4vw, 56px); color: var(--gray-1); font-size: 16px; line-height: 1.65; }
+    .legal-body :global(h2) { margin: 2.5em 0 0.75em; color: var(--ink); font-size: 1.25rem; letter-spacing: -0.02em; }
+    .legal-body :global(h2:first-child) { margin-top: 0; }
+    .legal-body :global(p + p) { margin-top: 0.75em; }
+    .legal-body :global(ul) { margin: 0.75em 0; padding-left: 1.1em; list-style: disc; }
+    .legal-body :global(li + li) { margin-top: 0.4em; }
+    .legal-body :global(a) { color: var(--ink); text-decoration: underline; }
+    .legal-end { max-width: 68ch; margin-top: clamp(48px, 6vw, 88px); padding-top: 24px; border-top: 1px solid var(--line); color: var(--gray-1); }
+    .legal-end a { color: var(--ink); margin-left: 4px; }
+</style>
