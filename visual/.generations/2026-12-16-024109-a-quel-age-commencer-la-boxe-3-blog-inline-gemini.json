@@ -1,0 +1,34 @@
+{
+  "timestamp": "2026-12-16T02:41:09.560322+00:00",
+  "slug": "a-quel-age-commencer-la-boxe-3",
+  "preset": "blog-inline-gemini",
+  "prompt_text": "Horizontal editorial photograph, 3:2 frame that will be centre-cropped to 4:3:\nkeep the whole subject inside the central part of the frame, nothing important near the left or right edge.\nFull-bleed photograph, no border, no frame, no inset.\nUse the attached image ONLY as a reference for tone, film grain and daylight; create a completely different scene and different people.\nAbsolutely NO text, letters, numbers, logos or watermarks anywhere in the image.\n\nHigh-end fashion editorial photograph.\nMedium format camera aesthetic, rich tonal range.\nSubtle film grain, natural lighting with controlled shadows.\nComposition inspired by magazine editorials.\nRefined color grading, museum-quality print feel.\nNo CGI, no 3D render, no digital illustration.\n\nColor_grade: true monochrome black-and-white photograph, neutral grey scale with no colour cast, no sepia, no warm or cool tint; clean whites, rich mid-greys, blacks kept to small areas.\nLighting: soft natural daylight from a large window or an overcast skylight, gentle directional falloff, open shadows; the frame reads light and airy overall, never dark or moody.\nGrain: fine, even 35mm film grain, identical across the series; moderate contrast, matte blacks, no crushed shadows, no HDR.\nLocation: a quiet private boxing studio: pale off-white or light grey walls, large windows, matte dark rubber floor with a few thin painted lines, black heavy bags, a simple pale wooden bench; uncluttered, no posters, no signage.\nComposition: fashion lookbook framing: straight horizon, right angles, generous negative space, one clear subject; full-bleed photograph, no border or frame; people cropped boldly (hands, torso, legs, back) rather than a centred face.\nPeople: ordinary real-looking adults in plain unbranded sportswear in black, white or grey; faces turned away, out of frame, in shadow or softly out of focus, never a sharp frontal portrait, never a look-alike of a real or famous person; calm, controlled, never aggressive or sexualised.\nEquipment: plain black or white boxing gloves and pads, white hand wraps, completely plain black heavy bags, plain trainers and clothing without stripes; no brand, no lettering, no logo, no white marks or emblems on any object.\nMood: calm, precise, premium, quiet concentration; repetition and control rather than spectacle.\nLens: 35mm or 50mm prime, natural perspective, moderate depth of field.\n\nSUBJECT: A coach and an adult beginner in his fifties seen from behind, side by side in the bright studio, the coach lightly touching the beginner's shoulder to correct his guard; both faces not visible; calm, patient mood.\n\nNEGATIVE: any text, letters, words, numbers, signage, watermark, caption, logo, brand mark, pseudo-logo, emblem, three stripes or lettering on clothing, shoes, gloves, pads or heavy bags, colour, sepia, gold, yellow, warm or cool tint, brown leather, dominant black background, dark moody gym, spotlight, rim light, glow, haze, smoke, lens flare, boxing ring under lights, crowd, competition, sparring, a punch landing on a person, blood, injury, vignette, border, frame, rounded corners, collage, split screen, sharp frontal face portrait, celebrity look-alike, stock photo smile, exaggerated sweat, HDR, oversaturated, plastic skin, CGI, stock photo, generic, commercial, corporate, cheesy smile, exaggerated pose, staged emotion, digital art, 3D render, CGI, illustration, anime, cartoon, plastic skin, over-retouched, airbrushed, heavy filter, watermark, text overlay, logo, graphic design, cluttered background, chaotic composition",
+  "reference_image": "/home/hermes/personal-projects/bisRepetita-refonte/visual/refs/studio-nb-window.webp",
+  "output": "/tmp/tmpt6e0kh0_/a-quel-age-commencer-la-boxe-3.webp",
+  "model": "nano-banana-pro-preview",
+  "response_metadata": {
+    "usage": {
+      "promptTokenCount": 1050,
+      "candidatesTokenCount": 1343,
+      "totalTokenCount": 2649,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 792
+        },
+        {
+          "modality": "IMAGE",
+          "tokenCount": 258
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "IMAGE",
+          "tokenCount": 1120
+        }
+      ],
+      "thoughtsTokenCount": 256,
+      "serviceTier": "standard"
+    }
+  }
+}
