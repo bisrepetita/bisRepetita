@@ -80,3 +80,21 @@ Doublon `docs/seo-context.md` supprimé ; CTA « essai gratuit », palmarès de 
 ## 2026-10-19 — seo-lint réglable par projet
 - Choix : `project.yaml` `content.lint` (composant TLDR, intitulés FAQ / conclusion / sources, motif du CTA final) ; le linter partagé garde ses défauts.
 - Écarté : renommer les intitulés des articles (« Sources et références » est la bonne typographie).
+
+## 2026-12-16 — Small Group « sur demande », pack Round by Round CHF 300
+- Choix (Nicolas, 1er déc.) : le prix Small Group dépend du nombre de personnes ; sans grille reçue, aucun montant affiché et le pack CHF 1'800 retiré. Round by Round : pack 10 séances CHF 300, plus de mention « abonnements ».
+- À rouvrir : dès que Nicolas envoie la grille Small Group.
+
+## 2026-12-16 — Boxe anglaise seulement, sans la présenter comme meilleur départ
+- Choix (Nicolas) : le studio n'enseigne que la boxe anglaise, mais aucune raison de commencer par elle plutôt que le thaï ou le kick ; l'article « quelle boxe choisir » est réécrit dans ce sens.
+
+## 2026-12-16 — Refonte mise en production
+- Choix (Jon : « fais tout en autonome », étapes 1 à 4) : PR n°1 fusionnée dans `main` après build, lint, liens internes et captures.
+- Ajouts avant prod : page `/politique-de-confidentialite` (faits du code), règle ESLint `no-irregular-whitespace` coupée (insécables voulues), aperçu au survol masqué sur mobile.
+
+## 2026-12-16 — Images du blog : N&B éditorial sans texte
+- Choix (Jon) : fin du procédé photo + titre en surimpression ; images générées sans aucun texte, en noir et blanc, cohérentes avec `DESIGN.md`. Gemini retenu (OpenAI : clé expirée). Schémas et infographies hors IA.
+- Écarté : presets sombres `service-portrait`, `category-hero`, `scene-wide`, `blog-cover-text`, retirés de `visual/presets.yaml`.
+
+## 2026-12-16 — Meeeters branché
+- Choix (Jon) : connecteur MCP `meeeters` pour bisrepetita.ch (backlinks organiques suisses), un article par mois quand un lien est à poser. Jamais de publication sans oui explicite de Jon.

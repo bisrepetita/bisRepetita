@@ -1,26 +1,35 @@
-# Handoff — branche `refonte-2026`
+# Reprise : Bis Repetita (site)
+Mise à jour : 2026-12-16
 
-## État
-Site de test complet dans la nouvelle DA (blanc, encre, photo N&B, Inter), preview Vercel via PR brouillon #1 (https://bis-repetita-git-refonte-2026-bisrepetitas-projects.vercel.app). Rien n'est en prod tant que la refonte n'est pas mergée dans `main` (redirections et en-têtes de `vercel.json` compris).
+## Où on en est
+- **Refonte en production** depuis le 16 déc. : PR n°1 fusionnée dans `main` (merge commit `da2a790`). On continue sur la branche `refonte-2026` ; la remettre dans `main` (fast-forward ou PR) pour chaque mise en ligne.
+- Réponses de Nicolas du 1er déc. (page de questions, collection `reponses`) reportées sur le site et les articles : Small Group « sur demande » (pas de grille reçue, pack retiré), pack Round by Round 10 = CHF 300, bon cadeau dès 8 ans, « quelle boxe » sans thèse boxe anglaise d'abord, avis self-défense et team building, brouillon du 20 oct. corrigé.
+- Nouvelle DA des images du blog (N&B éditorial, sans texte, Gemini `nano-banana-pro-preview`) : DA dans `docs/design/moodboard.md` et `visual/presets.yaml`, table `docs/design/blog-images-v2.md`. 29 couvertures et 9 images inline intégrées et commitées (`4735cbf`), **pas encore en prod**.
+- Meeeters (réseau de backlinks suisses) branché : serveur MCP `meeeters` (config locale Claude). Aucun lien à poser au 16 déc., rédaction rouvre le 17 déc. Méthode : `demarrer` puis `prochaine_etape` ; ne jamais `publier` sans oui de Jon. GSC fraîche : `.seo-data/meeeters-gsc-{90j,28j}-2026-12-16.json`.
 
-Faits du studio : réponses de Nicolas (19 oct.) reportées sur les pages, les 22 articles en ligne (trace dans `content/_history/`), les brouillons et les briefs. Ses réponses brutes restent dans la base de la page de questions.
+## Travaux lancés en fin de session (résultat sur disque, à relire)
+1. **Images** : un agent refaisait les 33 images inline restantes (ancien style couleur) dans `public/images/blog/v2/` et complétait la table `docs/design/blog-images-v2.md`, avec des alt qui ne nomment personne. Vérifier ce qui est arrivé (`git status`), relire quelques images, puis remplacer les `![…](/images/blog/{slug}-{n}.webp)` par les v2 et leurs alt.
+2. **Audit + plan éditorial** : un agent écrivait `docs/seo/audit-articles-2026-12.md` (verdict par article : garder / rafraîchir / fusionner / supprimer + 301) et `docs/seo/plan-editorial-2027.md` (clusters femmes et entreprises, SERP et concurrents, calendrier dès le 5 janv. 2027, format CRISP, créneau Meeeters, articles croisés Wildcat / physio). Si absents ou incomplets : relancer.
 
-Blog :
-- Calendrier 20 oct. → 14 janv. : `docs/seo/plan-editorial-2026-10-11.md` (§3). Liens retour datés : `docs/seo/maillage.md`.
-- 7 brouillons non publiés : `content/_drafts/blog/{slug}.article.mdx` (20, 22, 27, 29 oct., 5, 12, 26 nov.), seo-lint à 0 erreur. Points ouverts dans chaque `{slug}.production.log`.
-- Briefs sans article : Round by Round, parent-enfant (bloqué : assurance RC mineurs), manifeste (appel à faire), bon cadeau, et 4 sujets déc.–janv. ; « cours remboursés par l'assurance complémentaire » abandonné.
-- Questions à Nicolas : https://claude.ai/artifact/JwjJkDiaChgPuczo6iiYbx (source `docs/seo/questions-nicolas.html`). Deux sections ouvertes en tête : « Avis réécrits » (9 avis à revalider) et « Précisions » (22 questions, dont signature par prénoms des coachs). Lecture : ArtifactData `list`, collection `reponses`, ids `rv_*` et `p_*`.
+## Prochaine action
+Relire les deux livrables ci-dessus, puis : poser les fusions et redirections (`vercel.json`), reprogrammer les 7 brouillons selon le calendrier, intégrer les images inline v2, build, fusionner dans `main`, vérifier sur bisrepetita.ch (mobile + bureau).
 
-## À faire par Jon
-- Vérifier que Nicolas a toujours accès à la page de questions (niveau Contributeur).
-- Relecteurs santé (femme, Pilates, ménopause, parent-enfant, post-partum) ; accords écrits des coachs pour leurs prénoms.
-- Moodboard des covers, puis génération via Hermes / ChatGPT.
-- Rebuild Vercel planifié (deploy hook) ou déploiement manuel : un article programmé ne sort pas sans build.
-- escalade.ch : date et distance ; `noindex` sur `app.bisrepetita.ch` ; domaine www → apex dans les réglages Vercel.
+## Vérifications (16 déc.)
+- `npm run build` : 139 pages, ok. `npx eslint .` : 0 erreur, 6 avertissements. `npm run typecheck` : ok. `npm run test` : aucun test.
+- Liens internes du `dist` : 0 cassé (la 404 `/politique-de-confidentialite` est corrigée par la nouvelle page).
+- Prod : `/politique-de-confidentialite` 200, `/tarifs` affiche CHF 300, `/about` `/cours-gratuit` `/nicolas-de-boccard` `/blog/cours-de-boxe-geneve-guide-debutant` en 308, HSTS et X-Frame présents ; captures accueil mobile et bureau sans débordement (`design/shots/`).
+- Garde-fou SEO (avant/après refonte) : seulement les écarts connus, `/cours-gratuit` disparu mais redirigé.
+- Non vérifié : envoi réel du formulaire de contact en prod (API identique, nouveaux sujets seulement).
 
-## Restes
-- Pistes GSC (décisions éditoriales) : fusion `effet-boxe-corps-femme-geneve` + `boxe-femme-massive-epaules-geneve`, pages explorées non indexées, regroupement du cluster corporate, page « coach de boxe privé à Genève ».
-- Signatures : les 22 articles en ligne sont signés « Nicolas de Boccard », les brouillons « Équipe Bis Repetita » ; à trancher après la réponse de Nicolas (`p_signature`).
+## État non commité
+Branche `refonte-2026`, en avance sur `main` de 3 commits (brouillon du 20 oct., images v2, ce handoff). Fichiers que les agents ont pu ajouter après `4735cbf` : `public/images/blog/v2/*`, `docs/design/blog-images-v2.md`, `docs/seo/audit-articles-2026-12.md`, `docs/seo/plan-editorial-2027.md`.
 
-## Prochaine étape
-Lire les réponses `rv_*` et `p_*`. Si `rv_20oct_1` et `rv_20oct_2` sont validés : publier l'article du 20 oct. (copie dans `src/content/blog/`, `draft: false`, cover, liens retour selon `maillage.md`), puis build. Ensuite reporter les précisions et rédiger les briefs débloqués.
+## Bloquants et actions du propriétaire
+- Adresses des sites Wildcat (Muay Thai, Thaïlande) et physio, pour les articles croisés.
+- Clé OpenAI expirée dans Bitwarden (`OPENAI_API_KEY`) : à renouveler si on veut comparer avec Gemini.
+- À faire relire : `/politique-de-confidentialite` (rédigée à partir du code, pas par un juriste).
+- Nicolas : grille de prix Small Group ; post-partum (réponse « Non » ambiguë) ; assurance RC des mineurs (parent-enfant bloqué) ; accords écrits des coachs pour signer de leur prénom ; avis Pilates et cardio-boxe et raison des rounds de 2 min sans réponse ; coordonnées des CGV (`.com` / 078) différentes du site (`.ch` / 076), à ne pas fusionner sans lui (`docs/business/profile.md`).
+- Jon : appeler Nicolas (manifeste, plan de reprise en 6 semaines) ; rebuild Vercel planifié pour les articles programmés.
+
+## En production
+https://bisrepetita.ch = `main` (`da2a790`), refonte complète. Les images v2 et la suite partiront au prochain merge.
