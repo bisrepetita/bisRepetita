@@ -1,0 +1,36 @@
+# Contrat du projet pour le harnais : les scripts (doc-check, apply-profile, project-map),
+# les hooks et les agents lisent ce fichier. AGENTS.md y renvoie pour les commandes.
+
+name = "Bis Repetita (site)"
+scale = "M"
+profile = "site"   # pas appliqué (apply-profile) : le plan d'acquisition a besoin de carousel, native-repurposing et offer-design
+
+[commands]
+check = "npm run check && npm run typecheck && npm run lint:check && npm run build"
+quick = "npm run typecheck && npm run lint:check"
+test_file = "npx vitest run {file}"
+generate = []
+
+[docs]
+prd = "PRODUCT.md"
+code = ["src", "api"]
+
+[doc_check]
+max_feature_tokens = 3000
+allow_duplicates = [
+  "validated_by: pending final document review by Nicolas de Boccard",  # frontmatter commun des documents de marque, répété par construction
+  "status: provisional sources: docs/brand/interview/analysis.md docs/brand/interview/responses.md",  # tête de frontmatter commune des documents de marque
+  "docs/business/profile.md https://www.bisrepetita.ch/",  # suite de la liste sources: commune aux frontmatters de marque
+  "https://www.bisrepetita.ch/equipe/nicolas-de-boccard",  # source de frontmatter de marque, absente du corps des documents
+  "Le rythme s'adapte au souffle et à la coordination du jour",  # formule de Nicolas citée mot pour mot (réponse, analyse, voix)
+  "raison sociale : Bis Repetita SARL",  # le questionnaire v1 montre au client les données connues de profile.md pour confirmation
+  "https://www.axa.ch/fr/privatkunden/blog/sante/conseils-et-astuces/abonnement-fitness-caisse-maladie.html",  # même source citée par deux recherches brutes de _research
+  "https://www.bonus.ch/ND/Assurance-complementaire-qu-en-est-il-des-fitness-ID201801312LCP.aspx",  # même source citée par deux recherches brutes de _research
+]
+
+[environment]
+heavy_tests = "local"
+machine = "VPS 2 vCPU, 7,8 Go, partagé avec d'autres projets"
+budget_test_file = 30
+budget_quick = 120
+budget_check = 600
