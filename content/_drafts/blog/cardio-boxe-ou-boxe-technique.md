@@ -1,7 +1,7 @@
 ---
 slug: cardio-boxe-ou-boxe-technique
-status: brief
-planned_pubDate: 2026-10-29
+status: needs_owner_review
+planned_pubDate: 2027-02-24
 module: E (comparatif adapté)
 page_type: article
 created_on: 2026-10-17
@@ -230,3 +230,11 @@ Aucune ne bloque la rédaction ; les n° 1 et 2 doivent être tranchées avant p
 2. **Recommandation par défaut** : Nicolas valide-t-il « Round by Round pour passer du cardio-boxe à la boxe technique, quelques séances solo si des habitudes sont déjà installées » ? Faut-il un nombre de séances solo ? Sans réponse, n'écrire aucun nombre.
 3. **Signature** : Nicolas ou « Équipe Bis Repetita » (plan §6.5). La variante de snippet « Expertise » n'est utilisable que si Nicolas signe.
 4. **Lien retour** depuis `quelle-boxe-choisir-femme-geneve` à ajouter à la publication (hors périmètre de ce brief).
+
+
+## Mise à jour du lot 2027 T1 (2026-12-16)
+- Requête principale : « boxe cardio » (volume 10, recherche sujets-articles) ; secondaire « cardio boxe ». Intention : choisir entre deux formats.
+- Gatekeeper : PASS. Ne recoupe aucun article existant ou du lot (angle formats, pas perte de poids ni défoulement) ; un LLM ne connaît ni le format Round by Round ni ses prix.
+- Liens posés (linksNow) : /services/round-by-round, /cours-de-boxe-geneve, /blog/boxe-perte-de-poids-femme-geneve, /blog/combien-seances-boxe-par-semaine-debutant, /blog/quel-sport-pour-se-defouler, /blog/shadow-boxing-comment-faire (+ /services/coaching-solo). Différés, non liés : boxe-ou-course-a-pied, boxe-ou-crossfit-hyrox.
+- Plan H2 : différences ; séance de chaque format ; dépense ; garde et feedback ; mauvaises habitudes ; notre avis ; passer du cardio-boxe à la technique ; FAQ.
+- Faits retirés : séance offerte, MET du round simulé (9,3, non retrouvé), liens obsolètes ou hors plan. Les mentions de liens ou de CTA « première séance » du brief d'octobre sont caduques : CTA = « Réserver une séance », /#planning.
