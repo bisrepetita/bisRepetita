@@ -19,7 +19,7 @@ Ticket « Rythme et calendrier du blog » (`docs/plans/acquisition-2027/tickets/
 - Non vérifié : prestataire de paiement de l'application (aucun dans son code public) ; envoi réel du formulaire de contact.
 
 ## État non commité
-Branche `refonte-2026` = `main` (`d52cc92`) avant ce handoff. Non versionné exprès : `docs/_research/2026-12-15-reunion-nicolas-jon.md` (transcription privée de la réunion du 15 déc., source de la carte).
+Branche `refonte-2026` = `main` (`d52cc92`) avant ce handoff. Non versionné exprès : la transcription privée de la réunion du 15 déc. (fichier local dans le dossier des recherches, jamais poussé), source de la carte.
 
 ## Bloquants et actions du propriétaire
 - Jon : demander à Nicolas le Drive (vidéos brutes, photos), l'accès Instagram et Meta Business Suite, les chiffres de son test de publicités ; lui demander s'il veut que Jon gère le site du club.
