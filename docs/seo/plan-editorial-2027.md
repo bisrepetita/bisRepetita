@@ -168,6 +168,7 @@ Angle à tenir au brief (voisins proches) : apprendre seul / shadow boxing ; com
 | Semaine | Contenu | Condition |
 |---|---|---|
 | S15 (12 avr.) | Bilan Search Console à 3 mois des fusions ; rafraîchir les pages qui ont le plus bougé | aucune |
+| dès parution | Rafraîchir « Stress au travail en Suisse : les chiffres clés » avec les résultats 2026 du Job Stress Index (nouvelle série, annoncée au premier trimestre 2027) | parution sur friendlyworkspace.ch |
 | avril | Pause active au bureau, co-écrit avec le physio | accord du physio |
 | S18 (3 mai) | Article cadeau : section fête des mères (dimanche 9 mai) | aucune |
 | juin | Préparer un camp de Muay Thai en Thaïlande depuis Genève | domaine Wildcat connu |

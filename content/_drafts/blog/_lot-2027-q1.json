@@ -1,0 +1,983 @@
+[
+ {
+  "slug": "reprendre-boxe-six-semaines-bases",
+  "pubDate": "2027-01-04",
+  "workingTitle": "Reprendre le sport en janvier : six semaines pour poser les bases",
+  "primaryQuery": "reprendre le sport",
+  "source": "brouillon reprendre-boxe-six-semaines-bases (brief + spec.draft)",
+  "serves": "/cours-de-boxe-geneve",
+  "note": "Reprise après les fêtes, plan 6 semaines = proposition du studio, pas une donnée sourcée ; aucune date de départ ni fermeture inventée.",
+  "linksNow": [
+   "/cours-de-boxe-geneve",
+   "/services/round-by-round",
+   "/blog/combien-seances-boxe-par-semaine-debutant",
+   "/blog/premier-cours-de-boxe-preparation",
+   "/blog/prix-cours-boxe-geneve-2026"
+  ],
+  "linksDeferred": [
+   {
+    "slug": "shadow-boxing-comment-faire",
+    "pubDate": "2027-01-06"
+   },
+   {
+    "slug": "garde-et-deplacements-boxe",
+    "pubDate": "2027-02-03"
+   },
+   {
+    "slug": "coups-de-base-boxe",
+    "pubDate": "2027-01-13"
+   },
+   {
+    "slug": "boxer-le-matin-ou-a-midi-geneve",
+    "pubDate": "2027-01-08"
+   },
+   {
+    "slug": "combien-de-temps-pour-apprendre-la-boxe",
+    "pubDate": "2027-03-03"
+   },
+   {
+    "slug": "cours-boxe-prive-petit-groupe-collectif",
+    "pubDate": "2027-01-25"
+   },
+   {
+    "slug": "round-by-round-deroule-seance",
+    "pubDate": "2027-01-18"
+   }
+  ]
+ },
+ {
+  "slug": "shadow-boxing-comment-faire",
+  "pubDate": "2027-01-06",
+  "workingTitle": "Shadow boxing : c'est quoi, comment faire, est-ce efficace",
+  "primaryQuery": "shadow boxing",
+  "source": "nouveau",
+  "serves": "/services/round-by-round",
+  "note": "Voisin : apprendre seul (angle = technique du shadow, pas les limites de l'autodidacte) et sac de frappe.",
+  "linksNow": [
+   "/services/round-by-round",
+   "/cours-de-boxe-geneve",
+   "/blog/premier-cours-de-boxe-preparation"
+  ],
+  "linksDeferred": [
+   {
+    "slug": "coups-de-base-boxe",
+    "pubDate": "2027-01-13"
+   },
+   {
+    "slug": "garde-et-deplacements-boxe",
+    "pubDate": "2027-02-03"
+   },
+   {
+    "slug": "apprendre-la-boxe-seul",
+    "pubDate": "2027-03-10"
+   },
+   {
+    "slug": "corde-a-sauter-boxe",
+    "pubDate": "2027-01-27"
+   },
+   {
+    "slug": "sac-de-frappe-maison-debuter",
+    "pubDate": "2027-03-31"
+   }
+  ]
+ },
+ {
+  "slug": "boxer-le-matin-ou-a-midi-geneve",
+  "pubDate": "2027-01-08",
+  "workingTitle": "Boxer le matin ou à midi à Genève",
+  "primaryQuery": "boxe le matin",
+  "source": "nouveau",
+  "serves": "/services/round-by-round",
+  "note": "Créneaux : n'affirmer aucun horaire du studio absent du site ; renvoyer au planning.",
+  "linksNow": [
+   "/services/round-by-round",
+   "/cours-de-boxe-geneve",
+   "/blog/reprendre-boxe-six-semaines-bases",
+   "/blog/burn-out-prevention-sport-cadres-geneve",
+   "/blog/prix-cours-boxe-geneve-2026"
+  ],
+  "linksDeferred": [
+   {
+    "slug": "cours-boxe-prive-petit-groupe-collectif",
+    "pubDate": "2027-01-25"
+   }
+  ]
+ },
+ {
+  "slug": "boxe-sans-contact-pour-qui",
+  "pubDate": "2027-01-11",
+  "workingTitle": "Boxe sans contact : c'est quoi, pour qui",
+  "primaryQuery": "boxe sans contact",
+  "source": "nouveau",
+  "serves": "/services/boxe-femme",
+  "note": "Fait studio : Round by Round, préparation physique, technique sans opposition, shadow, pattes d'ours, sac = sans échange de coups ; contact léger seulement en séance privée, jamais imposé. Ne pas redire tout le guide débutante.",
+  "linksNow": [
+   "/services/boxe-femme",
+   "/services/round-by-round",
+   "/blog/boxe-femme-geneve-guide-complet",
+   "/blog/la-boxe-est-elle-dangereuse-blessures-loisir",
+   "/blog/premier-cours-de-boxe-preparation"
+  ],
+  "linksDeferred": [
+   {
+    "slug": "round-by-round-deroule-seance",
+    "pubDate": "2027-01-18"
+   },
+   {
+    "slug": "seance-boxe-femme-specificites",
+    "pubDate": "2027-03-08"
+   },
+   {
+    "slug": "cours-boxe-prive-petit-groupe-collectif",
+    "pubDate": "2027-01-25"
+   }
+  ]
+ },
+ {
+  "slug": "coups-de-base-boxe",
+  "pubDate": "2027-01-13",
+  "workingTitle": "Les coups de base en boxe : jab, direct, crochet, uppercut",
+  "primaryQuery": "jab boxe",
+  "source": "nouveau",
+  "serves": "/cours-de-boxe-geneve",
+  "note": "Distinct de garde-et-deplacements (3 fév.). Technique décrite sans promesse ; rester sur la boxe anglaise.",
+  "linksNow": [
+   "/cours-de-boxe-geneve",
+   "/services/coaching-solo",
+   "/blog/shadow-boxing-comment-faire",
+   "/blog/premier-cours-de-boxe-preparation"
+  ],
+  "linksDeferred": [
+   {
+    "slug": "garde-et-deplacements-boxe",
+    "pubDate": "2027-02-03"
+   },
+   {
+    "slug": "comment-mettre-bandes-de-boxe",
+    "pubDate": "2027-01-20"
+   },
+   {
+    "slug": "sac-de-frappe-maison-debuter",
+    "pubDate": "2027-03-31"
+   },
+   {
+    "slug": "apprendre-la-boxe-seul",
+    "pubDate": "2027-03-10"
+   }
+  ]
+ },
+ {
+  "slug": "integration-nouveaux-collaborateurs-sport-geneve",
+  "pubDate": "2027-01-15",
+  "workingTitle": "Une activité sportive pour intégrer les nouveaux collaborateurs",
+  "primaryQuery": "intégration nouveaux collaborateurs",
+  "source": "nouveau",
+  "serves": "/services/corporate",
+  "note": "B2B uniquement ; prix et formats corporate : CHF 220 à 600 la séance, devis sous 48 h, 30 km autour du canton ; pas de lien vers des comparatifs B2C.",
+  "linksNow": [
+   "/services/corporate",
+   "/blog/team-building-boxe-geneve-cohesion-equipe",
+   "/blog/activites-sportives-entreprise-geneve-comparatif"
+  ],
+  "linksDeferred": [
+   {
+    "slug": "label-friendly-work-space-activite-physique",
+    "pubDate": "2027-02-05"
+   },
+   {
+    "slug": "programme-sport-entreprise-trois-mois",
+    "pubDate": "2027-03-26"
+   },
+   {
+    "slug": "mesurer-effet-programme-sport-entreprise",
+    "pubDate": "2027-04-02"
+   }
+  ]
+ },
+ {
+  "slug": "round-by-round-deroule-seance",
+  "pubDate": "2027-01-18",
+  "workingTitle": "Comment se passe un cours Round by Round",
+  "primaryQuery": "cours de boxe collectif",
+  "source": "brief round-by-round-deroule-seance (bloqué sur le minutage : retirer toute durée non confirmée)",
+  "serves": "/services/round-by-round",
+  "note": "Faits : 8 personnes au plus, 1 coach, 50 min, CHF 40 la séance, pack de 10 à CHF 300, pas de séance offerte.",
+  "linksNow": [
+   "/services/round-by-round",
+   "/cours-de-boxe-geneve",
+   "/blog/premier-cours-de-boxe-preparation",
+   "/blog/boxe-sans-contact-pour-qui",
+   "/blog/prix-cours-boxe-geneve-2026"
+  ],
+  "linksDeferred": [
+   {
+    "slug": "cours-boxe-prive-petit-groupe-collectif",
+    "pubDate": "2027-01-25"
+   },
+   {
+    "slug": "comment-mettre-bandes-de-boxe",
+    "pubDate": "2027-01-20"
+   }
+  ]
+ },
+ {
+  "slug": "comment-mettre-bandes-de-boxe",
+  "pubDate": "2027-01-20",
+  "workingTitle": "Comment mettre ses bandes de boxe",
+  "primaryQuery": "bande de boxe",
+  "source": "nouveau",
+  "serves": "/blog/premier-cours-de-boxe-preparation",
+  "note": "Pratique, pas de santé. Le studio prête gants et sous-gants : ne rien dire d'autre du prêt de bandes. Lien matériel vers premier-cours (equipement fusionné).",
+  "linksNow": [
+   "/blog/premier-cours-de-boxe-preparation",
+   "/cours-de-boxe-geneve",
+   "/blog/gants-de-boxe-femme-debutante",
+   "/blog/coups-de-base-boxe",
+   "/blog/la-boxe-est-elle-dangereuse-blessures-loisir"
+  ],
+  "linksDeferred": [
+   {
+    "slug": "sac-de-frappe-maison-debuter",
+    "pubDate": "2027-03-31"
+   }
+  ]
+ },
+ {
+  "slug": "stress-au-travail-suisse-chiffres-cles",
+  "pubDate": "2027-01-22",
+  "workingTitle": "Stress au travail en Suisse : les chiffres clés",
+  "primaryQuery": "job stress index",
+  "source": "nouveau (page de chiffres)",
+  "serves": "/services/corporate",
+  "note": "Chiffres du Job Stress Index de Promotion Santé Suisse et autres sources suisses (OFS, SECO), tous vérifiés en ligne avec année ; pas de chiffre sans source ; aucune promesse que la boxe soigne le stress.",
+  "linksNow": [
+   "/services/corporate",
+   "/blog/burn-out-prevention-sport-cadres-geneve",
+   "/blog/activites-sportives-entreprise-geneve-comparatif"
+  ],
+  "linksDeferred": [
+   {
+    "slug": "label-friendly-work-space-activite-physique",
+    "pubDate": "2027-02-05"
+   },
+   {
+    "slug": "mesurer-effet-programme-sport-entreprise",
+    "pubDate": "2027-04-02"
+   },
+   {
+    "slug": "programme-sport-entreprise-trois-mois",
+    "pubDate": "2027-03-26"
+   }
+  ]
+ },
+ {
+  "slug": "cours-boxe-prive-petit-groupe-collectif",
+  "pubDate": "2027-01-25",
+  "workingTitle": "Cours privé, petit groupe ou collectif : lequel choisir",
+  "primaryQuery": "cours de boxe privé ou collectif",
+  "source": "brouillon cours-boxe-prive-petit-groupe-collectif (article existant, à mettre à jour)",
+  "serves": "/services/coaching-prive",
+  "note": "Fusion studio-boxe-prive-vs-salle-classique-geneve le même jour (301) : reprendre ce qui en vaut la peine. Prix à relire dans src/pages/tarifs.astro.",
+  "linksNow": [
+   "/services/coaching-prive",
+   "/cours-de-boxe-geneve",
+   "/services/round-by-round",
+   "/services/coaching-duo-trio",
+   "/blog/prix-cours-boxe-geneve-2026",
+   "/blog/premier-cours-de-boxe-preparation",
+   "/blog/round-by-round-deroule-seance",
+   "/blog/reprendre-boxe-six-semaines-bases"
+  ],
+  "linksDeferred": []
+ },
+ {
+  "slug": "corde-a-sauter-boxe",
+  "pubDate": "2027-01-27",
+  "workingTitle": "La corde à sauter en boxe : pourquoi, comment",
+  "primaryQuery": "corde à sauter boxe",
+  "source": "nouveau",
+  "serves": "/cours-de-boxe-geneve",
+  "note": "Impacts : aucune promesse santé ; plancher pelvien/genoux en niveau de preuve prudent.",
+  "linksNow": [
+   "/cours-de-boxe-geneve",
+   "/blog/shadow-boxing-comment-faire",
+   "/blog/premier-cours-de-boxe-preparation"
+  ],
+  "linksDeferred": [
+   {
+    "slug": "cardio-boxe-ou-boxe-technique",
+    "pubDate": "2027-02-24"
+   },
+   {
+    "slug": "boxe-ou-course-a-pied",
+    "pubDate": "2027-02-26"
+   },
+   {
+    "slug": "muscles-sollicites-boxe",
+    "pubDate": "2027-02-17"
+   }
+  ]
+ },
+ {
+  "slug": "boxe-certificat-medical-contre-indications",
+  "pubDate": "2027-01-29",
+  "workingTitle": "Certificat médical et contre-indications à la boxe",
+  "primaryQuery": "boxe contre indication",
+  "source": "nouveau",
+  "serves": "/cours-de-boxe-geneve",
+  "note": "RISQUE : ne rien affirmer sur ce que le studio exige (certificat) sans source dans le dépôt (pages, CGV) ; vérifier src/pages/cgv.astro ; sinon écrire que le studio pose la question lors de la première séance seulement si documenté. Sources suisses (SSMS, OFSP). Pas de conseil médical.",
+  "linksNow": [
+   "/cours-de-boxe-geneve",
+   "/blog/la-boxe-est-elle-dangereuse-blessures-loisir",
+   "/blog/premier-cours-de-boxe-preparation",
+   "/blog/a-quel-age-commencer-la-boxe",
+   "/blog/boxe-sans-contact-pour-qui"
+  ],
+  "linksDeferred": [
+   {
+    "slug": "boxe-et-mal-de-dos",
+    "pubDate": "2027-02-12"
+   },
+   {
+    "slug": "boxe-menopause-os-equilibre",
+    "pubDate": "2027-03-22"
+   },
+   {
+    "slug": "reprendre-boxe-apres-grossesse",
+    "pubDate": "2027-03-29"
+   }
+  ]
+ },
+ {
+  "slug": "offrir-cours-de-boxe-geneve",
+  "pubDate": "2027-02-01",
+  "workingTitle": "Offrir un cours de boxe",
+  "primaryQuery": "offrir un cours de boxe",
+  "source": "brouillon offrir-cours-boxe-noel-geneve (brief) : slug changé en offrir-cours-de-boxe-geneve, réécrit toute l'année",
+  "serves": "/offrir-un-cours",
+  "note": "Bon cadeau dès 8 ans, réservé aux particuliers (jamais lier le B2B) ; ne pas dire « première séance offerte ». Saint-Valentin 14 fév. ; fête des mères section ajoutée en mai (hors lot).",
+  "linksNow": [
+   "/offrir-un-cours",
+   "/services/coaching-duo-trio",
+   "/blog/prix-cours-boxe-geneve-2026",
+   "/blog/premier-cours-de-boxe-preparation"
+  ],
+  "linksDeferred": [
+   {
+    "slug": "cours-de-boxe-entre-amies-geneve",
+    "pubDate": "2027-02-15"
+   },
+   {
+    "slug": "boxe-en-couple-geneve",
+    "pubDate": "2027-02-08"
+   }
+  ]
+ },
+ {
+  "slug": "garde-et-deplacements-boxe",
+  "pubDate": "2027-02-03",
+  "workingTitle": "La garde et les déplacements en boxe",
+  "primaryQuery": "garde boxe",
+  "source": "nouveau",
+  "serves": "/cours-de-boxe-geneve",
+  "note": "Distinct de coups-de-base-boxe (13 janv.).",
+  "linksNow": [
+   "/cours-de-boxe-geneve",
+   "/blog/coups-de-base-boxe",
+   "/blog/shadow-boxing-comment-faire",
+   "/blog/premier-cours-de-boxe-preparation",
+   "/blog/la-boxe-est-elle-dangereuse-blessures-loisir"
+  ],
+  "linksDeferred": [
+   {
+    "slug": "apprendre-la-boxe-seul",
+    "pubDate": "2027-03-10"
+   }
+  ]
+ },
+ {
+  "slug": "label-friendly-work-space-activite-physique",
+  "pubDate": "2027-02-05",
+  "workingTitle": "Label Friendly Work Space : la place de l'activité physique",
+  "primaryQuery": "friendly work space",
+  "source": "nouveau",
+  "serves": "/services/corporate",
+  "note": "Source : Promotion Santé Suisse, critères du label à vérifier en ligne ; le studio n'est pas labellisé et ne le dit pas.",
+  "linksNow": [
+   "/services/corporate",
+   "/blog/activites-sportives-entreprise-geneve-comparatif",
+   "/blog/burn-out-prevention-sport-cadres-geneve",
+   "/blog/stress-au-travail-suisse-chiffres-cles",
+   "/blog/integration-nouveaux-collaborateurs-sport-geneve"
+  ],
+  "linksDeferred": [
+   {
+    "slug": "programme-sport-entreprise-trois-mois",
+    "pubDate": "2027-03-26"
+   },
+   {
+    "slug": "mesurer-effet-programme-sport-entreprise",
+    "pubDate": "2027-04-02"
+   }
+  ]
+ },
+ {
+  "slug": "boxe-en-couple-geneve",
+  "pubDate": "2027-02-08",
+  "workingTitle": "La boxe en couple",
+  "primaryQuery": "boxe couple",
+  "source": "nouveau",
+  "serves": "/services/coaching-duo-trio",
+  "note": "Angle : venir à deux (Duo CHF 140 total). Distinct d'entre amies (15 fév.) et d'offrir (1 fév.).",
+  "linksNow": [
+   "/services/coaching-duo-trio",
+   "/blog/offrir-cours-de-boxe-geneve",
+   "/blog/premier-cours-de-boxe-preparation",
+   "/blog/prix-cours-boxe-geneve-2026",
+   "/blog/boxe-sans-contact-pour-qui"
+  ],
+  "linksDeferred": [
+   {
+    "slug": "cours-de-boxe-entre-amies-geneve",
+    "pubDate": "2027-02-15"
+   }
+  ]
+ },
+ {
+  "slug": "boxe-ou-musculation",
+  "pubDate": "2027-02-10",
+  "workingTitle": "Boxe ou musculation",
+  "primaryQuery": "boxe ou musculation",
+  "source": "nouveau",
+  "serves": "/services/coaching-solo",
+  "note": "Comparatif : bloc « Notre avis », aucun club nommé, preuves sourcées.",
+  "linksNow": [
+   "/services/coaching-solo",
+   "/cours-de-boxe-geneve",
+   "/blog/effet-boxe-corps-femme-geneve",
+   "/blog/la-boxe-est-elle-dangereuse-blessures-loisir"
+  ],
+  "linksDeferred": [
+   {
+    "slug": "muscles-sollicites-boxe",
+    "pubDate": "2027-02-17"
+   },
+   {
+    "slug": "cardio-boxe-ou-boxe-technique",
+    "pubDate": "2027-02-24"
+   },
+   {
+    "slug": "boxe-ou-crossfit-hyrox",
+    "pubDate": "2027-03-24"
+   },
+   {
+    "slug": "combien-de-temps-pour-apprendre-la-boxe",
+    "pubDate": "2027-03-03"
+   }
+  ]
+ },
+ {
+  "slug": "boxe-et-mal-de-dos",
+  "pubDate": "2027-02-12",
+  "workingTitle": "La boxe est-elle bonne pour le dos ?",
+  "primaryQuery": "boxe mal de dos",
+  "source": "nouveau",
+  "serves": "/blog/la-boxe-est-elle-dangereuse-blessures-loisir",
+  "note": "SANTÉ : aucune promesse, niveau de preuve par affirmation (consensus/débattu/mythe), orienter vers un professionnel. Pas de lien physio (domaine inconnu).",
+  "linksNow": [
+   "/blog/la-boxe-est-elle-dangereuse-blessures-loisir",
+   "/cours-de-boxe-geneve",
+   "/blog/boxe-certificat-medical-contre-indications",
+   "/blog/garde-et-deplacements-boxe",
+   "/blog/boxe-sans-contact-pour-qui"
+  ],
+  "linksDeferred": [
+   {
+    "slug": "muscles-sollicites-boxe",
+    "pubDate": "2027-02-17"
+   }
+  ]
+ },
+ {
+  "slug": "cours-de-boxe-entre-amies-geneve",
+  "pubDate": "2027-02-15",
+  "workingTitle": "Cours de boxe entre amies à Genève",
+  "primaryQuery": "cours de boxe entre amies",
+  "source": "nouveau",
+  "serves": "/services/coaching-duo-trio",
+  "note": "Séance collective femme privatisable : prix et nombre de personnes NON tranchés (§ 8 du plan) : ne pas inventer, renvoyer au contact ; Duo/Trio : prix du site. EVJF : une mention.",
+  "linksNow": [
+   "/services/coaching-duo-trio",
+   "/services/boxe-femme",
+   "/blog/offrir-cours-de-boxe-geneve",
+   "/blog/boxe-en-couple-geneve",
+   "/blog/boxe-femme-geneve-guide-complet",
+   "/blog/prix-cours-boxe-geneve-2026",
+   "/blog/boxe-sans-contact-pour-qui"
+  ],
+  "linksDeferred": [
+   {
+    "slug": "seance-boxe-femme-specificites",
+    "pubDate": "2027-03-08"
+   }
+  ]
+ },
+ {
+  "slug": "muscles-sollicites-boxe",
+  "pubDate": "2027-02-17",
+  "workingTitle": "Quels muscles la boxe fait travailler",
+  "primaryQuery": "boxe muscles sollicités",
+  "source": "nouveau",
+  "serves": "/cours-de-boxe-geneve",
+  "note": "Anatomie sourcée ; non genré (le volet femme est dans effet-boxe-corps-femme-geneve : lier, ne pas redire).",
+  "linksNow": [
+   "/cours-de-boxe-geneve",
+   "/blog/effet-boxe-corps-femme-geneve",
+   "/blog/boxe-ou-musculation",
+   "/blog/boxe-et-mal-de-dos",
+   "/blog/corde-a-sauter-boxe",
+   "/blog/coups-de-base-boxe"
+  ],
+  "linksDeferred": []
+ },
+ {
+  "slug": "sport-offert-employeur-fiscalite-suisse",
+  "pubDate": "2027-02-19",
+  "workingTitle": "Sport offert par l'employeur : quel traitement fiscal en Suisse",
+  "primaryQuery": "sport en entreprise avantage fiscal",
+  "source": "nouveau",
+  "serves": "/services/corporate",
+  "note": "RISQUE JURIDIQUE : sources officielles suisses uniquement (AFC, OFAS/AVS, cantons), pas de source française ; formuler en « en règle générale », renvoyer à la fiduciaire ou à l'autorité cantonale ; pas de conseil fiscal.",
+  "linksNow": [
+   "/services/corporate",
+   "/blog/activites-sportives-entreprise-geneve-comparatif",
+   "/blog/label-friendly-work-space-activite-physique"
+  ],
+  "linksDeferred": [
+   {
+    "slug": "salle-de-sport-ou-fitness-paye-employeur",
+    "pubDate": "2027-03-05"
+   },
+   {
+    "slug": "assurance-accident-activite-sportive-entreprise",
+    "pubDate": "2027-03-19"
+   },
+   {
+    "slug": "programme-sport-entreprise-trois-mois",
+    "pubDate": "2027-03-26"
+   }
+  ]
+ },
+ {
+  "slug": "quel-sport-pour-se-defouler",
+  "pubDate": "2027-02-22",
+  "workingTitle": "Quel sport pour se défouler et évacuer la colère",
+  "primaryQuery": "quel sport pour se défouler",
+  "source": "nouveau",
+  "serves": "/services/round-by-round",
+  "note": "Angle émotion, pas travail (burn-out reste à burn). Aucune promesse thérapeutique ; niveau de preuve sur l'effet de l'exercice sur l'humeur.",
+  "linksNow": [
+   "/services/round-by-round",
+   "/cours-de-boxe-geneve",
+   "/blog/boxe-sans-contact-pour-qui",
+   "/blog/boxe-confiance-en-soi-femme-geneve",
+   "/blog/burn-out-prevention-sport-cadres-geneve",
+   "/blog/shadow-boxing-comment-faire"
+  ],
+  "linksDeferred": [
+   {
+    "slug": "cardio-boxe-ou-boxe-technique",
+    "pubDate": "2027-02-24"
+   },
+   {
+    "slug": "sac-de-frappe-maison-debuter",
+    "pubDate": "2027-03-31"
+   }
+  ]
+ },
+ {
+  "slug": "cardio-boxe-ou-boxe-technique",
+  "pubDate": "2027-02-24",
+  "workingTitle": "Cardio-boxe ou boxe technique",
+  "primaryQuery": "boxe cardio",
+  "source": "brouillon cardio-boxe-ou-boxe-technique (article existant, à mettre à jour)",
+  "serves": "/services/round-by-round",
+  "note": "",
+  "linksNow": [
+   "/services/round-by-round",
+   "/cours-de-boxe-geneve",
+   "/blog/boxe-perte-de-poids-femme-geneve",
+   "/blog/combien-seances-boxe-par-semaine-debutant",
+   "/blog/quel-sport-pour-se-defouler",
+   "/blog/shadow-boxing-comment-faire"
+  ],
+  "linksDeferred": [
+   {
+    "slug": "boxe-ou-course-a-pied",
+    "pubDate": "2027-02-26"
+   },
+   {
+    "slug": "boxe-ou-crossfit-hyrox",
+    "pubDate": "2027-03-24"
+   }
+  ]
+ },
+ {
+  "slug": "boxe-ou-course-a-pied",
+  "pubDate": "2027-02-26",
+  "workingTitle": "Boxe ou course à pied",
+  "primaryQuery": "boxe ou course à pied",
+  "source": "nouveau",
+  "serves": "/cours-de-boxe-geneve",
+  "note": "Comparatif avec « Notre avis ». Distinct de l'Escalade (novembre, hors lot, ne pas lier).",
+  "linksNow": [
+   "/cours-de-boxe-geneve",
+   "/blog/cardio-boxe-ou-boxe-technique",
+   "/blog/corde-a-sauter-boxe",
+   "/blog/boxe-perte-de-poids-femme-geneve",
+   "/blog/combien-seances-boxe-par-semaine-debutant",
+   "/blog/muscles-sollicites-boxe"
+  ],
+  "linksDeferred": [
+   {
+    "slug": "boxe-ou-crossfit-hyrox",
+    "pubDate": "2027-03-24"
+   }
+  ]
+ },
+ {
+  "slug": "tenue-boxe-femme-protections",
+  "pubDate": "2027-03-01",
+  "workingTitle": "Tenue de boxe pour femme (avec les protections)",
+  "primaryQuery": "tenue boxe femme",
+  "source": "nouveau",
+  "serves": "/services/boxe-femme",
+  "note": "Protections : contact léger seulement en privé, donc coquille/protège-poitrine = mention prudente ; le studio prête gants et sous-gants. Brassière : preuve (Brown et al. 2013, déjà dans le dépôt). Pas de marque.",
+  "linksNow": [
+   "/services/boxe-femme",
+   "/blog/gants-de-boxe-femme-debutante",
+   "/blog/premier-cours-de-boxe-preparation",
+   "/blog/boxe-femme-geneve-guide-complet",
+   "/blog/la-boxe-est-elle-dangereuse-blessures-loisir",
+   "/blog/boxe-regles-cycle-menstruel"
+  ],
+  "linksDeferred": [
+   {
+    "slug": "seance-boxe-femme-specificites",
+    "pubDate": "2027-03-08"
+   }
+  ]
+ },
+ {
+  "slug": "combien-de-temps-pour-apprendre-la-boxe",
+  "pubDate": "2027-03-03",
+  "workingTitle": "Combien de temps pour apprendre la boxe",
+  "primaryQuery": "combien de temps pour apprendre la boxe",
+  "source": "nouveau",
+  "serves": "/cours-de-boxe-geneve",
+  "note": "Angle : durée de progression en mois/niveaux, pas la fréquence (combien-seances) ; aucune promesse de résultat ; repères à présenter comme repères.",
+  "linksNow": [
+   "/cours-de-boxe-geneve",
+   "/blog/combien-seances-boxe-par-semaine-debutant",
+   "/blog/reprendre-boxe-six-semaines-bases",
+   "/blog/premier-cours-de-boxe-preparation",
+   "/blog/coups-de-base-boxe"
+  ],
+  "linksDeferred": [
+   {
+    "slug": "apprendre-la-boxe-seul",
+    "pubDate": "2027-03-10"
+   },
+   {
+    "slug": "qu-est-ce-que-la-boxe-anglaise",
+    "pubDate": "2027-03-17"
+   }
+  ]
+ },
+ {
+  "slug": "salle-de-sport-ou-fitness-paye-employeur",
+  "pubDate": "2027-03-05",
+  "workingTitle": "Salle de sport ou abonnement fitness payé par l'employeur",
+  "primaryQuery": "salle de sport entreprise",
+  "source": "nouveau",
+  "serves": "/services/corporate",
+  "note": "Angle : abonnement externe vs séances sur site ; le volet fiscal est dans sport-offert (19 fév.) : lier. Aucun club nommé.",
+  "linksNow": [
+   "/services/corporate",
+   "/blog/activites-sportives-entreprise-geneve-comparatif",
+   "/blog/sport-offert-employeur-fiscalite-suisse",
+   "/blog/integration-nouveaux-collaborateurs-sport-geneve"
+  ],
+  "linksDeferred": [
+   {
+    "slug": "programme-sport-entreprise-trois-mois",
+    "pubDate": "2027-03-26"
+   },
+   {
+    "slug": "mesurer-effet-programme-sport-entreprise",
+    "pubDate": "2027-04-02"
+   }
+  ]
+ },
+ {
+  "slug": "seance-boxe-femme-specificites",
+  "pubDate": "2027-03-08",
+  "workingTitle": "Comment se passe une séance de boxe pour femme",
+  "primaryQuery": "séance de boxe femme",
+  "source": "brouillon seance-boxe-femme-specificites (article existant, à mettre à jour)",
+  "serves": "/services/boxe-femme",
+  "note": "Ne rien affirmer sur le post-partum au studio. Pas de séance offerte : corriger. Séance collective femme privatisable : prix NON tranchés.",
+  "linksNow": [
+   "/services/boxe-femme",
+   "/blog/boxe-femme-geneve-guide-complet",
+   "/blog/boxe-regles-cycle-menstruel",
+   "/blog/gants-de-boxe-femme-debutante",
+   "/blog/boxe-sans-contact-pour-qui",
+   "/blog/tenue-boxe-femme-protections",
+   "/blog/effet-boxe-corps-femme-geneve",
+   "/blog/cours-de-boxe-entre-amies-geneve"
+  ],
+  "linksDeferred": [
+   {
+    "slug": "boxe-ou-pilates-se-tonifier",
+    "pubDate": "2027-03-15"
+   },
+   {
+    "slug": "reprendre-boxe-apres-grossesse",
+    "pubDate": "2027-03-29"
+   }
+  ]
+ },
+ {
+  "slug": "apprendre-la-boxe-seul",
+  "pubDate": "2027-03-10",
+  "workingTitle": "Peut-on apprendre la boxe seul ?",
+  "primaryQuery": "apprendre la boxe seul",
+  "source": "nouveau",
+  "serves": "/services/coaching-solo",
+  "note": "Angle : limites de l'autodidacte et apport d'un coach ; la technique du shadow est dans shadow-boxing (lier).",
+  "linksNow": [
+   "/services/coaching-solo",
+   "/blog/shadow-boxing-comment-faire",
+   "/blog/coups-de-base-boxe",
+   "/blog/combien-de-temps-pour-apprendre-la-boxe",
+   "/blog/premier-cours-de-boxe-preparation",
+   "/blog/garde-et-deplacements-boxe",
+   "/blog/comment-mettre-bandes-de-boxe"
+  ],
+  "linksDeferred": [
+   {
+    "slug": "sac-de-frappe-maison-debuter",
+    "pubDate": "2027-03-31"
+   }
+  ]
+ },
+ {
+  "slug": "boxe-coordination-concentration",
+  "pubDate": "2027-03-12",
+  "workingTitle": "Boxe, coordination et concentration",
+  "primaryQuery": "boxe concentration",
+  "source": "nouveau",
+  "serves": "/cours-de-boxe-geneve",
+  "note": "SANTÉ/cognition : études sourcées, niveau de preuve, aucune promesse (TDAH, cerveau, etc.) ; le côté risque cérébral reste dans danger (lier).",
+  "linksNow": [
+   "/cours-de-boxe-geneve",
+   "/blog/la-boxe-est-elle-dangereuse-blessures-loisir",
+   "/blog/quel-sport-pour-se-defouler",
+   "/blog/burn-out-prevention-sport-cadres-geneve",
+   "/blog/shadow-boxing-comment-faire",
+   "/blog/garde-et-deplacements-boxe"
+  ],
+  "linksDeferred": []
+ },
+ {
+  "slug": "boxe-ou-pilates-se-tonifier",
+  "pubDate": "2027-03-15",
+  "workingTitle": "Boxe ou Pilates pour se tonifier",
+  "primaryQuery": "boxe ou pilates",
+  "source": "brouillon boxe-ou-pilates-se-tonifier (article existant, à mettre à jour)",
+  "serves": "/services/boxe-femme",
+  "note": "Retirer « première séance offerte ». Santé : niveau de preuve.",
+  "linksNow": [
+   "/services/boxe-femme",
+   "/blog/effet-boxe-corps-femme-geneve",
+   "/blog/boxe-perte-de-poids-femme-geneve",
+   "/blog/seance-boxe-femme-specificites",
+   "/blog/boxe-femme-geneve-guide-complet"
+  ],
+  "linksDeferred": [
+   {
+    "slug": "boxe-menopause-os-equilibre",
+    "pubDate": "2027-03-22"
+   },
+   {
+    "slug": "reprendre-boxe-apres-grossesse",
+    "pubDate": "2027-03-29"
+   }
+  ]
+ },
+ {
+  "slug": "qu-est-ce-que-la-boxe-anglaise",
+  "pubDate": "2027-03-17",
+  "workingTitle": "La boxe anglaise : principe, règles, ce qui la distingue",
+  "primaryQuery": "qu'est-ce que la boxe anglaise",
+  "source": "nouveau",
+  "serves": "/cours-de-boxe-geneve",
+  "note": "Angle : principe, règles de la boxe amateur/pro, vocabulaire ; PAS un comparatif de disciplines (quelle-boxe-choisir-femme-geneve le fait) ; le studio ne propose que la boxe anglaise.",
+  "linksNow": [
+   "/cours-de-boxe-geneve",
+   "/blog/quelle-boxe-choisir-femme-geneve",
+   "/blog/coups-de-base-boxe",
+   "/blog/la-boxe-est-elle-dangereuse-blessures-loisir",
+   "/blog/garde-et-deplacements-boxe",
+   "/blog/combien-de-temps-pour-apprendre-la-boxe",
+   "/blog/boxe-sans-contact-pour-qui"
+  ],
+  "linksDeferred": []
+ },
+ {
+  "slug": "assurance-accident-activite-sportive-entreprise",
+  "pubDate": "2027-03-19",
+  "workingTitle": "Activité sportive d'entreprise : qui est assuré en cas d'accident ?",
+  "primaryQuery": "assurance accident activité sportive entreprise",
+  "source": "nouveau",
+  "serves": "/services/corporate",
+  "note": "RISQUE JURIDIQUE : LAA, LPGA, assurance accidents professionnels/non professionnels, sources officielles suisses (admin.ch, SUVA) ; formuler « en règle générale », pas de conseil juridique ; relecture juridique après coup à signaler en fin de brief.",
+  "linksNow": [
+   "/services/corporate",
+   "/blog/team-building-boxe-geneve-cohesion-equipe",
+   "/blog/activites-sportives-entreprise-geneve-comparatif",
+   "/blog/sport-offert-employeur-fiscalite-suisse",
+   "/blog/integration-nouveaux-collaborateurs-sport-geneve"
+  ],
+  "linksDeferred": [
+   {
+    "slug": "programme-sport-entreprise-trois-mois",
+    "pubDate": "2027-03-26"
+   }
+  ]
+ },
+ {
+  "slug": "boxe-menopause-os-equilibre",
+  "pubDate": "2027-03-22",
+  "workingTitle": "Sport à la ménopause : os, équilibre, impacts",
+  "primaryQuery": "sport ménopause",
+  "source": "brouillon boxe-menopause-os-equilibre (article existant, à mettre à jour)",
+  "serves": "/services/boxe-femme",
+  "note": "SANTÉ : niveau de preuve par affirmation, aucune promesse. Pas de relecteur requis (décision du 16 déc.) mais mention dans le brief.",
+  "linksNow": [
+   "/services/boxe-femme",
+   "/blog/a-quel-age-commencer-la-boxe",
+   "/blog/effet-boxe-corps-femme-geneve",
+   "/blog/boxe-regles-cycle-menstruel",
+   "/blog/boxe-ou-pilates-se-tonifier",
+   "/blog/seance-boxe-femme-specificites",
+   "/blog/boxe-certificat-medical-contre-indications",
+   "/blog/boxe-ou-musculation"
+  ],
+  "linksDeferred": [
+   {
+    "slug": "reprendre-boxe-apres-grossesse",
+    "pubDate": "2027-03-29"
+   }
+  ]
+ },
+ {
+  "slug": "boxe-ou-crossfit-hyrox",
+  "pubDate": "2027-03-24",
+  "workingTitle": "Boxe ou CrossFit et Hyrox",
+  "primaryQuery": "boxe ou crossfit",
+  "source": "brouillon boxe-ou-crossfit-hyrox (article existant, à mettre à jour)",
+  "serves": "/cours-de-boxe-geneve",
+  "note": "",
+  "linksNow": [
+   "/cours-de-boxe-geneve",
+   "/blog/boxe-ou-musculation",
+   "/blog/cardio-boxe-ou-boxe-technique",
+   "/blog/boxe-ou-course-a-pied",
+   "/blog/la-boxe-est-elle-dangereuse-blessures-loisir",
+   "/blog/effet-boxe-corps-femme-geneve"
+  ],
+  "linksDeferred": []
+ },
+ {
+  "slug": "programme-sport-entreprise-trois-mois",
+  "pubDate": "2027-03-26",
+  "workingTitle": "Un programme sport en entreprise sur 3 mois",
+  "primaryQuery": "programme bien-être entreprise",
+  "source": "nouveau",
+  "serves": "/services/corporate",
+  "note": "Formule trimestrielle/séances hebdomadaires sur site : le prix reste dans la fourchette CHF 220 à 600 la séance, devis sous 48 h ; ne pas inventer de forfait trimestriel ; angle commercial distinct de mesurer-effet (2 avr.).",
+  "linksNow": [
+   "/services/corporate",
+   "/blog/team-building-boxe-geneve-cohesion-equipe",
+   "/blog/activites-sportives-entreprise-geneve-comparatif",
+   "/blog/stress-au-travail-suisse-chiffres-cles",
+   "/blog/label-friendly-work-space-activite-physique",
+   "/blog/assurance-accident-activite-sportive-entreprise",
+   "/blog/integration-nouveaux-collaborateurs-sport-geneve",
+   "/blog/sport-offert-employeur-fiscalite-suisse"
+  ],
+  "linksDeferred": [
+   {
+    "slug": "mesurer-effet-programme-sport-entreprise",
+    "pubDate": "2027-04-02"
+   }
+  ]
+ },
+ {
+  "slug": "reprendre-boxe-apres-grossesse",
+  "pubDate": "2027-03-29",
+  "workingTitle": "Reprendre le sport après une grossesse (grossesse comprise)",
+  "primaryQuery": "sport post partum",
+  "source": "brief reprendre-boxe-apres-grossesse (à mettre à jour)",
+  "serves": "/services/boxe-femme",
+  "note": "SANTÉ : ne rien affirmer sur le post-partum au studio ; fusionner la boxe pendant la grossesse ici ; niveau de preuve ; renvoyer au médecin/sage-femme/physio ; aucun lien physio (domaine inconnu).",
+  "linksNow": [
+   "/services/boxe-femme",
+   "/blog/seance-boxe-femme-specificites",
+   "/blog/boxe-femme-geneve-guide-complet",
+   "/blog/boxe-menopause-os-equilibre",
+   "/blog/boxe-ou-pilates-se-tonifier",
+   "/blog/boxe-certificat-medical-contre-indications",
+   "/blog/la-boxe-est-elle-dangereuse-blessures-loisir"
+  ],
+  "linksDeferred": []
+ },
+ {
+  "slug": "sac-de-frappe-maison-debuter",
+  "pubDate": "2027-03-31",
+  "workingTitle": "Un sac de frappe à la maison : utile pour débuter ?",
+  "primaryQuery": "sac de frappe",
+  "source": "nouveau",
+  "serves": "/services/coaching-solo",
+  "note": "Intention marchande : aucune marque ni prix de produit ; conseil honnête (poids, fixation, voisins) et limites sans coach.",
+  "linksNow": [
+   "/services/coaching-solo",
+   "/blog/apprendre-la-boxe-seul",
+   "/blog/shadow-boxing-comment-faire",
+   "/blog/coups-de-base-boxe",
+   "/blog/comment-mettre-bandes-de-boxe",
+   "/blog/premier-cours-de-boxe-preparation"
+  ],
+  "linksDeferred": []
+ },
+ {
+  "slug": "mesurer-effet-programme-sport-entreprise",
+  "pubDate": "2027-04-02",
+  "workingTitle": "Mesurer l'effet d'un programme sport en entreprise",
+  "primaryQuery": "sport en entreprise chiffres",
+  "source": "nouveau",
+  "serves": "/services/corporate",
+  "note": "Angle : indicateurs concrets (participation, satisfaction, absences) et limites des chiffres ; aucune promesse de ROI ; distinct de prog3.",
+  "linksNow": [
+   "/services/corporate",
+   "/blog/programme-sport-entreprise-trois-mois",
+   "/blog/stress-au-travail-suisse-chiffres-cles",
+   "/blog/label-friendly-work-space-activite-physique",
+   "/blog/activites-sportives-entreprise-geneve-comparatif",
+   "/blog/burn-out-prevention-sport-cadres-geneve"
+  ],
+  "linksDeferred": []
+ }
+]
